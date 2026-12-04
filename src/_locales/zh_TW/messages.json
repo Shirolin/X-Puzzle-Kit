@@ -1,10 +1,10 @@
 {
   "appName": {
-    "message": "X-Puzzle-Kit: 推特 (X) 拼圖與切圖工具",
+    "message": "X-Puzzle-Kit: X (Twitter) 拼圖與切圖工具",
     "description": "The name of the extension"
   },
   "appDesc": {
-    "message": "專為推特 (X) 打造的拼圖與切圖工具。無縫拼接全景長圖，或將圖片拆分為像素級完美的網格——支持推特佈局優化，確保原畫質無損匯出。",
+    "message": "專為 X (Twitter) 打造的拼圖與切圖工具。無縫拼接全景長圖，或精準拆分為網格——支援時間軸無縫排版最佳化，原畫質無損匯出。",
     "description": "The description of the extension"
   },
   "altLogo": {
@@ -12,7 +12,7 @@
     "description": "Alt text for the app logo image"
   },
   "altAppIcon": {
-    "message": "應用圖示",
+    "message": "應用程式圖示",
     "description": "Alt text for the app icon image in the install prompt"
   },
   "altPreview": {
@@ -20,11 +20,11 @@
     "description": "Alt text for the screenshot preview image in the user guide"
   },
   "longDescription": {
-    "message": "X-Puzzle-Kit 是一款專為推特 (X) 用戶、數位藝術家及收藏家打造的專業拼圖與切圖工具箱。無論您是想還原多圖推文中的全景長圖，還是準備製作高效的網格展示，X-Puzzle-Kit 都能確保您的內容在推特動態（Timeline）中得到理想呈現。\n\n🌐 全平台支持：\n除了此 Chrome 擴充功能，我們還提供功能完整的 Web 在線版（https://x-puzzle-kit.pages.dev/），方便您在手機、平板或其他瀏覽器中隨時使用。\n\n✨ 核心功能：\n\n🧵 智能無縫拼圖\n將推文中分散的圖片重新拼接回其原始的全景或長圖格式。\n- 佈局方案：全面支持縱向、橫向、田字格（2x2）以及獨特的 T 型佈局。\n- 像素級對齊：精準的座標計算邏輯，有效消除接縫與模糊偽影，呈現清晰畫質。\n- 原生集成：直接在推特頁面上點擊按鈕發起拼接，省略手動下載步驟。\n- 無損匯出：不進行二次壓縮，保留每一顆像素的原始解析度，細節分毫畢現。\n\n✂️ 創意切圖助手 (九宮格製作)\n將任何圖片拆分為標準網格（2x2 或自定義），完美適配推特的多圖展示機制。\n- 推特「一圖流」佈局優化：針對推特預覽機制特殊適配，讓多張切圖在動態時報中拼成一張完整的「大圖」。\n- 右键即刻拆分：在網頁中右鍵點擊圖片，即可直接發送至拆分工具進行處理。\n- 統一視覺效果：為您的網格推文創造一致的展示效果，提升推文吸引力。\n\n🚀 實用特性：\n- 高效操作流：深度集成於瀏覽器，從發現推文到生成圖片僅需数秒。\n- 靈活選項：微調全局或局部間距，支持深色模式，可自定義背景顏色（支持透明）。\n- 多樣化導入：支持文件上傳、剪貼簿貼上以及推特頁面直接導入。\n- 批量匯出：支持高質量 PNG、JPG、WebP 下載，或一鍵打包為 ZIP 壓縮檔。\n\n🔒 隱私保護\n所有圖片處理均在您的本地瀏覽器中完成。圖片絕不會上傳到任何遠端伺服器——無追蹤、无記錄，保護您的創作隱私。\n\n立即使用 X-Puzzle-Kit 提升您的推特配圖效率。",
+    "message": "X-Puzzle-Kit 是一款專為 X (Twitter) 使用者、數位創作者與圖片收藏者打造的專業拼圖與切圖工具。無論您想還原多圖貼文中的全景長圖，或製作吸睛的網格拼接展示，X-Puzzle-Kit 都能確保您的作品在 X 時間軸中精準呈現。\n\n🌐 跨平台支援：\n除了這款 Chrome 擴充功能，我們也提供功能完整的 Web 線上版（https://x-puzzle-kit.pages.dev/），方便您在手機、平板或其他瀏覽器中隨時使用。\n\n✨ 核心功能：\n\n🧵 智慧無縫拼圖\n將貼文中分散的圖片重新拼接為完整的全景圖或長圖。\n- 多元版面配置：完整支援直向、橫向、田字格（2x2）與獨特的 T 型版面。\n- 像素級對齊：精準的座標計算邏輯，有效消除接縫與模糊偽影，呈現清晰畫質。\n- 原生整合：直接在 X 頁面上點選按鈕即可發起拼圖，無需手動下載。\n- 無損匯出：不進行二次壓縮，保留每一像素的原始解析度，細節絲毫不減。\n\n✂️ 創意切圖助手\n將任意圖片分割為標準網格（2x2 或自訂），完美適配 X 多圖顯示機制。\n- X「無縫流」排版最佳化：精準匹配 X 預覽比例，讓多張切圖在動態時間軸中嚴絲合縫，宛如一張完整大圖。\n- 右鍵快速分割：在網頁中右鍵點選圖片，即可直接傳送至分割工具處理。\n- 連貫視覺效果：為多圖貼文打造連貫的「拼圖揭曉」效果，更具視覺張力。\n\n🚀 更多特性：\n- 流暢工作流：深度整合瀏覽器，從瀏覽貼文到進入畫布只需數秒。\n- 彈性自訂：微調全域或局部間距，支援深色模式與自訂背景色（支援透明）。\n- 多元匯入：支援檔案上傳、剪貼簿貼上與 X 頁面直接匯入。\n- 批次匯出：支援高畫質 PNG、JPG、WebP 下載，或一鍵打包為 ZIP 壓縮檔。\n\n🔒 隱私保護\n所有圖片處理皆在您的本機瀏覽器中完成，絕不上傳至任何遠端伺服器——不追蹤、不留存紀錄，守護您的創作隱私。\n\n立即使用 X-Puzzle-Kit，讓您的 X 多圖創作更加出色。",
     "description": "Long description of the extension for store listing"
   },
   "stitching": {
-    "message": "正在拼接...",
+    "message": "拼接中...",
     "description": "Loading status during stitch generation"
   },
   "removeImage": {
@@ -36,7 +36,7 @@
     "description": "Reset button text"
   },
   "layoutScheme": {
-    "message": "佈局方案",
+    "message": "版面配置",
     "description": "Section header for layout"
   },
   "layoutGrid": {
@@ -44,7 +44,7 @@
     "description": "2x2 layout label"
   },
   "layoutTShape": {
-    "message": "T型(左)",
+    "message": "T 型",
     "description": "T-Shape layout label"
   },
   "layoutHorizontal": {
@@ -52,7 +52,7 @@
     "description": "Horizontal layout label"
   },
   "layoutVertical": {
-    "message": "縱向",
+    "message": "直向",
     "description": "Vertical layout label"
   },
   "exportSettings": {
@@ -60,7 +60,7 @@
     "description": "Section header for export settings"
   },
   "backgroundColor": {
-    "message": "底色",
+    "message": "背景色",
     "description": "Label for background color"
   },
   "transparent": {
@@ -76,7 +76,7 @@
     "description": "Black background option"
   },
   "globalGap": {
-    "message": "全局間距",
+    "message": "全域間距",
     "description": "Label for global gap"
   },
   "imageSorting": {
@@ -84,7 +84,7 @@
     "description": "Section header for image sorting"
   },
   "localGap": {
-    "message": "局部間距",
+    "message": "調整局部間距",
     "description": "Subtitle for image sorting"
   },
   "imageLabel": {
@@ -112,7 +112,7 @@
     "description": "Button text while processing"
   },
   "stitchAndDownload": {
-    "message": "立即拼接並下載",
+    "message": "拼接並下載",
     "description": "Final download button text"
   },
   "stitchBtnTitle": {
@@ -124,7 +124,7 @@
     "description": "Language selector label"
   },
   "splitImage": {
-    "message": "拆分圖片",
+    "message": "分割圖片",
     "description": "Split button text"
   },
   "downloadAll": {
@@ -132,7 +132,7 @@
     "description": "Download all button text"
   },
   "selectImageTip": {
-    "message": "請選擇一張圖片進行拆分",
+    "message": "請選擇要分割的圖片",
     "description": "Select image tip"
   },
   "uploadImages": {
@@ -140,39 +140,39 @@
     "description": "Button text for uploading multiple images"
   },
   "selectImagesTip": {
-    "message": "請選擇要拼接的多張圖片",
+    "message": "請選擇要拼接的圖片",
     "description": "Tip for selecting multiple images"
   },
   "addMoreImages": {
-    "message": "繼續添加圖片",
+    "message": "新增更多圖片",
     "description": "Button text to add more images when preview is empty"
   },
   "dragAndDropTip": {
-    "message": "或直接拖放圖片到此處",
+    "message": "或拖曳圖片到此處",
     "description": "Drag and drop instruction"
   },
   "gapRemoval": {
-    "message": "消除原圖間隙",
+    "message": "去除原圖間隙",
     "description": "Gap removal label"
   },
   "gapRemovalTip": {
-    "message": "當您的圖片自帶邊距或間距（如漫畫、拼接圖）時，開啟此功能可以自動裁掉指定像素的『廢像素』，使生成的切片更純淨。",
+    "message": "若原圖內建邊框或間距（如漫畫分格），開啟後將於分割時自動裁除多餘像素。",
     "description": "Gap removal description"
   },
   "rowCount": {
-    "message": "行數 (N)",
+    "message": "橫列 (N)",
     "description": "Row count label"
   },
   "colCount": {
-    "message": "列數 (N)",
+    "message": "直欄 (N)",
     "description": "Column count label"
   },
   "invalidSplitDimensions": {
-    "message": "目前圖片尺寸過小，無法依所選間距分割出這麼多張。請縮小間距或減少分割數量。",
+    "message": "圖片尺寸過小，無法依目前間距與份數分割。請縮小間距或減少分割數。",
     "description": "Shown when the slice count and gap leave no space for valid image slices"
   },
   "splitResult": {
-    "message": "拆分結果",
+    "message": "分割結果",
     "description": "Split result label"
   },
   "formatLabel": {
@@ -184,15 +184,15 @@
     "description": "Title for iOS WebP warning"
   },
   "iosWebpWarning": {
-    "message": "iOS 系統儲存 WebP 圖片到相簿可能存在相容性問題（部分 App 無法正常顯示或儲存），建議優先使用 PNG。是否仍要切換為 WebP？",
+    "message": "在 iOS 將 WebP 圖片儲存至「照片」可能會有相容性問題（部分 App 無法正常顯示）。建議使用 PNG。仍要切換為 WebP 嗎？",
     "description": "Warning for iOS WebP compatibility"
   },
   "zipLabel": {
-    "message": "打包下載 (Zip)",
+    "message": "打包為 ZIP",
     "description": "Zip download toggle label"
   },
   "zipTip": {
-    "message": "將所有圖片打包為一個壓縮文件下載",
+    "message": "將所有圖片打包為單一 ZIP 檔案",
     "description": "Zip feature description"
   },
   "restore": {
@@ -200,11 +200,11 @@
     "description": "Restore button text"
   },
   "twitterOptimize": {
-    "message": "推特「一圖流」佈局優化",
+    "message": "無縫流排版",
     "description": "Twitter optimization toggle label"
   },
   "twitterOptimizeTip": {
-    "message": "針對推特預覽機制特殊適配，讓多張切圖在動態時報中拼成一張完整的「大圖」。",
+    "message": "針對 X 預覽機制最佳化，讓多張切圖在動態時間軸中無縫拼成一張大圖。",
     "description": "Twitter optimization tip"
   },
   "settings": {
@@ -212,31 +212,31 @@
     "description": "General settings section title"
   },
   "modeStitch": {
-    "message": "拼接",
+    "message": "拼圖",
     "description": "Stitch mode button"
   },
   "modeSplit": {
-    "message": "拆分",
+    "message": "切圖",
     "description": "Split mode button"
   },
   "support": {
-    "message": "支持專案",
+    "message": "支援",
     "description": "Support section title"
   },
   "supportAfdian": {
-    "message": "在愛發電支持我",
+    "message": "透過愛發電支持作者",
     "description": "Tooltip for the Afdian support link"
   },
   "contextMenuTitle": {
-    "message": "X-Puzzle-Kit: 拆分圖片",
+    "message": "X-Puzzle-Kit: 分割圖片",
     "description": "Context menu item title"
   },
   "extensionUpdatedRefresh": {
-    "message": "擴充功能已更新，請重新整理頁面",
+    "message": "擴充功能已更新，請重新整理頁面。",
     "description": "Message shown when extension context is invalidated"
   },
   "slideRefine": {
-    "message": "滑動以微調",
+    "message": "滑動微調",
     "description": "Hint for the jog dial controller"
   },
   "confirmRemoveImage": {
@@ -244,7 +244,7 @@
     "description": "Confirmation message when removing a single image"
   },
   "confirmClearAll": {
-    "message": "確定要清除所有圖片嗎？此操作不可撤销。",
+    "message": "確定要清除所有圖片嗎？此操作無法復原。",
     "description": "Confirmation message when clearing all images"
   },
   "clearAll": {
@@ -252,7 +252,7 @@
     "description": "Clear all images button text"
   },
   "emptyImageText": {
-    "message": "暫無圖片，請點擊上傳",
+    "message": "尚無圖片，點擊上傳",
     "description": "Message shown when image list is empty"
   },
   "installTitle": {
@@ -260,23 +260,23 @@
     "description": "iOS install prompt title"
   },
   "installDesc": {
-    "message": "點擊下方分享按鈕，然後選擇「加入主畫面」。",
+    "message": "點一下下方分享按鈕，再選擇「加入主畫面」。",
     "description": "iOS install prompt description"
   },
   "installDescChrome": {
-    "message": "點擊右上角分享按鈕，然後選擇「加入主畫面」。",
+    "message": "點一下右上角分享按鈕，再選擇「加入主畫面」。",
     "description": "iOS Chrome install prompt description"
   },
   "installDescAndroid": {
-    "message": "輕點瀏覽器選單 (右上方或右下方)，然後選擇「安裝應用程式」或「加入主畫面」。",
+    "message": "點一下瀏覽器選單（右上角或右下角），再選擇「安裝應用程式」或「加入主畫面」。",
     "description": "Android install prompt description"
   },
   "pwaInstallBtn": {
-    "message": "立即安裝",
+    "message": "安裝",
     "description": "Native PWA install button text"
   },
   "pwaInstallDescNative": {
-    "message": "安裝應用程式到主畫面，享受更完整的體驗。",
+    "message": "將應用程式安裝至主畫面，享受更流暢的體驗。",
     "description": "Native PWA install description"
   },
   "importFromUrl": {
@@ -284,7 +284,7 @@
     "description": "Import button title"
   },
   "invalidUrl": {
-    "message": "連結無效，請提供正確的推文 (X) 連結",
+    "message": "連結無效，請提供正確的 X (Twitter) 貼文連結",
     "description": "Invalid URL tip"
   },
   "analyzingLink": {
@@ -292,7 +292,7 @@
     "description": "Analyzing link state"
   },
   "noImagesFound": {
-    "message": "推文中未發現可匯入的圖片",
+    "message": "這則貼文中找不到可匯入的圖片",
     "description": "No images found tip"
   },
   "downloadingImages": {
@@ -304,15 +304,15 @@
     "description": "Processing images state"
   },
   "parseFailed": {
-    "message": "解析推文失敗",
+    "message": "貼文解析失敗",
     "description": "Parse failed tip"
   },
   "workerInvalidResponse": {
-    "message": "解析服務返回了非預期格式的內容。推文可能受限或服務暫時不可用。",
+    "message": "解析服務回傳了非預期的格式。該貼文可能受限，或服務暫時無法使用。",
     "description": "Tooltip for when JSON parsing fails or unexpected content is returned"
   },
   "workerStatusError": {
-    "message": "解析服務暫時無法處理此推文 (錯誤代碼: $status$)。",
+    "message": "解析服務暫時無法處理此貼文（錯誤代碼：$status$）。",
     "description": "Tooltip for when worker returns non-200 status code",
     "placeholders": {
       "status": {
@@ -322,7 +322,7 @@
     }
   },
   "networkError": {
-    "message": "網路連接失敗，請檢查您的網路設置。",
+    "message": "網路連線失敗，請檢查您的網路設定。",
     "description": "Tooltip for network errors during fetch"
   },
   "import": {
@@ -346,7 +346,7 @@
     "description": "Label for image resolution"
   },
   "clickToShowResolution": {
-    "message": "點擊查看解析度",
+    "message": "點擊檢視解析度",
     "description": "Tooltip hint for thumbnails"
   },
   "finalGap": {
@@ -354,7 +354,7 @@
     "description": "Calculated total gap including global and local"
   },
   "openSourcePage": {
-    "message": "打開原推文頁面",
+    "message": "開啟原貼文頁面",
     "description": "Tooltip for the source tweet link"
   },
   "invalidFormat": {
@@ -370,11 +370,11 @@
     "description": "System theme option"
   },
   "themeLight": {
-    "message": "明亮模式",
+    "message": "淺色模式",
     "description": "Light theme option"
   },
   "themeDark": {
-    "message": "黑暗模式",
+    "message": "深色模式",
     "description": "Dark theme option"
   },
   "themeLabel": {
@@ -382,23 +382,23 @@
     "description": "Label for theme selector"
   },
   "pwaVersionLabel": {
-    "message": "Web 在線版",
+    "message": "Web 線上版",
     "description": "PWA version label"
   },
   "pwaVersionTip": {
-    "message": "在行動裝置或未安裝插件的瀏覽器中使用？試試我們功能完整的 Web 版本。",
+    "message": "在行動裝置或未安裝擴充功能的瀏覽器使用嗎？試試功能完整的 Web 版。",
     "description": "PWA version description"
   },
   "openWebVersion": {
-    "message": "在新視窗開啟 Web 版",
+    "message": "開啟 Web 版",
     "description": "Open PWA button text"
   },
   "extensionVersionLabel": {
-    "message": "Chrome 瀏覽器擴充功能",
+    "message": "Chrome 擴充功能",
     "description": "Extension version label"
   },
   "extensionVersionTip": {
-    "message": "在 PC 瀏覽器中使用？試試我們的瀏覽器插件，支援在 X (Twitter) 頁面直接一鍵拼圖。",
+    "message": "在電腦瀏覽器使用嗎？試試 Chrome 擴充功能，直接在 X (Twitter) 頁面一鍵拼圖。",
     "description": "Extension version description"
   },
   "openExtensionStore": {
@@ -406,11 +406,11 @@
     "description": "Open extension store button text"
   },
   "pwaUpdateAvailable": {
-    "message": "發現新版本可用",
+    "message": "有新版本可供更新",
     "description": "PWA update available tip"
   },
   "pwaUpdateReady": {
-    "message": "更新以獲得最新功能與修復",
+    "message": "立即更新以取得最新功能與修正",
     "description": "PWA update description"
   },
   "pwaRefresh": {
@@ -422,27 +422,27 @@
     "description": "PWA ignore button"
   },
   "pwaOfflineReady": {
-    "message": "應用程式已可以離線使用",
+    "message": "應用程式已可離線使用",
     "description": "PWA offline ready tip"
   },
   "layoutSchemeHelp": {
-    "message": "[icon:LayoutGrid] 田字格：社交展示\n[icon:Layout] T型佈局：藝術攝影\n[icon:Rows] 縱/橫向：拼接長圖",
+    "message": "[icon:LayoutGrid] 田字格：適合社群分享\n[icon:Layout] T 型：適合攝影作品\n[icon:Rows] 直/橫向：適合長圖拼接",
     "description": "Layout help text"
   },
   "globalGapHelp": {
-    "message": "統一設置所有圖片之間的縫隙寬度。負值可讓圖片互相重疊。",
+    "message": "統一設定所有圖片之間的間距寬度，負值可讓圖片重疊。",
     "description": "Global gap help"
   },
   "formatHelp": {
-    "message": "「PNG」原畫質、支持透明、較大\n「JPG」高壓縮、不支持透明、較小\n「WEBP」高品質、支持透明，iOS 相容性差",
+    "message": "「PNG」原畫質、支援透明、檔案較大\n「JPG」高壓縮、不支援透明、檔案較小\n「WEBP」高畫質、支援透明，iOS 相容性較差",
     "description": "Help explanation for format selection"
   },
   "exportSettingsHelp": {
-    "message": "個性化匯出：\n「PNG」原畫質、支持透明、較大\n「JPG」高壓縮、不支持透明、較小\n「WEBP」高品質、支持透明，iOS 相容性差",
+    "message": "匯出選項說明：\n「PNG」原畫質、支援透明、檔案較大\n「JPG」高壓縮、不支援透明、檔案較小\n「WEBP」高畫質、支援透明，iOS 相容性較差",
     "description": "Comprehensive help for export settings section"
   },
   "twitterOptimizeHelp": {
-    "message": "當您在 Twitter/X 一次發布多張切圖時，此選項會微調邊框和間距，使它們在用戶的信息流滾動預覽中無接縫，視覺效果如同一張大圖。",
+    "message": "在 X (Twitter) 一次發布多張切圖時，自動微調比例與邊框，讓圖片在動態時間軸中無縫銜接成一張大圖。",
     "description": "Twitter optimization help"
   },
   "tutorialImportTitle": {
@@ -450,35 +450,35 @@
     "description": "Tutorial step 1 title"
   },
   "tutorialImportDesc": {
-    "message": "點擊此處上傳本地圖片，或者點擊連結圖示從 X (Twitter) URL 直接匯入。",
+    "message": "點擊上傳本機圖片，或點擊連結圖示直接從 X (Twitter) 連結匯入。",
     "description": "Tutorial step 1 description"
   },
   "tutorialLayoutTitle": {
-    "message": "選擇佈局",
+    "message": "選擇版面",
     "description": "Tutorial step 2 title"
   },
   "tutorialLayoutDesc": {
-    "message": "根據需要選擇拼接佈局。如果是 X (Twitter) 展示，推薦使用「田字格」。",
+    "message": "選擇適合的拼接版面，發布到 X (Twitter) 建議使用「田字格」。",
     "description": "Tutorial step 2 description"
   },
   "tutorialControlTitle": {
-    "message": "微調設置",
+    "message": "微調細節",
     "description": "Tutorial step 3 title"
   },
   "tutorialControlDesc": {
-    "message": "在此處調整全局或局部間距，也可以拖動右側列表來改變圖片順序。",
+    "message": "可調整全域或局部間距，也可拖曳列表調整圖片順序。",
     "description": "Tutorial step 3 description"
   },
   "tutorialExportTitle": {
-    "message": "導出下載",
+    "message": "匯出與下載",
     "description": "Tutorial step 4 title"
   },
   "tutorialExportDesc": {
-    "message": "最後點擊底部按鈕，即可生成並保存您的拼圖作品！",
+    "message": "最後點擊下方按鈕，即可產生並儲存您的作品！",
     "description": "Tutorial step 4 description"
   },
   "skipTutorial": {
-    "message": "跳過教程",
+    "message": "略過",
     "description": "Skip button"
   },
   "nextStep": {
@@ -486,15 +486,15 @@
     "description": "Next button"
   },
   "localGapHelp": {
-    "message": "點擊圖片下方的數字或操作撥輪，可以單獨調整某兩張切片之間的間距。適合用於分隔不同劇情或埋藏「彩蛋」。",
+    "message": "單獨調整特定圖片之間的間距，適合用於區隔章節或隱藏「彩蛋」。",
     "description": "Help explanation for local gap"
   },
   "imageSortingHelp": {
-    "message": "拖拽 [icon:GripVertical] 或點擊 [icon:ChevronUp][icon:ChevronDown] 改變排序\n點擊 [icon:Eye] 切換顯隱\n點擊數字微調間距",
+    "message": "拖曳 [icon:GripVertical] 或點擊 [icon:ChevronUp][icon:ChevronDown] 調整排序\n點擊 [icon:Eye] 切換顯示/隱藏\n點擊數字微調間距",
     "description": "Comprehensive help for image sorting section"
   },
   "userGuideTitle": {
-    "message": "使用手冊與引導",
+    "message": "使用指南",
     "description": "Guide dialog title"
   },
   "finishTutorial": {
@@ -502,7 +502,7 @@
     "description": "Finish button"
   },
   "tabPWA": {
-    "message": "網頁版 / 行動端",
+    "message": "網頁版 / 行動裝置",
     "description": "Manual tab 1"
   },
   "tabExtension": {
@@ -514,35 +514,35 @@
     "description": "Manual tab 3"
   },
   "guideiOSInstall": {
-    "message": "1. 體驗升級\n告別手動複製。點擊下方按鈕，將「X-Puzzle-Kit」指令添加到系統庫。\n2. 極速啟動\n在 X (Twitter) 分享選單中點擊本指令，即可自動提取連結並無縫跳轉。",
+    "message": "1. 強化整合\n免去手動複製。點一下下方按鈕，將「X-Puzzle-Kit」加入「捷徑」。\n2. 快速匯入\n在 X (Twitter) 分享選單中點選此捷徑，即可自動擷取連結並無縫開啟。",
     "description": "iOS Install Guide"
   },
   "installShortcutBtn": {
-    "message": "安裝快捷指令",
+    "message": "安裝 iOS 捷徑",
     "description": "iOS Shortcut installation button"
   },
   "installShortcutTip": {
-    "message": "點擊獲取官方 iOS 快捷指令，實現一键匯入圖片。",
+    "message": "點選取得官方 iOS 捷徑，一鍵快速匯入圖片。",
     "description": "iOS Shortcut installation tip"
   },
   "guideAndroidInstall": {
-    "message": "1. 安裝 PWA (漸進式應用)\n在瀏覽器選單中點擊「安裝應用」或「添加到主螢幕」，無需應用商店即可解鎖分享集成。\n2. 原生分享\n安裝後，直接在 X (Twitter) 點擊分享，在應用列表中選擇「X-Puzzle-Kit」一鍵匯入。",
+    "message": "1. 安裝 PWA（漸進式網頁應用程式）\n在瀏覽器選單點選「安裝應用程式」或「加入主畫面」，無需透過商店下載。\n2. 原生分享\n安裝後可直接從 X (Twitter) 分享並選擇「X-Puzzle-Kit」匯入。",
     "description": "Android installation guide"
   },
   "viewAndroidTutorial": {
-    "message": "查看安裝示意圖",
+    "message": "安裝指南",
     "description": "Android tutorial button text"
   },
   "guideExtensionStitch": {
-    "message": "在 X (Twitter) 推文下方，您可以直接看到 [icon] 按鈕。一鍵抓取推文所有圖片，直接進入拼圖模式。",
+    "message": "在 X (Twitter) 貼文下方可直接看到 [icon] 按鈕，一鍵擷取所有圖片並進入拼圖模式。",
     "description": "Extension stitch feature guide"
   },
   "guideExtensionSplit": {
-    "message": "在網頁任意圖片上點擊右鍵，選擇「X-Puzzle-Kit: 拆分圖片」，即可立刻發起切片處理，無需下載。",
+    "message": "在網頁任意圖片上按右鍵，選擇「X-Puzzle-Kit: 分割圖片」，無需下載即可立即處理。",
     "description": "Extension split feature guide"
   },
   "guideFlowOptimization": {
-    "message": "開啟後，工具將微調切片比例以適配 X (Twitter) 算法，確保多張圖片在動態中無缝銜接，拼出完美長圖。",
+    "message": "開啟後將依 X (Twitter) 演算法微調分割比例，確保多張圖片在動態時間軸中無縫銜接。",
     "description": "Optimization feature guide"
   },
   "guideExtensionTitle": {
@@ -550,47 +550,47 @@
     "description": "Manual card title 1"
   },
   "guideSplitTitle": {
-    "message": "右鍵極速拆圖",
+    "message": "右鍵快速分割",
     "description": "Manual card title 2"
   },
   "guideLocalGapTitle": {
-    "message": "精準控制切片間距",
+    "message": "精準控制間距",
     "description": "Manual card title 3"
   },
   "pwaBenefitTitle": {
-    "message": "為什麼安裝 PWA？",
+    "message": "為什麼要安裝 PWA？",
     "description": "PWA benefit section title"
   },
   "pwaBenefitIntegrated": {
-    "message": "• 無縫集成：Android 端支持被系統分享菜單調用，從 X 匯入圖片快人一步。",
+    "message": "• 無縫整合：支援 Android 系統分享選單，從 X 匯入圖片更快一步。",
     "description": "PWA benefit: Android integration"
   },
   "pwaBenefitFullscreen": {
-    "message": "• 全屏視野：隱藏瀏覽器網址列，在大螢幕上更精準地調整切片間距。",
+    "message": "• 全螢幕專注：隱藏瀏覽器網址列，在大螢幕上更精準地調整間距。",
     "description": "PWA benefit: Full-screen focus"
   },
   "pwaBenefitIOSFix": {
-    "message": "• 視口修復：針對 iOS PWA 環境深度優化，徹底解決底部白邊和比例偏移問題。",
+    "message": "• 顯示最佳化：針對 iOS PWA 環境深度調校，消除白邊與比例偏移問題。",
     "description": "PWA benefit: iOS PWA optimization"
   },
   "guideNativeInstall": {
-    "message": "點擊下方的「立即安裝」按鈕完成 PWA 安裝，即可在 X (Twitter) 分享選單中一鍵匯入拼圖。",
+    "message": "點選下方的「安裝」按鈕完成 PWA 安裝，即可在 X (Twitter) 分享選單中一鍵匯入。",
     "description": "Native install recommendation"
   },
   "pwaWhatIs": {
-    "message": "PWA 是一種無需透過商店下載的現代應用形式。它本質上是「具備 App 功能的網頁」，幾乎不佔存儲空間，是追求輕便體驗的最佳選擇。",
+    "message": "PWA 是一種無需透過商店下載的現代應用程式格式，本質上是「具備 App 能力的網頁」，幾乎不佔儲存空間，輕巧又方便。",
     "description": "PWA explanation"
   },
   "guideTechnicalTitle": {
-    "message": "消除原圖自帶間隙",
+    "message": "去除原圖間隙",
     "description": "Technical improvement title"
   },
   "guideTechnicalDesc": {
-    "message": "當原圖自帶白邊或漫畫間距時，開啟此功能可精準剔除指定像素，讓生成的切片保持純淨。",
+    "message": "當原圖自帶白邊或漫畫間距時，開啟此功能可自動裁除多餘像素，讓分割結果更乾淨。",
     "description": "Technical improvement description"
   },
   "statusOfflineAvailable": {
-    "message": "離線模式可用",
+    "message": "支援離線使用",
     "description": "Status text shown when offline"
   },
   "troubleshootingTitle": {
@@ -598,7 +598,7 @@
     "description": "Troubleshooting section title"
   },
   "troubleshootingIncognito": {
-    "message": "無痕/隱私瀏覽模式會阻止 PWA 安裝。請切換到正常瀏覽模式後再試。",
+    "message": "無痕／隱私瀏覽模式會停用 PWA 安裝功能。請切換至一般瀏覽模式後再試一次。",
     "description": "Warning about incognito mode"
   },
   "langZhCN": {
@@ -662,65 +662,65 @@
     "description": "Text for the simulator feature"
   },
   "viewDemoVideo": {
-    "message": "感受極致分享體驗",
+    "message": "檢視無縫分享示範",
     "description": "Button to see the smooth sharing experience demo"
   },
   "postToX": {
     "message": "發布到 X"
   },
   "postShareFiles": {
-    "message": "開啟系統分享選單"
+    "message": "開啟分享選單"
   },
   "postShareHint": {
-    "message": "如果系統分享選單中有 X，點選即可傳送圖片。"
+    "message": "若裝置的分享選單中出現 X，選取即可直接分享。"
   },
   "postCopyImage": {
     "message": "複製圖片"
   },
   "postCopied": {
-    "message": "已複製圖片至剪貼簿，開啟 X 即可貼上。"
+    "message": "已複製圖片，開啟 X 貼上即可。"
   },
   "postCopyFailed": {
-    "message": "無法複製圖片，請改為下載後加入貼文。"
+    "message": "無法複製圖片，請改為下載後加入。"
   },
   "postDownloadImage": {
     "message": "下載圖片"
   },
   "postDownloadHint": {
-    "message": "下載圖片後點選「開啟 X」，再將圖片加入貼文即可。"
+    "message": "下載圖片後開啟 X，再將圖片加入貼文。"
   },
   "postOpenX": {
     "message": "開啟 X"
   },
   "postComposerUnavailable": {
-    "message": "無法開啟 X 貼文編輯器。您可以重試，或下載分割圖片後手動加入。"
+    "message": "無法開啟 X 貼文編輯器。請重試，或在下方下載後手動加入。"
   },
   "postComposerDraft": {
-    "message": "X 中已有開啟的草稿。請先關閉或完成編輯後再重試。"
+    "message": "X 已有編輯中的草稿。請先完成或清除後再試。"
   },
   "postComposerAttachments": {
-    "message": "X 未能加入全部的分割圖片。請檢查 X 貼文編輯器中的附件，或下載分割圖片後手動加入。"
+    "message": "X 未能附加所有分割圖片。請至 X 檢查附件，或在下方下載後手動加入。"
   },
   "postShareFailed": {
-    "message": "系統無法分享圖片。"
+    "message": "無法直接分享。"
   },
   "postShareCountLimit": {
-    "message": "目前共有 $1 張圖片，已超過此瀏覽器單次可分享的 $2 張上限。"
+    "message": "目前共有 $1 張圖片，但此瀏覽器單次最多可分享 $2 張。"
   },
   "postShareSizeLimit": {
-    "message": "圖片總大小超過此瀏覽器單次可分享的上限。"
+    "message": "檔案過大，無法在此瀏覽器中直接分享。"
   },
   "postShareUnavailable": {
-    "message": "此瀏覽器不支援直接分享圖片。"
+    "message": "此瀏覽器不支援直接分享。"
   },
   "postDownloadZipHint": {
-    "message": "ZIP 壓縮檔內含所有分割圖片。解壓縮後點選「開啟 X」，依檔名編號將圖片加入同一則貼文。"
+    "message": "下載並解壓縮 ZIP 後，開啟 X 依檔名順序將圖片加入同一則貼文。"
   },
   "postDownloadFailed": {
-    "message": "無法準備下載檔案，請重試。"
+    "message": "無法準備下載，請重試。"
   },
   "privacyNotice": {
-    "message": "隱私提示：Web 版透過安全代理解析推文（無日誌），處理過程始終在本地完成。",
+    "message": "隱私聲明：Web 版透過安全代理解析連結（不留紀錄），影像處理全程於本機完成。",
     "description": "Privacy notice at the bottom of web version sidebar"
   },
   "privacyPolicy": {
@@ -728,11 +728,11 @@
     "description": "Privacy policy link text"
   },
   "shortcutUpdateNote": {
-    "message": "發現新版本！建議立即更新以獲得最佳體驗。",
+    "message": "有新版本可供使用！請確認您的捷徑已更新至最新版。",
     "description": "Note shown in iOS Shortcuts when an update is available"
   },
   "dragMode": {
-    "message": "拖拽模式",
+    "message": "拖曳模式",
     "description": "Label for drag mode control"
   },
   "dragModeUnified": {
@@ -740,7 +740,7 @@
     "description": "Unified drag mode option"
   },
   "dragModeIndividual": {
-    "message": "分別",
+    "message": "個別",
     "description": "Individual drag mode option"
   },
   "contentScale": {
@@ -748,7 +748,7 @@
     "description": "Label for content scale slider"
   },
   "resetPosition": {
-    "message": "重置位置",
+    "message": "重設位置",
     "description": "Button text to reset image position"
   },
   "splitReplaceImage": {
@@ -760,7 +760,7 @@
     "description": "Tooltip for restore original image button"
   },
   "splitBackgroundTip": {
-    "message": "開啟後將為移動露出的邊緣填充背景",
+    "message": "開啟後，將以背景色填滿移動圖片後露出的邊緣。",
     "description": "Tooltip for split background fill option"
   }
 }

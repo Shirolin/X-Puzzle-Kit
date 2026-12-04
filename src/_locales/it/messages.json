@@ -4,7 +4,7 @@
     "description": "The name of the extension"
   },
   "appDesc": {
-    "message": "Unisci panorami o dividi griglie per X (Twitter). Precisione al pixel, ottimizzato per la timeline e senza perdite.",
+    "message": "Unisci panorami o dividi griglie per X (Twitter). Precisione al pixel, ottimizzato per il feed e senza perdite.",
     "description": "The description of the extension"
   },
   "altLogo": {
@@ -20,11 +20,11 @@
     "description": "Alt text for the screenshot preview image in the user guide"
   },
   "longDescription": {
-    "message": "X-Puzzle-Kit è un unione immagini e divisore di griglie professionale, progettato appositamente per gli utenti di X (Twitter), artisti digitali e collezionisti. Che tu stia ricostruendo un panorama in più parti o preparando una rivelazione creativa a griglia, X-Puzzle-Kit garantisce che i tuoi contenuti appaiano esattamente come previsto nella timeline di X.\n\n🌐 SUPPORTO MULTIPIATTAFORMA:\nOltre a questa estensione per Chrome, offriamo una versione Web completa (https://x-puzzle-kit.pages.dev/) per un utilizzo fluido su dispositivi mobili, tablet e altri browser.\n\n✨ FUNZIONALITÀ PRINCIPALI:\n\n🧵 Unione intelligente delle immagini\nUnisci senza soluzione di continuità le immagini separate dei Tweet nel loro panorama originale o formato lungo.\n- Layout intelligenti: pieno supporto per verticale, orizzontale, griglia 2x2 e il caratteristico layout a T.\n- Precisione al pixel: il calcolo avanzato delle coordinate elimina cuciture di 1 pixel e artefatti sfocati.\n- Integrazione nativa: unisci le immagini direttamente dalla timeline di X con un clic — nessun salvataggio manuale.\n- Esportazione senza perdite: preserva ogni pixel nella risoluzione originale. Nessuna compressione, nessuna perdita di qualità.\n\n✂️ Divisore di griglie creativo (creatore di mosaici)\nScomponi qualsiasi immagine grande in griglie standardizzate (2x2 o personalizzate) ottimizzate per la visualizzazione multi-immagine di X.\n- Ottimizzazione \"flusso continuo\" di Twitter: ottimizzato per il meccanismo di anteprima di Twitter. Garantisce che più parti si uniscano in un'unica \"immagine continua\" nella timeline, corrispondendo perfettamente alle proporzioni di anteprima di X.\n- Divisione con clic destro: invia istantaneamente qualsiasi immagine dal web al divisore direttamente dal menu contestuale del browser.\n- Narrazione unificata: crea effetti \"rivelazione\" coerenti e coinvolgenti per il tuo feed.\n\n🚀 FUNZIONI AVANZATE:\n- Flusso di lavoro fluido: dalla timeline alla tela in pochi secondi con una profonda integrazione nel browser.\n- Personalizzazione professionale: regola con precisione gli spazi globali/locali, attiva la modalità scura e scegli colori di sfondo personalizzati (inclusa la trasparenza).\n- Importazione facile: supporto per il caricamento di file e l'incollaggio dagli appunti insieme all'integrazione nativa con X.\n- Esportazione in blocco: salva le tue creazioni come file PNG, JPG o WebP di alta qualità, o in un unico pacchetto ZIP organizzato.\n\n🔒 IMPEGNO PER LA PRIVACY\nLe tue immagini non lasciano mai il browser. Tutta l'elaborazione avviene localmente sul tuo dispositivo — nessun caricamento remoto, nessun tracciamento, sicurezza totale.\n\nMigliora la tua narrazione su X con X-Puzzle-Kit oggi stesso.",
+    "message": "X-Puzzle-Kit è uno strumento professionale per unire immagini e dividere griglie, progettato per utenti di X (Twitter), artisti digitali e collezionisti. Che tu stia ricomponendo un panorama in più parti o preparando una griglia creativa, X-Puzzle-Kit assicura che i tuoi contenuti appaiano esattamente come previsto nel feed di X.\n\n🌐 SUPPORTO MULTIPIATTAFORMA:\nOltre a questa estensione per Chrome, offriamo una versione Web completa (https://x-puzzle-kit.pages.dev/) per un uso fluido su smartphone, tablet e altri browser.\n\n✨ FUNZIONALITÀ PRINCIPALI:\n\n🧵 Unione intelligente delle immagini\nUnisci senza giunture le immagini separate di un post per ricreare il panorama o il formato verticale originale.\n- Layout intelligenti: supporto completo per verticale, orizzontale, griglia 2x2 e il caratteristico layout a T.\n- Allineamento al pixel: il calcolo avanzato delle coordinate elimina cuciture da 1 px e artefatti sfocati.\n- Integrazione nativa: unisci le immagini direttamente dal feed di X con un clic, senza salvarle manualmente.\n- Esportazione senza perdite: preserva ogni pixel nella risoluzione originale, senza compressione né perdita di qualità.\n\n✂️ Divisore creativo a griglia (creatore di mosaici)\nSuddividi qualsiasi immagine grande in griglie standard (2x2 o personalizzate) ottimizzate per la vista multi-immagine di X.\n- Ottimizzazione \"Flusso continuo\" per X: calibrata per il sistema di anteprima di X (Twitter), così le parti si ricompongono in un'unica immagine continua nel feed.\n- Clic destro e dividi: invia subito qualsiasi immagine dal web al divisore direttamente dal menu contestuale del browser.\n- Narrazione visiva: crea effetti di rivelazione coerenti e coinvolgenti per i tuoi post.\n\n🚀 FUNZIONI AVANZATE:\n- Flusso rapido: passa dal feed all'area di lavoro in pochi secondi grazie all'integrazione nel browser.\n- Personalizzazione avanzata: regola con precisione spazi globali e locali, attiva la modalità scura e scegli sfondi personalizzati (inclusa la trasparenza).\n- Importazione semplice: supporta caricamento di file e incolla dagli appunti insieme all'integrazione nativa con X.\n- Esportazione in blocco: salva le tue creazioni in PNG, JPG o WebP ad alta qualità, oppure in un unico archivio ZIP ordinato.\n\n🔒 ATTENZIONE ALLA PRIVACY\nLe tue immagini non lasciano mai il browser. Tutta l'elaborazione avviene in locale sul tuo dispositivo: nessun caricamento remoto, nessun tracciamento, sicurezza totale.\n\nMigliora oggi stesso i tuoi contenuti su X con X-Puzzle-Kit.",
     "description": "Long description of the extension for store listing"
   },
   "stitching": {
-    "message": "Unione in corso...",
+    "message": "Unione...",
     "description": "Loading status during stitch generation"
   },
   "removeImage": {
@@ -32,11 +32,11 @@
     "description": "Tooltip for remove image"
   },
   "reset": {
-    "message": "Reimposta",
+    "message": "Ripristina",
     "description": "Reset button text"
   },
   "layoutScheme": {
-    "message": "Schema layout",
+    "message": "Layout",
     "description": "Section header for layout"
   },
   "layoutGrid": {
@@ -56,15 +56,15 @@
     "description": "Vertical layout label"
   },
   "exportSettings": {
-    "message": "Esportazione",
+    "message": "Esporta",
     "description": "Section header for export settings"
   },
   "backgroundColor": {
-    "message": "Colore BG",
+    "message": "Sfondo",
     "description": "Label for background color"
   },
   "transparent": {
-    "message": "Trasp.",
+    "message": "Trasparente",
     "description": "Transparent background option"
   },
   "white": {
@@ -80,7 +80,7 @@
     "description": "Label for global gap"
   },
   "imageSorting": {
-    "message": "Ordinamento",
+    "message": "Galleria",
     "description": "Section header for image sorting"
   },
   "localGap": {
@@ -100,11 +100,11 @@
     "description": "Tooltip for move down"
   },
   "hideImage": {
-    "message": "Nascondi",
+    "message": "Nascondi immagine",
     "description": "Tooltip for hide image"
   },
   "showImage": {
-    "message": "Mostra",
+    "message": "Mostra immagine",
     "description": "Tooltip for show image"
   },
   "processing": {
@@ -152,31 +152,31 @@
     "description": "Drag and drop instruction"
   },
   "gapRemoval": {
-    "message": "Ritaglia spazi originali",
+    "message": "Ritaglia bordi",
     "description": "Gap removal label"
   },
   "gapRemovalTip": {
-    "message": "Se l'immagine originale ha bordi o spazi integrati (come in manga o fumetti), attiva questa opzione per ritagliare automaticamente i pixel superflui durante la divisione.",
+    "message": "Se l'immagine originale ha bordi o spazi interni (come nei manga o fumetti), attiva questa opzione per ritagliarli automaticamente durante la divisione.",
     "description": "Gap removal description"
   },
   "rowCount": {
-    "message": "Numero righe (N)",
+    "message": "Righe (N)",
     "description": "Row count label"
   },
   "colCount": {
-    "message": "Numero colonne (N)",
+    "message": "Colonne (N)",
     "description": "Column count label"
   },
   "invalidSplitDimensions": {
-    "message": "L’immagine è troppo piccola per così tante parti con lo spazio selezionato. Riduci lo spazio o il numero di parti.",
+    "message": "L'immagine è troppo piccola per questo numero di parti e questo spazio. Riduci lo spazio o il numero di parti.",
     "description": "Shown when the slice count and gap leave no space for valid image slices"
   },
   "splitResult": {
-    "message": "Risultato divisione",
+    "message": "Risultato",
     "description": "Split result label"
   },
   "formatLabel": {
-    "message": "Formato di esportazione",
+    "message": "Formato",
     "description": "Export format label"
   },
   "iosWebpWarningTitle": {
@@ -184,11 +184,11 @@
     "description": "Title for iOS WebP warning"
   },
   "iosWebpWarning": {
-    "message": "Salvare immagini WebP nell'app Foto su iOS può causare problemi di compatibilità (alcune app potrebbero non visualizzarle correttamente). Si consiglia PNG. Vuoi comunque passare a WebP?",
+    "message": "Salvare immagini WebP nell'app Foto su iOS può causare problemi di compatibilità (alcune app potrebbero non mostrarle correttamente). Si consiglia PNG. Vuoi passare comunque a WebP?",
     "description": "Warning for iOS WebP compatibility"
   },
   "zipLabel": {
-    "message": "Scarica come ZIP",
+    "message": "Scarica ZIP",
     "description": "Zip download toggle label"
   },
   "zipTip": {
@@ -200,11 +200,11 @@
     "description": "Restore button text"
   },
   "twitterOptimize": {
-    "message": "Layout \"flusso continuo\" Twitter",
+    "message": "Flusso continuo",
     "description": "Twitter optimization toggle label"
   },
   "twitterOptimizeTip": {
-    "message": "Ottimizzato per il meccanismo di anteprima di Twitter. Garantisce che più parti si uniscano in un'unica \"immagine continua\" nella timeline.",
+    "message": "Ottimizzato per l'anteprima di X. Fa sì che più parti si ricompongano in un'unica immagine continua nel feed.",
     "description": "Twitter optimization tip"
   },
   "settings": {
@@ -212,15 +212,15 @@
     "description": "General settings section title"
   },
   "modeStitch": {
-    "message": "Unione",
+    "message": "Unisci",
     "description": "Stitch mode button"
   },
   "modeSplit": {
-    "message": "Divisione",
+    "message": "Dividi",
     "description": "Split mode button"
   },
   "support": {
-    "message": "Supporto",
+    "message": "Sostieni",
     "description": "Support section title"
   },
   "supportAfdian": {
@@ -240,11 +240,11 @@
     "description": "Hint for the jog dial controller"
   },
   "confirmRemoveImage": {
-    "message": "Sei sicuro di voler rimuovere questa immagine?",
+    "message": "Vuoi davvero rimuovere questa immagine?",
     "description": "Confirmation message when removing a single image"
   },
   "confirmClearAll": {
-    "message": "Sei sicuro di voler cancellare tutte le immagini? Questa azione non può essere annullata.",
+    "message": "Vuoi davvero cancellare tutte le immagini? L'azione non può essere annullata.",
     "description": "Confirmation message when clearing all images"
   },
   "clearAll": {
@@ -284,7 +284,7 @@
     "description": "Import button title"
   },
   "invalidUrl": {
-    "message": "URL non valido. Fornisci un link valido a un Tweet (X)",
+    "message": "URL non valido. Inserisci un link valido di X (Twitter).",
     "description": "Invalid URL tip"
   },
   "analyzingLink": {
@@ -292,11 +292,11 @@
     "description": "Analyzing link state"
   },
   "noImagesFound": {
-    "message": "Nessuna immagine importabile trovata in questo Tweet",
+    "message": "Nessuna immagine importabile trovata in questo post",
     "description": "No images found tip"
   },
   "downloadingImages": {
-    "message": "Download delle immagini",
+    "message": "Download immagini",
     "description": "Downloading images state"
   },
   "processingImages": {
@@ -304,15 +304,15 @@
     "description": "Processing images state"
   },
   "parseFailed": {
-    "message": "Impossibile analizzare il Tweet",
+    "message": "Impossibile analizzare il post",
     "description": "Parse failed tip"
   },
   "workerInvalidResponse": {
-    "message": "Il servizio di analisi ha restituito un formato imprevisto. Il Tweet potrebbe essere limitato o il servizio temporaneamente non disponibile.",
+    "message": "Il servizio di analisi ha restituito un formato imprevisto. Il post potrebbe essere limitato o il servizio temporaneamente non disponibile.",
     "description": "Tooltip for when JSON parsing fails or unexpected content is returned"
   },
   "workerStatusError": {
-    "message": "Il servizio di analisi non può temporaneamente elaborare questo Tweet (Errore: $status$).",
+    "message": "Il servizio di analisi non può elaborare temporaneamente questo post (Errore: $status$).",
     "description": "Tooltip for when worker returns non-200 status code",
     "placeholders": {
       "status": {
@@ -322,7 +322,7 @@
     }
   },
   "networkError": {
-    "message": "Connessione di rete non riuscita. Controlla le impostazioni internet.",
+    "message": "Connessione di rete non riuscita. Controlla la connessione internet.",
     "description": "Tooltip for network errors during fetch"
   },
   "import": {
@@ -354,7 +354,7 @@
     "description": "Calculated total gap including global and local"
   },
   "openSourcePage": {
-    "message": "Apri pagina sorgente",
+    "message": "Apri post originale",
     "description": "Tooltip for the source tweet link"
   },
   "invalidFormat": {
@@ -366,15 +366,15 @@
     "description": "Auto option for language/theme"
   },
   "themeSystem": {
-    "message": "Come il sistema",
+    "message": "Segui il sistema",
     "description": "System theme option"
   },
   "themeLight": {
-    "message": "Tema chiara",
+    "message": "Tema chiaro",
     "description": "Light theme option"
   },
   "themeDark": {
-    "message": "Tema scura",
+    "message": "Tema scuro",
     "description": "Dark theme option"
   },
   "themeLabel": {
@@ -382,11 +382,11 @@
     "description": "Label for theme selector"
   },
   "pwaVersionLabel": {
-    "message": "Versione Web (Mobile/Online)",
+    "message": "Versione Web (mobile/online)",
     "description": "PWA version label"
   },
   "pwaVersionTip": {
-    "message": "Usi il mobile o un browser senza estensione? Prova la nostra versione Web completa.",
+    "message": "Usi uno smartphone o un browser senza estensione? Prova la versione Web completa.",
     "description": "PWA version description"
   },
   "openWebVersion": {
@@ -398,7 +398,7 @@
     "description": "Extension version label"
   },
   "extensionVersionTip": {
-    "message": "Usi un browser desktop? Prova la nostra estensione per unire con un clic direttamente su X (Twitter).",
+    "message": "Su browser desktop? Prova l'estensione per unire immagini con un clic direttamente su X (Twitter).",
     "description": "Extension version description"
   },
   "openExtensionStore": {
@@ -410,7 +410,7 @@
     "description": "PWA update available tip"
   },
   "pwaUpdateReady": {
-    "message": "Aggiorna per le ultime funzionalità e correzioni",
+    "message": "Aggiorna per ottenere le ultime funzioni e correzioni",
     "description": "PWA update description"
   },
   "pwaRefresh": {
@@ -422,27 +422,27 @@
     "description": "PWA ignore button"
   },
   "pwaOfflineReady": {
-    "message": "L'app è pronta per l'uso offline",
+    "message": "App pronta per l'uso offline",
     "description": "PWA offline ready tip"
   },
   "layoutSchemeHelp": {
-    "message": "[icon:LayoutGrid] Griglia: per i social media\n[icon:Layout] A forma di T: per la fotografia artistica\n[icon:Rows] Verticale/Orizzontale: per panorami lunghi",
+    "message": "[icon:LayoutGrid] Griglia: per i social media\n[icon:Layout] A forma di T: per fotografia artistica\n[icon:Rows] Verticale/Orizzontale: per panorami lunghi",
     "description": "Layout help text"
   },
   "globalGapHelp": {
-    "message": "Imposta la larghezza dello spazio tra tutte le immagini. Valori negativi consentono la sovrapposizione.",
+    "message": "Imposta lo spazio tra tutte le immagini. I valori negativi consentono la sovrapposizione.",
     "description": "Global gap help"
   },
   "formatHelp": {
-    "message": "「PNG」Qualità originale, trasparenza, file più grande\n「JPG」Alta compressione, senza trasparenza, file più piccolo\n「WEBP」Alta qualità, trasparenza, scarsa compatibilità iOS",
+    "message": "PNG: qualità originale, trasparenza, file più grande\nJPG: alta compressione, senza trasparenza, file più piccolo\nWEBP: alta qualità, trasparenza, compatibilità iOS limitata",
     "description": "Help explanation for format selection"
   },
   "exportSettingsHelp": {
-    "message": "Esportazione personalizzata:\n「PNG」Qualità originale, trasparenza, file più grande\n「JPG」Alta compressione, senza trasparenza, file più piccolo\n「WEBP」Alta qualità, trasparenza, scarsa compatibilità iOS",
+    "message": "Esportazione personalizzata:\nPNG: qualità originale, trasparenza, file più grande\nJPG: alta compressione, senza trasparenza, file più piccolo\nWEBP: alta qualità, trasparenza, compatibilità iOS limitata",
     "description": "Comprehensive help for export settings section"
   },
   "twitterOptimizeHelp": {
-    "message": "Quando pubblichi più parti su X (Twitter), questo regola i bordi per un aspetto senza cuciture di \"un'unica immagine\" nei feed degli utenti.",
+    "message": "Quando pubblichi più parti su X (Twitter), regola i bordi per ottenere un effetto continuo da \"immagine unica\" nel feed.",
     "description": "Twitter optimization help"
   },
   "tutorialImportTitle": {
@@ -450,7 +450,7 @@
     "description": "Tutorial step 1 title"
   },
   "tutorialImportDesc": {
-    "message": "Clicca per caricare file locali, oppure usa l'icona del link per importare direttamente da un URL di X (Twitter).",
+    "message": "Clicca per caricare file locali oppure usa l'icona del link per importare da un URL di X (Twitter).",
     "description": "Tutorial step 1 description"
   },
   "tutorialLayoutTitle": {
@@ -458,7 +458,7 @@
     "description": "Tutorial step 2 title"
   },
   "tutorialLayoutDesc": {
-    "message": "Scegli un layout per le tue immagini. \"Griglia\" è consigliata per i post su X (Twitter).",
+    "message": "Scegli un layout per le immagini. \"Griglia\" è consigliato per i post su X (Twitter).",
     "description": "Tutorial step 2 description"
   },
   "tutorialControlTitle": {
@@ -466,7 +466,7 @@
     "description": "Tutorial step 3 title"
   },
   "tutorialControlDesc": {
-    "message": "Regola gli spazi globali/locali, o trascina la lista per riordinare le immagini.",
+    "message": "Regola gli spazi globali/locali o trascina l'elenco per riordinare le immagini.",
     "description": "Tutorial step 3 description"
   },
   "tutorialExportTitle": {
@@ -486,11 +486,11 @@
     "description": "Next button"
   },
   "localGapHelp": {
-    "message": "Regola lo spazio tra immagini specifiche. Perfetto per separare capitoli o nascondere \"easter egg\".",
+    "message": "Regola lo spazio tra immagini specifiche. Ideale per separare capitoli o nascondere dettagli.",
     "description": "Help explanation for local gap"
   },
   "imageSortingHelp": {
-    "message": "Trascina [icon:GripVertical] o clicca [icon:ChevronUp][icon:ChevronDown] per riordinare\nClicca [icon:Eye] per attivare la visibilità\nClicca i numeri per regolare gli spazi",
+    "message": "Trascina [icon:GripVertical] o clicca [icon:ChevronUp][icon:ChevronDown] per riordinare\nClicca [icon:Eye] per mostrare/nascondere\nClicca i numeri per regolare gli spazi",
     "description": "Comprehensive help for image sorting section"
   },
   "userGuideTitle": {
@@ -514,7 +514,7 @@
     "description": "Manual tab 3"
   },
   "guideiOSInstall": {
-    "message": "1. Integrazione avanzata\nDimentica la copia manuale. Tocca il pulsante qui sotto per aggiungere \"X-Puzzle-Kit\" alla tua libreria Comandi.\n2. Importazione rapida\nTocca questo Comando nel menu Condividi di X (Twitter) per estrarre automaticamente i link e passare senza interruzioni.",
+    "message": "1. Integrazione avanzata\nDimentica la copia manuale. Tocca il pulsante sotto per aggiungere \"X-Puzzle-Kit\" ai tuoi Comandi.\n2. Importazione rapida\nTocca questo Comando nel menu Condividi di X (Twitter) per estrarre i link e aprire subito l'app.",
     "description": "iOS Install Guide"
   },
   "installShortcutBtn": {
@@ -526,7 +526,7 @@
     "description": "iOS Shortcut installation tip"
   },
   "guideAndroidInstall": {
-    "message": "1. Installa la PWA (Progressive Web App)\nTocca \"Installa app\" nel menu del browser. Nessun download pesante dallo store.\n2. Condivisione nativa\nUna volta installata, condividi direttamente da X (Twitter) e seleziona \"X-Puzzle-Kit\" per importare.",
+    "message": "1. Installa la PWA (Progressive Web App)\nTocca \"Installa app\" nel menu del browser, senza scaricare dallo store.\n2. Condivisione nativa\nUna volta installata, condividi direttamente da X (Twitter) e seleziona \"X-Puzzle-Kit\" per importare.",
     "description": "Android installation guide"
   },
   "viewAndroidTutorial": {
@@ -534,23 +534,23 @@
     "description": "Android tutorial button text"
   },
   "guideExtensionStitch": {
-    "message": "Direttamente sotto qualsiasi post su X (Twitter) troverai il pulsante [icon]. Raccogli tutte le immagini all'istante ed entra in modalità puzzle con un clic.",
+    "message": "Sotto qualsiasi post su X (Twitter) troverai il pulsante [icon]. Raccogli tutte le immagini all'istante ed entra in modalità puzzle con un clic.",
     "description": "Extension stitch feature guide"
   },
   "guideExtensionSplit": {
-    "message": "Fai clic destro su qualsiasi immagine sul web e seleziona \"X-Puzzle-Kit: Dividi immagine\" per iniziare subito senza scaricare.",
+    "message": "Fai clic destro su qualsiasi immagine sul web e seleziona \"X-Puzzle-Kit: Dividi immagine\" per elaborarla subito senza scaricarla.",
     "description": "Extension split feature guide"
   },
   "guideFlowOptimization": {
-    "message": "Se attivato, lo strumento regola con precisione i rapporti delle parti per l'algoritmo di X (Twitter), garantendo un'unione senza cuciture nel feed.",
+    "message": "Se attivata, l'opzione calibra le proporzioni delle parti per l'algoritmo di X (Twitter), garantendo un'unione senza giunture nel feed.",
     "description": "Optimization feature guide"
   },
   "guideExtensionTitle": {
-    "message": "Unione immagini senza cuciture nei post",
+    "message": "Unione continua nei post",
     "description": "Manual card title 1"
   },
   "guideSplitTitle": {
-    "message": "Divisione istantanea con clic destro",
+    "message": "Divisione rapida con clic destro",
     "description": "Manual card title 2"
   },
   "guideLocalGapTitle": {
@@ -562,31 +562,31 @@
     "description": "PWA benefit section title"
   },
   "pwaBenefitIntegrated": {
-    "message": "• Integrazione continua: supporta il menu di condivisione di Android per importare più rapidamente da X.",
+    "message": "• Integrazione fluida: supporta il menu di condivisione Android per importare più velocemente da X.",
     "description": "PWA benefit: Android integration"
   },
   "pwaBenefitFullscreen": {
-    "message": "• Modalità a schermo intero: nasconde la barra degli indirizzi per regolazioni precise degli spazi su schermi grandi.",
+    "message": "• Schermo intero: nasconde la barra degli indirizzi per regolare con precisione gli spazi su schermi grandi.",
     "description": "PWA benefit: Full-screen focus"
   },
   "pwaBenefitIOSFix": {
-    "message": "• Integrazione con la piattaforma: ottimizzata a fondo per la PWA iOS per eliminare barre bianche e problemi di proporzioni.",
+    "message": "• Ottimizzazione iOS: calibrata per la PWA iOS per evitare bande bianche e problemi di proporzioni.",
     "description": "PWA benefit: iOS PWA optimization"
   },
   "guideNativeInstall": {
-    "message": "Installa la PWA per vedere \"X-Puzzle-Kit\" nel menu Condividi di X (Twitter) per l'importazione con un clic.",
+    "message": "Installa la PWA per vedere \"X-Puzzle-Kit\" nel menu Condividi di X (Twitter) e importare con un tocco.",
     "description": "Native install recommendation"
   },
   "pwaWhatIs": {
-    "message": "La PWA è un formato di app moderno che non richiede download dallo store. In sostanza un \"web con poteri da app\", occupa pochissimo spazio — la scelta leggera perfetta per il tuo dispositivo.",
+    "message": "La PWA è un formato di app moderno senza download dallo store. In pratica è un \"sito con funzioni da app\" che occupa pochissimo spazio: la scelta più leggera per il tuo dispositivo.",
     "description": "PWA explanation"
   },
   "guideTechnicalTitle": {
-    "message": "Ritaglia spazi originali",
+    "message": "Ritaglia bordi originali",
     "description": "Technical improvement title"
   },
   "guideTechnicalDesc": {
-    "message": "Se l'immagine originale ha bordi o spazi integrati (come nei manga), attiva questa opzione per ritagliare quei pixel e ottenere un risultato più pulito.",
+    "message": "Se l'immagine originale ha bordi o spazi interni (come nei manga), attiva questa opzione per ritagliarli e ottenere un risultato più pulito.",
     "description": "Technical improvement description"
   },
   "statusOfflineAvailable": {
@@ -598,7 +598,7 @@
     "description": "Troubleshooting section title"
   },
   "troubleshootingIncognito": {
-    "message": "La modalità di navigazione privata/incognito impedisce l'installazione della PWA. Usa la modalità normale e riprova.",
+    "message": "La navigazione privata/in incognito impedisce l'installazione della PWA. Passa alla modalità normale e riprova.",
     "description": "Warning about incognito mode"
   },
   "langZhCN": {
@@ -662,59 +662,59 @@
     "description": "Text for the simulator feature"
   },
   "viewDemoVideo": {
-    "message": "Guarda la condivisione continua",
+    "message": "Guarda demo condivisione",
     "description": "Button to see the smooth sharing experience demo"
   },
   "postToX": {
     "message": "Pubblica su X"
   },
   "postShareFiles": {
-    "message": "Apri menu di condivisione"
+    "message": "Apri menu condivisione"
   },
   "postShareHint": {
-    "message": "Se X compare nel menu di condivisione del dispositivo, selezionalo per inviare le immagini."
+    "message": "Se X compare nel menu di condivisione del dispositivo, selezionalo per condividere direttamente."
   },
   "postCopyImage": {
     "message": "Copia immagine"
   },
   "postCopied": {
-    "message": "Immagine copiata. Apri X e incollala."
+    "message": "Immagine copiata. Apri X e incolla."
   },
   "postCopyFailed": {
-    "message": "Impossibile copiare l’immagine. Scaricala."
+    "message": "Impossibile copiare l'immagine. Scaricala qui sotto."
   },
   "postDownloadImage": {
     "message": "Scarica immagine"
   },
   "postDownloadHint": {
-    "message": "Scarica l’immagine, apri X e aggiungila a un post."
+    "message": "Scarica l'immagine, poi apri X e aggiungila a un post."
   },
   "postOpenX": {
     "message": "Apri X"
   },
   "postComposerUnavailable": {
-    "message": "X non ha potuto aprire l’editor dei post. Riprova o scarica le parti."
+    "message": "Impossibile aprire l'editor dei post di X. Riprova o scarica qui sotto."
   },
   "postComposerDraft": {
-    "message": "C’è già una bozza aperta in X. Chiudila o completala, poi riprova."
+    "message": "C'è già una bozza aperta su X. Completa o svuota il post, poi riprova."
   },
   "postComposerAttachments": {
-    "message": "X non ha aggiunto tutte le parti. Controlla gli allegati in X o scarica quelle originali."
+    "message": "X non ha allegato tutte le parti. Controlla il post su X o scaricale qui sotto."
   },
   "postShareFailed": {
-    "message": "Il sistema non è riuscito a condividere queste immagini."
+    "message": "Impossibile condividere direttamente."
   },
   "postShareCountLimit": {
-    "message": "Questo gruppo contiene $1 immagini. Il browser può condividerne fino a $2 alla volta."
+    "message": "Ci sono $1 immagini, ma questo browser può condividerne fino a $2 alla volta."
   },
   "postShareSizeLimit": {
-    "message": "Queste immagini sono troppo grandi per essere condivise insieme da questo browser."
+    "message": "Troppo grande per la condivisione diretta in questo browser."
   },
   "postShareUnavailable": {
-    "message": "Questo browser non può condividere direttamente queste immagini."
+    "message": "La condivisione diretta non è supportata in questo browser."
   },
   "postDownloadZipHint": {
-    "message": "Lo ZIP contiene tutte le immagini. Estrailo, apri X e aggiungile a un unico post nell’ordine dei nomi dei file."
+    "message": "Scarica lo ZIP, estrailo, poi apri X e aggiungi le immagini a un unico post in ordine di nome file."
   },
   "postDownloadFailed": {
     "message": "Impossibile preparare il download. Riprova."
@@ -728,11 +728,11 @@
     "description": "Privacy policy link text"
   },
   "shortcutUpdateNote": {
-    "message": "Nuova versione disponibile! Ricorda di aggiornare il tuo Comando.",
+    "message": "Nuova versione disponibile! Ricorda di tenere aggiornato il tuo Comando.",
     "description": "Note shown in iOS Shortcuts when an update is available"
   },
   "dragMode": {
-    "message": "Modalità trascinamento",
+    "message": "Trascinamento",
     "description": "Label for drag mode control"
   },
   "dragModeUnified": {
@@ -744,11 +744,11 @@
     "description": "Individual drag mode option"
   },
   "contentScale": {
-    "message": "Scala contenuto",
+    "message": "Scala",
     "description": "Label for content scale slider"
   },
   "resetPosition": {
-    "message": "Reimposta posizione",
+    "message": "Ripristina pos.",
     "description": "Button text to reset image position"
   },
   "splitReplaceImage": {
@@ -760,7 +760,7 @@
     "description": "Tooltip for restore original image button"
   },
   "splitBackgroundTip": {
-    "message": "Se attivato, riempie con il colore di sfondo i bordi esposti derivanti dallo spostamento delle immagini.",
+    "message": "Se attivato, riempie con il colore di sfondo i bordi scoperti spostando le immagini.",
     "description": "Tooltip for split background fill option"
   }
 }

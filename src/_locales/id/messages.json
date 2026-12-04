@@ -4,7 +4,7 @@
     "description": "The name of the extension"
   },
   "appDesc": {
-    "message": "Gabungkan panorama atau pisahkan kisi untuk X (Twitter). Presisi piksel, dioptimalkan untuk timeline & tanpa kompresi.",
+    "message": "Gabungkan panorama atau pisah kisi untuk X (Twitter). Presisi piksel, optimal untuk timeline, kualitas tanpa kompresi.",
     "description": "The description of the extension"
   },
   "altLogo": {
@@ -20,7 +20,7 @@
     "description": "Alt text for the screenshot preview image in the user guide"
   },
   "longDescription": {
-    "message": "X-Puzzle-Kit adalah penggabung gambar dan pemisah kisi profesional yang dirancang khusus untuk pengguna X (Twitter), seniman digital, dan kolektor. Baik Anda merekonstruksi panorama multi-bagian atau menyiapkan pengungkapan kisi yang kreatif, X-Puzzle-Kit memastikan konten Anda tampil persis seperti yang diinginkan di timeline X.\n\n🌐 DUKUNGAN LINTAS PLATFORM:\nSelain ekstensi Chrome ini, kami menyediakan versi Web lengkap (https://x-puzzle-kit.pages.dev/) untuk penggunaan lancar di perangkat seluler, tablet, dan browser lain.\n\n✨ KEMAMPUAN INTI:\n\n🧵 Penggabungan Gambar Cerdas\nGabungkan gambar Tweet terpisah kembali ke panorama asli atau format panjang secara mulus.\n- Tata letak cerdas: dukungan penuh untuk Vertikal, Horizontal, Kisi 2x2, dan tata letak Bentuk T yang khas.\n- Presisi piksel: perhitungan koordinat canggih menghilangkan sambungan 1 piksel dan artefak buram.\n- Integrasi asli: gabungkan gambar langsung dari timeline X dengan satu klik — tanpa penyimpanan manual.\n- Ekspor tanpa kehilangan: mempertahankan setiap piksel dalam resolusi aslinya. Tanpa kompresi, tanpa penurunan kualitas.\n\n✂️ Pemisah Kisi Kreatif (Pembuat Mosaik)\nPecah gambar besar apa pun menjadi kisi terstandardisasi (2x2 atau kustom) yang dioptimalkan untuk tampilan multi-gambar X.\n- Optimasi \"Alur Mulus\" Twitter: dioptimalkan untuk mekanisme pratinjau Twitter. Memastikan beberapa bagian menyatu kembali menjadi satu \"gambar mulus\" di timeline dengan mencocokkan rasio pratinjau X secara sempurna.\n- Pisah dengan klik kanan: kirim gambar web apa pun ke pemisah secara instan langsung dari menu konteks browser.\n- Penceritaan terpadu: buat efek \"pengungkapan\" yang konsisten dan menarik untuk feed Anda.\n\n🚀 FITUR UNGGULAN:\n- Alur kerja lancar: dari timeline ke kanvas dalam hitungan detik dengan integrasi browser yang mendalam.\n- Kustomisasi profesional: sesuaikan jarak global/lokal, aktifkan Mode Gelap, dan pilih warna latar belakang khusus (termasuk transparansi).\n- Impor mudah: dukungan unggah file dan tempel dari clipboard bersama integrasi asli X.\n- Ekspor massal: simpan kreasi Anda sebagai PNG, JPG, atau WebP berkualitas tinggi, atau satu paket ZIP yang terorganisir.\n\n🔒 BERKOMITMEN PADA PRIVASI\nGambar Anda tidak pernah meninggalkan browser. Semua pemrosesan dilakukan secara lokal di perangkat Anda — tanpa unggahan jarak jauh, tanpa pelacakan, keamanan total.\n\nTingkatkan penceritaan X Anda dengan X-Puzzle-Kit hari ini.",
+    "message": "X-Puzzle-Kit adalah alat penggabung gambar dan pemisah kisi profesional yang dirancang khusus untuk pengguna X (Twitter), seniman digital, dan kolektor. Baik saat menyusun ulang panorama multi-bagian maupun menyiapkan tampilan kisi kreatif, X-Puzzle-Kit memastikan konten Anda tampil persis sesuai harapan di timeline X.\n\n🌐 DUKUNGAN LINTAS PLATFORM:\nSelain ekstensi Chrome ini, tersedia juga versi Web lengkap (https://x-puzzle-kit.pages.dev/) untuk penggunaan lancar di ponsel, tablet, dan browser lainnya.\n\n✨ KEMAMPUAN INTI:\n\n🧵 Penggabungan Gambar Cerdas\nSatukan kembali gambar postingan yang terpisah ke format panorama asli atau gambar panjang secara mulus.\n- Tata letak cerdas: dukungan penuh untuk Vertikal, Horizontal, Kisi 2x2, dan tata letak Bentuk T khas.\n- Presisi piksel: perhitungan koordinat akurat menghilangkan celah 1 piksel dan hasil buram.\n- Integrasi langsung: gabungkan gambar langsung dari timeline X dengan satu klik — tanpa perlu simpan manual.\n- Ekspor tanpa kompresi: mempertahankan setiap piksel pada resolusi aslinya. Tanpa kompresi, tanpa penurunan kualitas.\n\n✂️ Pemisah Kisi Kreatif (Pembuat Mosaik)\nPecah gambar besar apa pun menjadi kisi standar (2x2 atau kustom) yang dioptimalkan untuk tampilan multi-gambar X.\n- Optimasi \"Alur Mulus\" Twitter: dioptimalkan untuk mekanisme pratinjau X (Twitter). Memastikan potongan gambar menyatu kembali menjadi satu \"gambar mulus\" di timeline dengan rasio pratinjau yang pas.\n- Pisah via klik kanan: kirim gambar web apa pun ke pemisah secara instan langsung dari menu konteks browser.\n- Tampilan visual terpadu: buat efek sajian bertahap yang konsisten dan menarik untuk feed Anda.\n\n🚀 FITUR UNGGULAN:\n- Alur kerja cepat: berpindah dari timeline ke kanvas dalam hitungan detik berkat integrasi browser yang mendalam.\n- Kustomisasi profesional: atur jarak global/lokal secara presisi, aktifkan Mode Gelap, dan pilih warna latar khusus (termasuk transparan).\n- Impor praktis: mendukung unggah file, tempel dari papan klip, dan impor langsung dari X.\n- Ekspor massal: simpan karya sebagai file PNG, JPG, atau WebP berkualitas tinggi, atau dalam satu paket ZIP yang rapi.\n\n🔒 KOMITMEN PRIVASI\nGambar Anda tidak pernah meninggalkan browser. Semua pemrosesan dilakukan secara lokal di perangkat Anda — tanpa unggah ke server, tanpa pelacakan, sepenuhnya aman.\n\nSempurnakan sajian visual X Anda dengan X-Puzzle-Kit hari ini.",
     "description": "Long description of the extension for store listing"
   },
   "stitching": {
@@ -36,7 +36,7 @@
     "description": "Reset button text"
   },
   "layoutScheme": {
-    "message": "Skema tata letak",
+    "message": "Tata letak",
     "description": "Section header for layout"
   },
   "layoutGrid": {
@@ -60,11 +60,11 @@
     "description": "Section header for export settings"
   },
   "backgroundColor": {
-    "message": "Warna BG",
+    "message": "Warna latar",
     "description": "Label for background color"
   },
   "transparent": {
-    "message": "Transp.",
+    "message": "Transparan",
     "description": "Transparent background option"
   },
   "white": {
@@ -80,11 +80,11 @@
     "description": "Label for global gap"
   },
   "imageSorting": {
-    "message": "Urutkan",
+    "message": "Urutan gambar",
     "description": "Section header for image sorting"
   },
   "localGap": {
-    "message": "Jarak lokal",
+    "message": "Atur jarak lokal",
     "description": "Subtitle for image sorting"
   },
   "imageLabel": {
@@ -144,31 +144,31 @@
     "description": "Tip for selecting multiple images"
   },
   "addMoreImages": {
-    "message": "Tambah gambar",
+    "message": "Tambah gambar lagi",
     "description": "Button text to add more images when preview is empty"
   },
   "dragAndDropTip": {
-    "message": "Atau seret ke sini",
+    "message": "Atau seret dan lepas ke sini",
     "description": "Drag and drop instruction"
   },
   "gapRemoval": {
-    "message": "Potong jarak asli",
+    "message": "Pangkas jarak",
     "description": "Gap removal label"
   },
   "gapRemovalTip": {
-    "message": "Jika gambar asli Anda memiliki bingkai atau jarak bawaan (seperti pada manga atau komik), aktifkan ini untuk memotong piksel berlebih secara otomatis saat memisah.",
+    "message": "Jika gambar asli memiliki bingkai atau jarak bawaan (seperti manga atau komik), aktifkan fitur ini untuk memangkasnya otomatis saat memisah.",
     "description": "Gap removal description"
   },
   "rowCount": {
-    "message": "Jumlah baris (N)",
+    "message": "Jumlah baris",
     "description": "Row count label"
   },
   "colCount": {
-    "message": "Jumlah kolom (N)",
+    "message": "Jumlah kolom",
     "description": "Column count label"
   },
   "invalidSplitDimensions": {
-    "message": "Gambar terlalu kecil untuk jumlah potongan dengan jarak ini. Kurangi jarak atau jumlah potongan.",
+    "message": "Gambar terlalu kecil untuk jumlah potongan dan jarak ini. Kurangi jarak atau jumlah potongan.",
     "description": "Shown when the slice count and gap leave no space for valid image slices"
   },
   "splitResult": {
@@ -184,7 +184,7 @@
     "description": "Title for iOS WebP warning"
   },
   "iosWebpWarning": {
-    "message": "Menyimpan gambar WebP ke aplikasi Foto di iOS mungkin memiliki masalah kompatibilitas (beberapa aplikasi mungkin tidak menampilkannya dengan benar). PNG direkomendasikan. Apakah Anda tetap ingin beralih ke WebP?",
+    "message": "Menyimpan gambar WebP ke aplikasi Foto di iOS dapat menimbulkan masalah kompatibilitas (sebagian aplikasi mungkin tidak menampilkannya dengan benar). PNG lebih disarankan. Tetap beralih ke WebP?",
     "description": "Warning for iOS WebP compatibility"
   },
   "zipLabel": {
@@ -200,11 +200,11 @@
     "description": "Restore button text"
   },
   "twitterOptimize": {
-    "message": "Tata letak \"Alur Mulus\" Twitter",
+    "message": "Alur Mulus X",
     "description": "Twitter optimization toggle label"
   },
   "twitterOptimizeTip": {
-    "message": "Dioptimalkan untuk mekanisme pratinjau Twitter. Memastikan beberapa bagian menyatu kembali menjadi satu \"gambar mulus\" di timeline.",
+    "message": "Dioptimalkan untuk pratinjau X agar potongan gambar menyatu mulus sebagai satu gambar di timeline.",
     "description": "Twitter optimization tip"
   },
   "settings": {
@@ -232,11 +232,11 @@
     "description": "Context menu item title"
   },
   "extensionUpdatedRefresh": {
-    "message": "Ekstensi diperbarui. Silakan muat ulang halaman.",
+    "message": "Ekstensi diperbarui. Muat ulang halaman.",
     "description": "Message shown when extension context is invalidated"
   },
   "slideRefine": {
-    "message": "Geser untuk menyempurnakan",
+    "message": "Geser untuk presisi",
     "description": "Hint for the jog dial controller"
   },
   "confirmRemoveImage": {
@@ -252,7 +252,7 @@
     "description": "Clear all images button text"
   },
   "emptyImageText": {
-    "message": "Tidak ada gambar, klik untuk mengunggah",
+    "message": "Belum ada gambar, klik untuk mengunggah",
     "description": "Message shown when image list is empty"
   },
   "installTitle": {
@@ -276,7 +276,7 @@
     "description": "Native PWA install button text"
   },
   "pwaInstallDescNative": {
-    "message": "Instal aplikasi ke layar utama untuk pengalaman yang lebih baik.",
+    "message": "Instal aplikasi ke layar utama untuk pengalaman lebih nyaman.",
     "description": "Native PWA install description"
   },
   "importFromUrl": {
@@ -284,7 +284,7 @@
     "description": "Import button title"
   },
   "invalidUrl": {
-    "message": "URL tidak valid. Berikan tautan Tweet (X) yang valid",
+    "message": "URL tidak valid. Masukkan tautan postingan X (Twitter) yang benar.",
     "description": "Invalid URL tip"
   },
   "analyzingLink": {
@@ -292,7 +292,7 @@
     "description": "Analyzing link state"
   },
   "noImagesFound": {
-    "message": "Tidak ada gambar yang dapat diimpor di Tweet ini",
+    "message": "Tidak ada gambar yang dapat diimpor di postingan ini",
     "description": "No images found tip"
   },
   "downloadingImages": {
@@ -304,15 +304,15 @@
     "description": "Processing images state"
   },
   "parseFailed": {
-    "message": "Gagal mengurai Tweet",
+    "message": "Gagal memproses postingan",
     "description": "Parse failed tip"
   },
   "workerInvalidResponse": {
-    "message": "Layanan penguraian mengembalikan format yang tidak terduga. Tweet mungkin dibatasi atau layanan sementara tidak tersedia.",
+    "message": "Layanan pemrosesan mengembalikan format yang tidak terduga. Postingan mungkin dibatasi atau layanan sedang tidak tersedia.",
     "description": "Tooltip for when JSON parsing fails or unexpected content is returned"
   },
   "workerStatusError": {
-    "message": "Layanan penguraian sementara tidak dapat memproses Tweet ini (Error: $status$).",
+    "message": "Layanan pemrosesan sementara tidak dapat memproses postingan ini (Error: $status$).",
     "description": "Tooltip for when worker returns non-200 status code",
     "placeholders": {
       "status": {
@@ -322,7 +322,7 @@
     }
   },
   "networkError": {
-    "message": "Koneksi jaringan gagal. Periksa pengaturan internet Anda.",
+    "message": "Koneksi jaringan gagal. Periksa koneksi internet Anda.",
     "description": "Tooltip for network errors during fetch"
   },
   "import": {
@@ -366,15 +366,15 @@
     "description": "Auto option for language/theme"
   },
   "themeSystem": {
-    "message": "Ikuti Sistem",
+    "message": "Sistem",
     "description": "System theme option"
   },
   "themeLight": {
-    "message": "Mode Terang",
+    "message": "Terang",
     "description": "Light theme option"
   },
   "themeDark": {
-    "message": "Mode Gelap",
+    "message": "Gelap",
     "description": "Dark theme option"
   },
   "themeLabel": {
@@ -386,7 +386,7 @@
     "description": "PWA version label"
   },
   "pwaVersionTip": {
-    "message": "Menggunakan di seluler atau browser tanpa ekstensi? Coba versi Web lengkap kami.",
+    "message": "Menggunakan ponsel atau browser tanpa ekstensi? Coba versi Web lengkap kami.",
     "description": "PWA version description"
   },
   "openWebVersion": {
@@ -410,7 +410,7 @@
     "description": "PWA update available tip"
   },
   "pwaUpdateReady": {
-    "message": "Perbarui untuk fitur dan perbaikan terbaru",
+    "message": "Perbarui untuk mendapatkan fitur dan perbaikan terbaru.",
     "description": "PWA update description"
   },
   "pwaRefresh": {
@@ -422,27 +422,27 @@
     "description": "PWA ignore button"
   },
   "pwaOfflineReady": {
-    "message": "Aplikasi siap bekerja offline",
+    "message": "Aplikasi siap digunakan offline",
     "description": "PWA offline ready tip"
   },
   "layoutSchemeHelp": {
-    "message": "[icon:LayoutGrid] Kisi: untuk media sosial\n[icon:Layout] Bentuk T: untuk fotografi artistik\n[icon:Rows] Vertikal/Horizontal: untuk panorama panjang",
+    "message": "[icon:LayoutGrid] Kisi: Untuk media sosial\n[icon:Layout] Bentuk T: Untuk fotografi artistik\n[icon:Rows] Vertikal/Horizontal: Untuk panorama panjang",
     "description": "Layout help text"
   },
   "globalGapHelp": {
-    "message": "Atur lebar jarak antar semua gambar. Nilai negatif memungkinkan tumpang tindih.",
+    "message": "Atur jarak antar semua gambar. Nilai negatif memungkinkan gambar saling tumpang tindih.",
     "description": "Global gap help"
   },
   "formatHelp": {
-    "message": "「PNG」Kualitas asli, transparansi, lebih besar\n「JPG」Kompresi tinggi, tanpa transparansi, lebih kecil\n「WEBP」Kualitas tinggi, transparansi, kompatibilitas iOS buruk",
+    "message": "PNG: Kualitas asli, mendukung transparansi, ukuran lebih besar\nJPG: Kompresi tinggi, tanpa transparansi, ukuran lebih kecil\nWebP: Kualitas tinggi, mendukung transparansi, dukungan iOS terbatas",
     "description": "Help explanation for format selection"
   },
   "exportSettingsHelp": {
-    "message": "Ekspor yang dipersonalisasi:\n「PNG」Kualitas asli, transparansi, lebih besar\n「JPG」Kompresi tinggi, tanpa transparansi, lebih kecil\n「WEBP」Kualitas tinggi, transparansi, kompatibilitas iOS buruk",
+    "message": "Opsi ekspor:\nPNG: Kualitas asli, mendukung transparansi, ukuran lebih besar\nJPG: Kompresi tinggi, tanpa transparansi, ukuran lebih kecil\nWebP: Kualitas tinggi, mendukung transparansi, dukungan iOS terbatas",
     "description": "Comprehensive help for export settings section"
   },
   "twitterOptimizeHelp": {
-    "message": "Saat memposting beberapa bagian ke X (Twitter), ini menyesuaikan batas untuk tampilan \"satu gambar\" yang mulus di feed pengguna.",
+    "message": "Saat memposting beberapa potongan ke X (Twitter), opsi ini menyesuaikan tepi agar terlihat menyatu seperti \"Satu Gambar\" di feed.",
     "description": "Twitter optimization help"
   },
   "tutorialImportTitle": {
@@ -458,15 +458,15 @@
     "description": "Tutorial step 2 title"
   },
   "tutorialLayoutDesc": {
-    "message": "Pilih tata letak untuk gambar Anda. \"Kisi\" direkomendasikan untuk postingan X (Twitter).",
+    "message": "Pilih tata letak untuk gambar Anda. \"Kisi 2x2\" disarankan untuk postingan X (Twitter).",
     "description": "Tutorial step 2 description"
   },
   "tutorialControlTitle": {
-    "message": "Penyesuaian halus",
+    "message": "Atur Detail",
     "description": "Tutorial step 3 title"
   },
   "tutorialControlDesc": {
-    "message": "Sesuaikan jarak global/lokal, atau seret daftar untuk mengurutkan ulang gambar.",
+    "message": "Sesuaikan jarak global/lokal, atau seret daftar untuk mengubah urutan gambar.",
     "description": "Tutorial step 3 description"
   },
   "tutorialExportTitle": {
@@ -474,7 +474,7 @@
     "description": "Tutorial step 4 title"
   },
   "tutorialExportDesc": {
-    "message": "Terakhir, klik tombol untuk membuat dan menyimpan kreasi Anda!",
+    "message": "Terakhir, klik tombol di bawah untuk membuat dan menyimpan hasilnya!",
     "description": "Tutorial step 4 description"
   },
   "skipTutorial": {
@@ -486,11 +486,11 @@
     "description": "Next button"
   },
   "localGapHelp": {
-    "message": "Sesuaikan jarak antar gambar tertentu. Sempurna untuk memisahkan bab atau menyembunyikan \"easter egg\".",
+    "message": "Atur jarak antar gambar tertentu—cocok untuk memisahkan bagian atau menyembunyikan kejutan.",
     "description": "Help explanation for local gap"
   },
   "imageSortingHelp": {
-    "message": "Seret [icon:GripVertical] atau klik [icon:ChevronUp][icon:ChevronDown] untuk mengurutkan\nKlik [icon:Eye] untuk beralih visibilitas\nKlik angka untuk menyesuaikan jarak",
+    "message": "Seret [icon:GripVertical] atau klik [icon:ChevronUp][icon:ChevronDown] untuk mengurutkan\nKlik [icon:Eye] untuk menampilkan/menyembunyikan\nKlik angka untuk menyetel jarak",
     "description": "Comprehensive help for image sorting section"
   },
   "userGuideTitle": {
@@ -514,7 +514,7 @@
     "description": "Manual tab 3"
   },
   "guideiOSInstall": {
-    "message": "1. Integrasi Lanjutan\nLupakan penyalinan manual. Ketuk tombol di bawah untuk menambahkan \"X-Puzzle-Kit\" ke pustaka Pintasan Anda.\n2. Impor Cepat\nKetuk Pintasan ini di menu Bagikan X (Twitter) untuk mengekstrak tautan secara otomatis dan beralih dengan lancar.",
+    "message": "1. Pengaturan Cepat\nTak perlu salin manual. Ketuk di bawah untuk menambahkan \"X-Puzzle-Kit\" ke pustaka Pintasan Anda.\n2. Impor Sekali Ketuk\nPilih Pintasan ini di menu Bagikan X (Twitter) untuk mengambil tautan dan membukanya otomatis.",
     "description": "iOS Install Guide"
   },
   "installShortcutBtn": {
@@ -522,11 +522,11 @@
     "description": "iOS Shortcut installation button"
   },
   "installShortcutTip": {
-    "message": "Ketuk untuk mendapatkan Pintasan iOS resmi untuk impor sekali ketuk.",
+    "message": "Ketuk untuk mendapatkan Pintasan iOS resmi guna mengimpor dalam sekali ketuk.",
     "description": "iOS Shortcut installation tip"
   },
   "guideAndroidInstall": {
-    "message": "1. Instal PWA (Progressive Web App)\nKetuk \"Instal aplikasi\" di menu browser. Tidak perlu unduhan besar dari toko.\n2. Berbagi Asli\nSetelah dipasang, bagikan langsung dari X (Twitter) dan pilih \"X-Puzzle-Kit\" untuk mengimpor.",
+    "message": "1. Instal PWA (Progressive Web App)\nKetuk \"Instal aplikasi\" di menu browser—tanpa perlu mengunduh dari toko aplikasi.\n2. Berbagi Langsung\nSetelah terpasang, bagikan langsung dari X (Twitter) dan pilih \"X-Puzzle-Kit\" untuk mengimpor.",
     "description": "Android installation guide"
   },
   "viewAndroidTutorial": {
@@ -534,23 +534,23 @@
     "description": "Android tutorial button text"
   },
   "guideExtensionStitch": {
-    "message": "Tepat di bawah postingan X (Twitter) mana pun, Anda akan menemukan tombol [icon]. Ambil semua gambar secara instan dan masuk mode puzzle dengan satu klik.",
+    "message": "Tepat di bawah postingan X (Twitter) mana pun, klik tombol [icon] untuk mengambil semua gambar dan membuka mode gabung dalam sekali klik.",
     "description": "Extension stitch feature guide"
   },
   "guideExtensionSplit": {
-    "message": "Klik kanan gambar apa pun di web dan pilih \"X-Puzzle-Kit: Pisah Gambar\" untuk mulai memproses segera tanpa mengunduh.",
+    "message": "Klik kanan gambar apa pun di web dan pilih \"X-Puzzle-Kit: Pisah Gambar\" untuk langsung memproses tanpa mengunduh.",
     "description": "Extension split feature guide"
   },
   "guideFlowOptimization": {
-    "message": "Saat diaktifkan, alat ini menyempurnakan rasio bagian untuk algoritma X (Twitter), memastikan penggabungan mulus di feed.",
+    "message": "Saat diaktifkan, rasio potongan disetel khusus untuk algoritme X (Twitter) agar gambar menyatu mulus di feed.",
     "description": "Optimization feature guide"
   },
   "guideExtensionTitle": {
-    "message": "Penggabungan Gambar Mulus di Postingan",
+    "message": "Gabung Gambar Sekali Klik",
     "description": "Manual card title 1"
   },
   "guideSplitTitle": {
-    "message": "Pemisahan Instan dengan Klik Kanan",
+    "message": "Pisah Instan via Klik Kanan",
     "description": "Manual card title 2"
   },
   "guideLocalGapTitle": {
@@ -558,7 +558,7 @@
     "description": "Manual card title 3"
   },
   "pwaBenefitTitle": {
-    "message": "Mengapa Memasang PWA?",
+    "message": "Mengapa Menginstal PWA?",
     "description": "PWA benefit section title"
   },
   "pwaBenefitIntegrated": {
@@ -566,27 +566,27 @@
     "description": "PWA benefit: Android integration"
   },
   "pwaBenefitFullscreen": {
-    "message": "• Fokus Layar Penuh: menyembunyikan bilah alamat browser untuk penyesuaian jarak yang presisi di layar besar.",
+    "message": "• Fokus Layar Penuh: menyembunyikan bilah alamat browser agar penyetelan jarak lebih presisi di layar lebar.",
     "description": "PWA benefit: Full-screen focus"
   },
   "pwaBenefitIOSFix": {
-    "message": "• Integrasi Platform: dioptimalkan mendalam untuk PWA iOS guna menghilangkan bilah putih dan masalah rasio aspek.",
+    "message": "• Optimasi iOS: disesuaikan khusus untuk PWA iOS guna mencegah bilah putih dan masalah rasio aspek.",
     "description": "PWA benefit: iOS PWA optimization"
   },
   "guideNativeInstall": {
-    "message": "Instal PWA untuk melihat \"X-Puzzle-Kit\" di menu Bagikan X (Twitter) untuk impor sekali klik.",
+    "message": "Instal PWA agar \"X-Puzzle-Kit\" muncul di menu Bagikan X (Twitter) untuk impor sekali klik.",
     "description": "Native install recommendation"
   },
   "pwaWhatIs": {
-    "message": "PWA adalah format aplikasi modern yang tidak memerlukan unduhan dari toko. Pada dasarnya \"web dengan kemampuan aplikasi\", hampir tidak memakan penyimpanan — pilihan ringan yang sempurna untuk perangkat Anda.",
+    "message": "PWA adalah aplikasi web modern yang dipasang langsung dari browser tanpa toko aplikasi. Ringan dan hampir tidak memakan penyimpanan—pilihan praktis untuk perangkat Anda.",
     "description": "PWA explanation"
   },
   "guideTechnicalTitle": {
-    "message": "Potong jarak asli",
+    "message": "Pangkas jarak asli",
     "description": "Technical improvement title"
   },
   "guideTechnicalDesc": {
-    "message": "Jika gambar asli Anda memiliki bingkai atau jarak bawaan (seperti manga), aktifkan ini untuk memotong piksel tersebut agar hasil lebih bersih.",
+    "message": "Jika gambar asli memiliki bingkai atau jarak bawaan (seperti manga), aktifkan ini untuk memangkasnya agar hasil lebih bersih.",
     "description": "Technical improvement description"
   },
   "statusOfflineAvailable": {
@@ -598,7 +598,7 @@
     "description": "Troubleshooting section title"
   },
   "troubleshootingIncognito": {
-    "message": "Mode penjelajahan privat/penyamaran mencegah pemasangan PWA. Gunakan mode normal dan coba lagi.",
+    "message": "Mode penjelajahan privat/penyamaran memblokir pemasangan PWA. Beralihlah ke mode normal lalu coba lagi.",
     "description": "Warning about incognito mode"
   },
   "langZhCN": {
@@ -662,7 +662,7 @@
     "description": "Text for the simulator feature"
   },
   "viewDemoVideo": {
-    "message": "Lihat Berbagi Mulus",
+    "message": "Lihat Demo Berbagi",
     "description": "Button to see the smooth sharing experience demo"
   },
   "postToX": {
@@ -693,13 +693,13 @@
     "message": "Buka X"
   },
   "postComposerUnavailable": {
-    "message": "Tidak dapat membuka editor postingan X. Coba lagi atau unduh potongan gambar."
+    "message": "Tidak dapat membuka editor postingan X. Coba lagi atau unduh di bawah."
   },
   "postComposerDraft": {
     "message": "Sudah ada draf yang terbuka di X. Tutup atau selesaikan draf tersebut, lalu coba lagi."
   },
   "postComposerAttachments": {
-    "message": "X tidak menambahkan semua potongan gambar. Periksa lampiran di X atau unduh potongannya."
+    "message": "X tidak menambahkan semua potongan gambar. Periksa postingan di X atau unduh di bawah."
   },
   "postShareFailed": {
     "message": "Sistem tidak dapat membagikan gambar ini."
@@ -714,13 +714,13 @@
     "message": "Browser ini tidak dapat membagikan gambar secara langsung."
   },
   "postDownloadZipHint": {
-    "message": "File ZIP berisi semua gambar. Ekstrak isinya, buka X, lalu tambahkan gambar ke satu postingan sesuai urutan nama file."
+    "message": "Unduh ZIP, ekstrak isinya, lalu buka X dan tambahkan gambar ke satu postingan sesuai urutan nama file."
   },
   "postDownloadFailed": {
     "message": "Gagal menyiapkan unduhan. Coba lagi."
   },
   "privacyNotice": {
-    "message": "Privasi: versi Web menggunakan proxy aman untuk penguraian (tanpa log). Pemrosesan tetap lokal.",
+    "message": "Privasi: versi Web memakai proxy aman untuk memproses tautan (tanpa log). Pengolahan gambar tetap lokal.",
     "description": "Privacy notice at the bottom of web version sidebar"
   },
   "privacyPolicy": {
@@ -728,11 +728,11 @@
     "description": "Privacy policy link text"
   },
   "shortcutUpdateNote": {
-    "message": "Versi baru tersedia! Jangan lupa memperbarui Pintasan Anda.",
+    "message": "Versi baru tersedia! Pastikan Pintasan Anda selalu diperbarui.",
     "description": "Note shown in iOS Shortcuts when an update is available"
   },
   "dragMode": {
-    "message": "Mode Seret",
+    "message": "Mode seret",
     "description": "Label for drag mode control"
   },
   "dragModeUnified": {
@@ -740,11 +740,11 @@
     "description": "Unified drag mode option"
   },
   "dragModeIndividual": {
-    "message": "Individual",
+    "message": "Terpisah",
     "description": "Individual drag mode option"
   },
   "contentScale": {
-    "message": "Skala Konten",
+    "message": "Skala konten",
     "description": "Label for content scale slider"
   },
   "resetPosition": {
@@ -760,7 +760,7 @@
     "description": "Tooltip for restore original image button"
   },
   "splitBackgroundTip": {
-    "message": "Saat diaktifkan, mengisi tepi terbuka akibat memindahkan gambar dengan warna latar belakang.",
+    "message": "Isi tepi kosong dengan warna latar saat menggeser gambar.",
     "description": "Tooltip for split background fill option"
   }
 }

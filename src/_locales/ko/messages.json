@@ -1,10 +1,10 @@
 {
   "appName": {
-    "message": "X-Puzzle-Kit: X를 위한 이미지 병합 및 분할 도구",
+    "message": "X-Puzzle-Kit: X 이미지 병합 및 분할 도구",
     "description": "The name of the extension"
   },
   "appDesc": {
-    "message": "X (트위터) 전용 전문 툴킷. 이미지를 파노라마로 매끄럽게 병합하거나 이미지를 픽셀 단위로 완벽한 그리드로 분할하세요. X 타임라인에 최적화되며 원본 화질을 그대로 보존합니다。",
+    "message": "X (트위터)용 이미지 병합·분할 도구. 파노라마 이미지를 매끄럽게 잇거나 픽셀 단위로 정밀하게 그리드로 분할해 보세요. 타임라인 최적화와 무손실 저장을 지원합니다.",
     "description": "The description of the extension"
   },
   "altLogo": {
@@ -20,11 +20,11 @@
     "description": "Alt text for the screenshot preview image in the user guide"
   },
   "longDescription": {
-    "message": "X-Puzzle-Kit은 X(트위터) 사용자, 디지털 아티스트 및 수집가를 위해 특별히 설계된 전문 이미지 병합 및 그리드 분할 도구입니다. 여러 파트로 나누어진 파노라마를 재구성하거나 창의적인 그리드 공개를 준비할 때, X-Puzzle-Kit은 여러분의 콘텐츠가 X 타임라인에서 의도한 대로 정확하게 보이도록 보장합니다.\n\n🌐 크로스 플랫폼 지원:\n이 Chrome 확장 프로그램 외에도 모바일 기기, 태블릿 및 기타 브라우저에서 원활하게 사용할 수 있도록 모든 기능을 갖춘 웹 버전(https://x-puzzle-kit.pages.dev/)을 제공합니다.\n\n✨ 주요 기능:\n\n🧵 지능형 이미지 병합\n개별 트윗 이미지를 원래의 파노라마 또는 긴 형태의 형식으로 원활하게 다시 병합합니다.\n- 스마트 레이아웃: 수직, 수평, 2x2 그리드 및 고유한 T자형 레이아웃을 완벽하게 지원합니다.\n- 픽셀 완벽 정렬: 고급 좌표 계산으로 1px 이음새와 흐릿한 현상을 제거합니다.\n- 네이티브 통합: 수동 저장 없이 클릭 한 번으로 X 타임라인에서 이미지를 직접 병합할 수 있습니다.\n- 무손실 내보내기: 모든 픽셀을 원래 해상도로 보존합니다. 압축 및 화질 저하가 없습니다.\n\n✂️ 창의적인 그리드 분할기 (모자이크 메이커)\n모든 대형 이미지를 X 다중 이미지 디스플레이에 최적화된 표준 그리드(2x2 또는 맞춤형)로 분할합니다.\n- 트위터 \"심리스 플로우\" 최적화: 트위터의 미리보기 메커니즘에 최적화되었습니다. X의 미리보기 비율과 완벽하게 일치시켜 타임라인에서 여러 분할 이미지가 하나의 \"심리스 이미지\"로 다시 병합되도록 합니다.\n- 우클릭 및 분할: 브라우저 컨텍스트 메뉴에서 웹 이미지를 즉시 분할기로 직접 전송할 수 있습니다.\n- 통합 스토리텔링: 피드에 일관되고 매력적인 \"공개\" 효과를 만듭니다.\n\n🚀 강력한 기능:\n- 원활한 워크플로우: 깊은 브라우저 통합을 통해 타임라인에서 캔버스까지 몇 초 만에 이동할 수 있습니다.\n- 전문적인 맞춤 설정: 전역/지역 간격을 미세 조정하고, 다크 모드를 전환하며, 사용자 정의 배경색(투명도 포함)을 선택할 수 있습니다.\n- 간편한 가져오기: 네이티브 X 통합과 함께 파일 업로드 및 클립보드 붙여넣기를 지원합니다.\n- 일괄 내보내기: 결과물을 고품질 PNG, JPG, WebP 파일로 저장하거나 하나의 정리된 ZIP 패키지로 다운로드할 수 있습니다.\n\n🔒 개인 정보 보호 약속\n이미지는 브라우저를 절대 벗어나지 않습니다. 모든 처리는 사용자의 기기에서 로컬로 수행됩니다. 원격 업로드나 추적이 없으며 완전한 보안을 보장합니다.\n\n지금 바로 X-Puzzle-Kit으로 X 스토리텔링을 강화해 보세요.",
+    "message": "X-Puzzle-Kit은 X (트위터) 사용자, 일러스트레이터, 이미지 수집가를 위한 전문 이미지 병합 및 그리드 분할 도구입니다. 여러 장으로 나뉜 파노라마 이미지를 하나로 복원하거나 타임라인에 어울리는 분할 이미지를 만들 때, X-Puzzle-Kit으로 원하는 구도를 그대로 구현해 보세요.\n\n🌐 크로스 플랫폼 지원:\nChrome 확장 프로그램뿐만 아니라 모바일, 태블릿 및 다른 브라우저에서도 원활하게 사용할 수 있는 웹 버전(https://x-puzzle-kit.pages.dev/)을 제공합니다.\n\n✨ 주요 기능:\n\n🧵 스마트 이미지 병합\n여러 장으로 나뉜 트윗 이미지를 원래의 파노라마 또는 세로/가로 긴 이미지로 매끄럽게 합칩니다.\n- 다양한 레이아웃: 세로, 가로, 2x2 격자, 독창적인 T자형 레이아웃을 완벽하게 지원합니다.\n- 픽셀 단위 정밀 정렬: 정교한 좌표 계산으로 1px 틈새나 흐려짐 없이 선명하게 이어 붙입니다.\n- 네이티브 연동: 별도로 저장할 필요 없이 X 타임라인에서 클릭 한 번으로 이미지를 바로 불러와 병합합니다.\n- 무손실 내보내기: 원본 해상도의 모든 픽셀을 재압축이나 화질 저하 없이 그대로 보존합니다.\n\n✂️ 그리드 분할 도구\n큰 이미지를 X 다중 이미지 표시에 최적화된 표준 그리드(2x2 또는 사용자 지정)로 깔끔하게 나눕니다.\n- X '심리스 플로우' 최적화: X의 미리보기 비율에 맞춰 분할 이미지를 정교하게 조정하므로, 타임라인에서 여러 장이 하나의 매끄러운 이미지처럼 이어집니다.\n- 우클릭으로 바로 분할: 브라우저 우클릭 메뉴에서 웹 이미지를 즉시 분할 도구로 보낼 수 있습니다.\n- 일관된 연출: 피드에서 시선을 사로잡는 자연스러운 분할 효과를 손쉽게 완성합니다.\n\n🚀 편의 기능:\n- 빠른 작업 흐름: 브라우저 연동으로 타임라인에서 편집 캔버스까지 몇 초 만에 이동합니다.\n- 세밀한 맞춤 설정: 전체·개별 간격 미세 조정, 다크 모드, 투명 배경을 포함한 배경색 지정을 지원합니다.\n- 간편한 가져오기: X 페이지 연동은 물론 파일 업로드와 클립보드 붙여넣기를 지원합니다.\n- 일괄 내보내기: 고화질 PNG, JPG, WebP 저장 및 한 번에 내려받는 ZIP 압축 다운로드를 지원합니다.\n\n🔒 개인정보 보호\n이미지는 브라우저 밖으로 전송되지 않습니다. 모든 처리는 사용자 기기에서 로컬로 이루어지며, 원격 업로드나 추적 없이 안전하게 보호됩니다.\n\n지금 X-Puzzle-Kit으로 X 이미지 작업을 한층 더 완성도 높게 만들어 보세요.",
     "description": "Long description of the extension for store listing"
   },
   "stitching": {
-    "message": "연결 중...",
+    "message": "병합 중...",
     "description": "Loading status during stitch generation"
   },
   "removeImage": {
@@ -44,7 +44,7 @@
     "description": "2x2 layout label"
   },
   "layoutTShape": {
-    "message": "T형 (왼쪽)",
+    "message": "T형",
     "description": "T-Shape layout label"
   },
   "layoutHorizontal": {
@@ -100,7 +100,7 @@
     "description": "Tooltip for move down"
   },
   "hideImage": {
-    "message": "이미지 숨기기",
+    "message": "이미지 숨김",
     "description": "Tooltip for hide image"
   },
   "showImage": {
@@ -116,7 +116,7 @@
     "description": "Final download button text"
   },
   "stitchBtnTitle": {
-    "message": "이미지 연결",
+    "message": "이미지 병합",
     "description": "Tooltip for the stitch button embedded in Twitter"
   },
   "language": {
@@ -128,7 +128,7 @@
     "description": "Split button text"
   },
   "downloadAll": {
-    "message": "모두 다운로드",
+    "message": "모두 저장",
     "description": "Download all button text"
   },
   "selectImageTip": {
@@ -140,15 +140,15 @@
     "description": "Button text for uploading multiple images"
   },
   "selectImagesTip": {
-    "message": "병합할 이미지를 선택해 주세요",
+    "message": "병합할 이미지를 선택하세요",
     "description": "Tip for selecting multiple images"
   },
   "addMoreImages": {
-    "message": "이미지 추가하기",
+    "message": "이미지 추가",
     "description": "Button text to add more images when preview is empty"
   },
   "dragAndDropTip": {
-    "message": "또는 여기에 이미지를 드래그 앤 드롭 하세요",
+    "message": "또는 여기에 이미지를 드래그 앤 드롭하세요",
     "description": "Drag and drop instruction"
   },
   "gapRemoval": {
@@ -156,7 +156,7 @@
     "description": "Gap removal label"
   },
   "gapRemovalTip": {
-    "message": "이미지에 테두리나 간격(만화 등)이 있는 경우, 이를 활성화하면 분할 중에 해당 픽셀을 자동으로 잘라냅니다.",
+    "message": "이미지에 테두리나 여백(만화 등)이 있는 경우, 활성화하면 분할 시 불필요한 픽셀을 자동으로 잘라냅니다.",
     "description": "Gap removal description"
   },
   "rowCount": {
@@ -180,19 +180,19 @@
     "description": "Export format label"
   },
   "iosWebpWarningTitle": {
-    "message": "WebP 호환성 알림",
+    "message": "WebP 호환성 안내",
     "description": "Title for iOS WebP warning"
   },
   "iosWebpWarning": {
-    "message": "iOS에서 WebP 이미지를 사진 앱에 저장할 때 호환성 문제(일부 앱에서 표시되지 않음 등)가 발생할 수 있습니다. PNG 사용을 권장합니다. 그래도 WebP로 변경하시겠습니까?",
+    "message": "iOS에서 WebP 이미지를 사진 앱에 저장하면 호환성 문제(일부 앱에서 표시되지 않음 등)가 발생할 수 있습니다. PNG 사용을 권장합니다. 계속 WebP로 전환하시겠습니까?",
     "description": "Warning for iOS WebP compatibility"
   },
   "zipLabel": {
-    "message": "Zip으로 다운로드",
+    "message": "ZIP으로 저장",
     "description": "Zip download toggle label"
   },
   "zipTip": {
-    "message": "모든 이미지를 하나의 Zip 파일로 압축합니다",
+    "message": "모든 이미지를 하나의 ZIP 파일로 압축",
     "description": "Zip feature description"
   },
   "restore": {
@@ -200,11 +200,11 @@
     "description": "Restore button text"
   },
   "twitterOptimize": {
-    "message": "트위터 「한 장의 그림」 레이아웃 최적화",
+    "message": "심리스 최적화",
     "description": "Twitter optimization toggle label"
   },
   "twitterOptimizeTip": {
-    "message": "트위터 미리보기 메커니즘에 최적화되었습니다. 타임라인에서 여러 장의 이미지가 끊김 없이 연결되어 하나의 큰 이미지로 보이도록 합니다.",
+    "message": "X 미리보기 비율에 맞춰 여러 분할 이미지가 타임라인에서 하나의 큰 이미지처럼 자연스럽게 이어지도록 조정합니다.",
     "description": "Twitter optimization tip"
   },
   "settings": {
@@ -212,7 +212,7 @@
     "description": "General settings section title"
   },
   "modeStitch": {
-    "message": "연결",
+    "message": "병합",
     "description": "Stitch mode button"
   },
   "modeSplit": {
@@ -220,19 +220,19 @@
     "description": "Split mode button"
   },
   "support": {
-    "message": "후원",
+    "message": "지원",
     "description": "Support section title"
   },
   "supportAfdian": {
-    "message": "Afdian에서 후원하기",
+    "message": "Afdian에서 후원",
     "description": "Tooltip for the Afdian support link"
   },
   "contextMenuTitle": {
-    "message": "X-Puzzle-Kit: 이미지 나누기",
+    "message": "X-Puzzle-Kit: 이미지 분할",
     "description": "Context menu item title"
   },
   "extensionUpdatedRefresh": {
-    "message": "확장 프로그램이 업데이트되었습니다. 페이지를 새로 고치십시오.",
+    "message": "확장 프로그램이 업데이트되었습니다. 페이지를 새로고침하세요.",
     "description": "Message shown when extension context is invalidated"
   },
   "slideRefine": {
@@ -240,7 +240,7 @@
     "description": "Hint for the jog dial controller"
   },
   "confirmRemoveImage": {
-    "message": "이 이미지를 삭제하시겠습니까?",
+    "message": "이 이미지를 제거하시겠습니까?",
     "description": "Confirmation message when removing a single image"
   },
   "confirmClearAll": {
@@ -248,7 +248,7 @@
     "description": "Confirmation message when clearing all images"
   },
   "clearAll": {
-    "message": "모두 삭제",
+    "message": "전체 삭제",
     "description": "Clear all images button text"
   },
   "emptyImageText": {
@@ -260,15 +260,15 @@
     "description": "iOS install prompt title"
   },
   "installDesc": {
-    "message": "하단 공유 버튼을 눌러 「홈 화면에 추가」를 선택하세요.",
+    "message": "하단 공유 버튼을 누른 뒤 '홈 화면에 추가'를 선택하세요.",
     "description": "iOS install prompt description"
   },
   "installDescChrome": {
-    "message": "우측 상단 공유 버튼을 눌러 「홈 화면에 추가」를 선택하세요.",
+    "message": "우측 상단 공유 버튼을 누른 뒤 '홈 화면에 추가'를 선택하세요.",
     "description": "iOS Chrome install prompt description"
   },
   "installDescAndroid": {
-    "message": "브라우저 메뉴(오른쪽 위 또는 아래)를 누른 다음 「앱 설치」 또는 「홈 화면에 추가」를 선택하세요.",
+    "message": "브라우저 메뉴(오른쪽 위 또는 아래)를 누른 뒤 '앱 설치' 또는 '홈 화면에 추가'를 선택하세요.",
     "description": "Android install prompt description"
   },
   "pwaInstallBtn": {
@@ -276,7 +276,7 @@
     "description": "Native PWA install button text"
   },
   "pwaInstallDescNative": {
-    "message": "더 나은 환경을 위해 앱을 홈 화면에 설치하세요.",
+    "message": "더 쾌적한 사용을 위해 앱을 홈 화면에 설치하세요.",
     "description": "Native PWA install description"
   },
   "importFromUrl": {
@@ -284,7 +284,7 @@
     "description": "Import button title"
   },
   "invalidUrl": {
-    "message": "유효하지 않은 링크입니다. 올바른 트윗 (X) 링크를 제공해 주세요",
+    "message": "링크가 올바르지 않습니다. 유효한 X (Twitter) 게시물 링크를 입력해 주세요.",
     "description": "Invalid URL tip"
   },
   "analyzingLink": {
@@ -292,7 +292,7 @@
     "description": "Analyzing link state"
   },
   "noImagesFound": {
-    "message": "이 트윗에서 가져올 수 있는 이미지를 찾을 수 없습니다",
+    "message": "이 게시물에서 가져올 수 있는 이미지를 찾지 못했습니다.",
     "description": "No images found tip"
   },
   "downloadingImages": {
@@ -304,15 +304,15 @@
     "description": "Processing images state"
   },
   "parseFailed": {
-    "message": "트윗 분석에 실패했습니다",
+    "message": "게시물을 분석하지 못했습니다",
     "description": "Parse failed tip"
   },
   "workerInvalidResponse": {
-    "message": "분석 서비스가 예상치 못한 형식의 콘텐츠를 반환했습니다. 트윗이 제한되었거나 서비스가 일시적으로 중단되었을 수 있습니다.",
+    "message": "분석 서비스가 예상치 못한 형식의 응답을 반환했습니다. 게시물이 제한되었거나 서비스가 일시적으로 불안정할 수 있습니다.",
     "description": "Tooltip for when JSON parsing fails or unexpected content is returned"
   },
   "workerStatusError": {
-    "message": "분석 서비스가 이 트윗을 일시적으로 처리할 수 없습니다 (오류 코드: $status$).",
+    "message": "분석 서비스가 이 게시물을 일시적으로 처리할 수 없습니다 (오류: $status$).",
     "description": "Tooltip for when worker returns non-200 status code",
     "placeholders": {
       "status": {
@@ -322,7 +322,7 @@
     }
   },
   "networkError": {
-    "message": "네트워크 연결에 실패했습니다. 네트워크 설정을 확인해 주세요.",
+    "message": "네트워크 연결에 실패했습니다. 인터넷 설정을 확인해 주세요.",
     "description": "Tooltip for network errors during fetch"
   },
   "import": {
@@ -346,7 +346,7 @@
     "description": "Label for image resolution"
   },
   "clickToShowResolution": {
-    "message": "해상도를 보려면 클릭하세요",
+    "message": "클릭하여 해상도 보기",
     "description": "Tooltip hint for thumbnails"
   },
   "finalGap": {
@@ -366,7 +366,7 @@
     "description": "Auto option for language/theme"
   },
   "themeSystem": {
-    "message": "시스템 설정 유지",
+    "message": "시스템 설정 따름",
     "description": "System theme option"
   },
   "themeLight": {
@@ -382,27 +382,27 @@
     "description": "Label for theme selector"
   },
   "pwaVersionLabel": {
-    "message": "웹 온라인 버전",
+    "message": "웹 버전 (모바일 / 온라인)",
     "description": "PWA version label"
   },
   "pwaVersionTip": {
-    "message": "모바일이나 확장 프로그램이 없는 브라우저에서 사용하시나요? 모든 기능을 갖춘 웹 버전을 사용해 보세요.",
+    "message": "모바일이나 확장 프로그램이 없는 브라우저에서는 모든 기능을 갖춘 웹 버전을 이용해 보세요.",
     "description": "PWA version description"
   },
   "openWebVersion": {
-    "message": "새 창에서 웹 버전 열기",
+    "message": "웹 버전 열기",
     "description": "Open PWA button text"
   },
   "extensionVersionLabel": {
-    "message": "Chrome 브라우저 확장 프로그램",
+    "message": "Chrome 확장 프로그램",
     "description": "Extension version label"
   },
   "extensionVersionTip": {
-    "message": "PC 브라우저에서 사용하시나요? X (Twitter) 페이지에서 직접 원클릭으로 이미지를 병합할 수 있는 확장 프로그램을 사용해 보세요.",
+    "message": "PC 브라우저를 사용 중이라면 X (Twitter)에서 클릭 한 번으로 바로 병합하는 확장 프로그램을 이용해 보세요.",
     "description": "Extension version description"
   },
   "openExtensionStore": {
-    "message": "Chrome 웹 스토어 제공",
+    "message": "Chrome 웹 스토어로 이동",
     "description": "Open extension store button text"
   },
   "pwaUpdateAvailable": {
@@ -410,7 +410,7 @@
     "description": "PWA update available tip"
   },
   "pwaUpdateReady": {
-    "message": "최신 기능 및 수정을 위해 업데이트하십시오",
+    "message": "최신 기능과 수정 사항을 적용하려면 업데이트하세요.",
     "description": "PWA update description"
   },
   "pwaRefresh": {
@@ -422,35 +422,35 @@
     "description": "PWA ignore button"
   },
   "pwaOfflineReady": {
-    "message": "앱이 오프라인에서 작동할 준비가 되었습니다",
+    "message": "오프라인에서도 사용할 수 있습니다",
     "description": "PWA offline ready tip"
   },
   "layoutSchemeHelp": {
-    "message": "[icon:LayoutGrid] 격자: 소셜 미디어 게시에 적합\n[icon:Layout] T형: 예술적 사진 레이아웃\n[icon:Rows] 세로/가로: 긴 파노라마 이미지 결합",
+    "message": "[icon:LayoutGrid] 격자: SNS 게시용\n[icon:Layout] T형: 사진 작품 연출\n[icon:Rows] 세로/가로: 긴 파노라마 병합",
     "description": "Layout help text"
   },
   "globalGapHelp": {
-    "message": "모든 이미지 사이의 간격을 일괄 설정합니다. 음수 값을 입력하면 이미지를 겹치게 할 수 있습니다.",
+    "message": "모든 이미지 사이의 간격을 일괄 설정합니다. 음수 값을 입력하면 이미지를 겹칠 수 있습니다.",
     "description": "Global gap help"
   },
   "formatHelp": {
-    "message": "「PNG」최고 화질, 투명 지원, 용량 큼\n「JPG」고압축, 투명 불가, 용량 작음\n「WEBP」고화질, 투명 지원, iOS 호환성 주의",
+    "message": "PNG: 원본 화질, 투명 지원, 용량 큼\nJPG: 고압축, 투명 미지원, 용량 작음\nWEBP: 고화질, 투명 지원, iOS 호환성 주의",
     "description": "Help explanation for format selection"
   },
   "exportSettingsHelp": {
-    "message": "개인화 내보내기:\n「PNG」최고 화질, 투명 지원, 용량 큼\n「JPG」고압축, 투명 불가, 용량 작음\n「WEBP」고화질, 투명 지원, iOS 호환성 주의",
+    "message": "내보내기 형식 안내:\nPNG: 원본 화질, 투명 지원, 용량 큼\nJPG: 고압축, 투명 미지원, 용량 작음\nWEBP: 고화질, 투명 지원, iOS 호환성 주의",
     "description": "Comprehensive help for export settings section"
   },
   "twitterOptimizeHelp": {
-    "message": "X (Twitter)에 여러 장의 이미지를 게시할 때, 타임라인에서 이음새 없이 하나의 커다란 이미지처럼 보이도록 테두리와 간격을 미세 조정합니다.",
+    "message": "X (Twitter)에 여러 장의 분할 이미지를 올릴 때, 타임라인에서 이음새 없이 하나의 이미지처럼 보이도록 비율과 테두리를 미세 조정합니다.",
     "description": "Twitter optimization help"
   },
   "tutorialImportTitle": {
-    "message": "이미지 불러오기",
+    "message": "이미지 가져오기",
     "description": "Tutorial step 1 title"
   },
   "tutorialImportDesc": {
-    "message": "여기를 클릭하여 로컬 이미지를 업로드하거나, 링크 아이콘을 클릭하여 X (Twitter) URL에서 직접 이미지를 불러오세요.",
+    "message": "여기를 클릭해 로컬 이미지를 업로드하거나, 링크 아이콘을 눌러 X (Twitter) URL에서 바로 가져오세요.",
     "description": "Tutorial step 1 description"
   },
   "tutorialLayoutTitle": {
@@ -458,15 +458,15 @@
     "description": "Tutorial step 2 title"
   },
   "tutorialLayoutDesc": {
-    "message": "원하는 배치 방식을 선택하세요. X (Twitter) 게시용으로는 「그리드」를 추천합니다.",
+    "message": "원하는 배치를 선택하세요. X (Twitter) 게시용으로는 '격자'를 추천합니다.",
     "description": "Tutorial step 2 description"
   },
   "tutorialControlTitle": {
-    "message": "미세 조정",
+    "message": "세부 조정",
     "description": "Tutorial step 3 title"
   },
   "tutorialControlDesc": {
-    "message": "전체 또는 개별 간격을 조정하거나, 목록을 드래그하여 이미지 순서를 변경할 수 있습니다.",
+    "message": "전체 또는 개별 간격을 조정하고, 목록을 드래그해 이미지 순서를 바꿀 수 있습니다.",
     "description": "Tutorial step 3 description"
   },
   "tutorialExportTitle": {
@@ -474,7 +474,7 @@
     "description": "Tutorial step 4 title"
   },
   "tutorialExportDesc": {
-    "message": "마지막으로 하단 버튼을 클릭하여 결과물을 생성하고 저장하세요!",
+    "message": "마지막으로 아래 버튼을 눌러 완성된 이미지를 생성하고 저장하세요!",
     "description": "Tutorial step 4 description"
   },
   "skipTutorial": {
@@ -486,7 +486,7 @@
     "description": "Next button"
   },
   "localGapHelp": {
-    "message": "특정 이미지 사이의 간격을 개별적으로 조정합니다.",
+    "message": "특정 이미지 사이의 간격을 개별적으로 조정합니다. 장면 구분이나 숨겨진 연출에 유용합니다.",
     "description": "Help explanation for local gap"
   },
   "imageSortingHelp": {
@@ -502,83 +502,83 @@
     "description": "Finish button"
   },
   "tabPWA": {
-    "message": "웹 버전 / 모바일",
+    "message": "웹 / 모바일",
     "description": "Manual tab 1"
   },
   "tabExtension": {
-    "message": "브라우저 확장 프로그램",
+    "message": "확장 프로그램",
     "description": "Manual tab 2"
   },
   "tabFeatures": {
-    "message": "사용 팁",
+    "message": "활용 팁",
     "description": "Manual tab 3"
   },
   "guideiOSInstall": {
-    "message": "1. 경험의 업그레이드\n수동 복사는 이제 안녕. 아래 버튼을 눌러 「X-Puzzle-Kit」을 단축어에 추가하세요.\n2. 원클릭 가져오기\nX (Twitter) 공유 메뉴에서 「X-Puzzle-Kit」을 누르기만 하면 자동으로 링크를 추출하고 원활하게 이동합니다.",
+    "message": "1. 간편한 연동\n번거로운 복사는 이제 그만. 아래 버튼을 눌러 'X-Puzzle-Kit'을 단축어에 추가하세요.\n2. 빠른 가져오기\nX (Twitter) 공유 메뉴에서 이 단축어를 누르면 링크를 자동으로 추출해 바로 이동합니다.",
     "description": "iOS Install Guide"
   },
   "installShortcutBtn": {
-    "message": "단축어 설치",
+    "message": "iOS 단축어 설치",
     "description": "iOS Shortcut installation button"
   },
   "installShortcutTip": {
-    "message": "공식 iOS 단축어를 설치하여 클릭 한 번으로 이미지를 가져오세요.",
+    "message": "공식 iOS 단축어를 받아 한 번에 이미지를 가져오세요.",
     "description": "iOS Shortcut installation tip"
   },
   "guideAndroidInstall": {
-    "message": "1. 앱으로 설치\n브라우저 메뉴에서 「앱 설치」 또는 「홈 화면에 추가」를 클릭하여 네이티브 앱 경험을 누리세요.\n2. 네이티브 공유\n설치 후 X (Twitter)에서 공유를 누르고 앱 목록에서 「X-Puzzle-Kit」을 선택하면 바로 가져올 수 있습니다.",
+    "message": "1. PWA(프로그레시브 웹 앱) 설치\n브라우저 메뉴에서 '앱 설치' 또는 '홈 화면에 추가'를 선택하면 별도 스토어 다운로드 없이 설치됩니다.\n2. 시스템 공유\n설치 후 X (Twitter)에서 공유를 누르고 'X-Puzzle-Kit'을 선택하면 바로 가져올 수 있습니다.",
     "description": "Android installation guide"
   },
   "viewAndroidTutorial": {
-    "message": "설치 가이드 보기",
+    "message": "설치 안내",
     "description": "Android tutorial button text"
   },
   "guideExtensionStitch": {
-    "message": "X (Twitter) 게시물 하단에 [icon] 버튼이 표시됩니다. 클릭 한 번으로 모든 이미지를 캡처하고 퍼즐 모드로 입장하세요.",
+    "message": "X (Twitter) 게시물 하단의 [icon] 버튼을 누르면 모든 이미지를 즉시 불러와 병합 모드로 전환됩니다.",
     "description": "Extension stitch feature guide"
   },
   "guideExtensionSplit": {
-    "message": "웹 어디서든 이미지 우클릭 후 「X-Puzzle-Kit: 이미지 분할」을 선택하면 다운로드 없이 즉시 처리를 시작합니다.",
+    "message": "웹의 아무 이미지나 우클릭한 뒤 'X-Puzzle-Kit: 이미지 분할'을 선택하면 다운로드 없이 바로 분할할 수 있습니다.",
     "description": "Extension split feature guide"
   },
   "guideFlowOptimization": {
-    "message": "활성화 시 X (Twitter) 알고리즘에 맞춰 슬라이스 비율을 미세 조정합니다. 타임라인에서 이음새 없는 완벽한 한 장의 그림을 완성하세요.",
+    "message": "활성화하면 X (Twitter) 알고리즘에 맞춰 분할 비율을 미세 조정해 타임라인에서 매끄럽게 이어지도록 합니다.",
     "description": "Optimization feature guide"
   },
   "guideExtensionTitle": {
-    "message": "심리스 포스트 이미지 연결",
+    "message": "게시물 이미지 매끄럽게 병합",
     "description": "Manual card title 1"
   },
   "guideSplitTitle": {
-    "message": "우클릭 즉시 분할",
+    "message": "우클릭으로 즉시 분할",
     "description": "Manual card title 2"
   },
   "guideLocalGapTitle": {
-    "message": "슬라이스 간격의 정밀 제어",
+    "message": "정밀한 간격 제어",
     "description": "Manual card title 3"
   },
   "pwaBenefitTitle": {
-    "message": "왜 PWA를 설치해야 하나요?",
+    "message": "PWA를 설치하면 좋은 점",
     "description": "PWA benefit section title"
   },
   "pwaBenefitIntegrated": {
-    "message": "• 원활한 통합: Android 시스템 공유 메뉴를 지원하여 X에서 이미지를 더 빠르게 가져올 수 있습니다.",
+    "message": "• 시스템 연동: Android 공유 메뉴를 지원해 X에서 이미지를 더 빠르게 가져올 수 있습니다.",
     "description": "PWA benefit: Android integration"
   },
   "pwaBenefitFullscreen": {
-    "message": "• 몰입형 환경: 브라우저 주소창 없이 전체 화면으로 작업에 집중할 수 있습니다.",
+    "message": "• 전체 화면 집중: 브라우저 주소창을 숨겨 넓은 화면에서 간격을 정밀하게 조정할 수 있습니다.",
     "description": "PWA benefit: Full-screen focus"
   },
   "pwaBenefitIOSFix": {
-    "message": "• 뷰포트 최적화: iOS PWA 환경에 맞춰 하단 여백 및 화면 왜곡 문제를 완전히 해결했습니다.",
+    "message": "• 화면 최적화: iOS PWA 환경의 하단 여백과 비율 왜곡 문제를 완벽히 해결했습니다.",
     "description": "PWA benefit: iOS PWA optimization"
   },
   "guideNativeInstall": {
-    "message": "아래 「PWA 설치」 버튼을 눌러 완료하면 X (Twitter) 공유 메뉴에서 본 도구를 즉시 확인하고 원클릭으로 이미지를 가져올 수 있습니다。",
+    "message": "아래 '설치' 버튼을 눌러 PWA를 설치하면 X (Twitter) 공유 메뉴에서 'X-Puzzle-Kit'으로 바로 가져올 수 있습니다.",
     "description": "Native install recommendation"
   },
   "pwaWhatIs": {
-    "message": "PWA는 스토어 다운로드 없이 바로 사용하는 새로운 앱 형식입니다. 본질은 「앱의 기능을 갖춘 웹」으로, 저장 공간 부담 없이 가볍게 즐길 수 있는 최고의 선택입니다.",
+    "message": "PWA는 앱 스토어 없이 설치해 쓰는 최신 웹 앱 방식입니다. 저장 공간을 거의 차지하지 않으면서도 일반 앱처럼 가볍고 쾌적하게 사용할 수 있습니다.",
     "description": "PWA explanation"
   },
   "guideTechnicalTitle": {
@@ -586,19 +586,19 @@
     "description": "Technical improvement title"
   },
   "guideTechnicalDesc": {
-    "message": "이미지에 테두리나 간격(만화 등)이 있는 경우, 이 기능을 활성화하면 분할 중에 해당 픽셀을 자동으로 잘라내어 깔끔한 결과물을 얻을 수 있습니다.",
+    "message": "원본 이미지에 테두리나 여백(만화 등)이 있는 경우, 활성화하면 불필요한 픽셀을 잘라내 더 깔끔한 결과를 얻습니다.",
     "description": "Technical improvement description"
   },
   "statusOfflineAvailable": {
-    "message": "오프라인 모드 사용 가능",
+    "message": "오프라인 사용 가능",
     "description": "Status text shown when offline"
   },
   "troubleshootingTitle": {
-    "message": "설치할 수 없나요?",
+    "message": "설치가 안 되나요?",
     "description": "Troubleshooting section title"
   },
   "troubleshootingIncognito": {
-    "message": "시크릿/인코그니토 모드에서는 PWA를 설치할 수 없습니다. 일반 브라우징 모드에서 다시 시도해 주세요.",
+    "message": "시크릿(비공개) 브라우징 모드에서는 PWA를 설치할 수 없습니다. 일반 모드에서 다시 시도해 주세요.",
     "description": "Warning about incognito mode"
   },
   "langZhCN": {
@@ -662,7 +662,7 @@
     "description": "Text for the simulator feature"
   },
   "viewDemoVideo": {
-    "message": "환상적인 공유 체험하기",
+    "message": "공유 데모 보기",
     "description": "Button to see the smooth sharing experience demo"
   },
   "postToX": {
@@ -672,7 +672,7 @@
     "message": "공유 메뉴 열기"
   },
   "postShareHint": {
-    "message": "기기의 공유 메뉴에 X가 표시되면 선택해 이미지를 보낼 수 있습니다."
+    "message": "기기의 공유 메뉴에 X가 보이면 선택하여 바로 공유할 수 있습니다."
   },
   "postCopyImage": {
     "message": "이미지 복사"
@@ -687,40 +687,40 @@
     "message": "이미지 다운로드"
   },
   "postDownloadHint": {
-    "message": "이미지를 다운로드한 뒤 「X 열기」를 눌러 게시물에 추가해 주세요."
+    "message": "이미지를 다운로드한 뒤 X를 열어 게시물에 추가하세요."
   },
   "postOpenX": {
     "message": "X 열기"
   },
   "postComposerUnavailable": {
-    "message": "X 게시물 작성 화면을 열 수 없습니다. 다시 시도하거나 분할 이미지를 다운로드해 주세요."
+    "message": "X 게시물 작성 화면을 열지 못했습니다. 다시 시도하거나 아래에서 다운로드해 주세요."
   },
   "postComposerDraft": {
-    "message": "X에 이미 작성 중인 게시물이 있습니다. 닫거나 게시를 완료한 뒤 다시 시도해 주세요."
+    "message": "X에 작성 중인 게시물이 있습니다. 마무리하거나 비운 뒤 다시 시도해 주세요."
   },
   "postComposerAttachments": {
-    "message": "X에 분할 이미지를 모두 추가하지 못했습니다. X에 첨부된 이미지를 확인하거나 분할 이미지를 다운로드해 주세요."
+    "message": "X에 모든 분할 이미지를 첨부하지 못했습니다. X에서 첨부 상태를 확인하거나 아래에서 다운로드해 주세요."
   },
   "postShareFailed": {
-    "message": "시스템 공유 기능으로 이미지를 공유하지 못했습니다."
+    "message": "바로 공유하지 못했습니다."
   },
   "postShareCountLimit": {
-    "message": "이미지가 총 $1장입니다. 이 브라우저에서는 한 번에 최대 $2장까지 공유할 수 있습니다."
+    "message": "이미지가 $1장이지만 이 브라우저에서는 한 번에 최대 $2장까지 공유할 수 있습니다."
   },
   "postShareSizeLimit": {
-    "message": "이미지의 전체 용량이 이 브라우저에서 한 번에 공유할 수 있는 한도를 초과했습니다."
+    "message": "파일 크기가 너무 커서 이 브라우저에서 바로 공유할 수 없습니다."
   },
   "postShareUnavailable": {
-    "message": "이 브라우저에서는 이미지를 바로 공유할 수 없습니다."
+    "message": "이 브라우저에서는 직접 공유를 지원하지 않습니다."
   },
   "postDownloadZipHint": {
-    "message": "ZIP 파일에 모든 분할 이미지가 들어 있습니다. 압축을 푼 뒤 「X 열기」를 눌러 파일 이름 순서대로 한 게시물에 추가해 주세요."
+    "message": "ZIP 파일을 다운로드해 압축을 푼 뒤, X를 열어 파일 이름 순서대로 한 게시물에 추가하세요."
   },
   "postDownloadFailed": {
     "message": "다운로드를 준비하지 못했습니다. 다시 시도해 주세요."
   },
   "privacyNotice": {
-    "message": "개인정보: 웹 버전은 안전한 프록시로 분석(로그 없음). 처리는 항상 로컬에서 수행됩니다.",
+    "message": "개인정보 안내: 웹 버전은 로그를 남기지 않는 보안 프록시로 링크를 분석하며, 이미지 처리는 로컬에서 진행됩니다.",
     "description": "Privacy notice at the bottom of web version sidebar"
   },
   "privacyPolicy": {
@@ -728,7 +728,7 @@
     "description": "Privacy policy link text"
   },
   "shortcutUpdateNote": {
-    "message": "사용 가능한 새 버전이 있습니다! 업데이트를 확인하세요.",
+    "message": "새 버전이 있습니다! 단축어를 최신 상태로 유지해 주세요.",
     "description": "Note shown in iOS Shortcuts when an update is available"
   },
   "dragMode": {
@@ -736,7 +736,7 @@
     "description": "Label for drag mode control"
   },
   "dragModeUnified": {
-    "message": "통합",
+    "message": "전체",
     "description": "Unified drag mode option"
   },
   "dragModeIndividual": {
@@ -760,7 +760,7 @@
     "description": "Tooltip for restore original image button"
   },
   "splitBackgroundTip": {
-    "message": "활성화하면 이미지 이동 시 노출되는 가장자리를 배경색으로 채웁니다.",
+    "message": "활성화하면 이미지를 이동해 노출된 가장자리를 배경색으로 채웁니다.",
     "description": "Tooltip for split background fill option"
   }
 }

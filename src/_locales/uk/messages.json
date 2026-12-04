@@ -20,7 +20,7 @@
     "description": "Alt text for the screenshot preview image in the user guide"
   },
   "longDescription": {
-    "message": "X-Puzzle-Kit — професійний інструмент для зшивання зображень і розділення сіток, створений спеціально для користувачів X (Twitter), цифрових художників і колекціонерів. Чи відновлюєте ви багаточастинну панораму, чи готуєте креативне розкриття сітки — X-Puzzle-Kit гарантує, що ваш контент виглядатиме саме так, як задумано, у стрічці X.\n\n🌐 КРОСПЛАТФОРМНА ПІДТРИМКА:\nОкрім цього розширення для Chrome, ми пропонуємо повнофункціональну веб-версію (https://x-puzzle-kit.pages.dev/) для зручного використання на мобільних пристроях, планшетах та інших браузерах.\n\n✨ ОСНОВНІ МОЖЛИВОСТІ:\n\n🧵 Розумне зшивання зображень\nБезшовно об'єднуйте окремі зображення з твітів назад у вихідну панораму або довгий формат.\n- Розумні макети: повна підтримка вертикального, горизонтального, сітки 2x2 та фірмового T-подібного макета.\n- Піксельна точність: удосконалений розрахунок координат усуває шви в 1 піксель і розмитість.\n- Нативна інтеграція: зшивайте зображення прямо зі стрічки X одним кліком — без ручного збереження.\n- Експорт без втрат: зберігає кожен піксель у вихідній роздільній здатності. Без стиснення, без втрати якості.\n\n✂️ Креативне розділення сітки (творець мозаїки)\nРозбивайте будь-яке велике зображення на стандартизовані сітки (2x2 або власні), оптимізовані для показу кількох зображень у X.\n- Оптимізація «безшовного потоку» Twitter: налаштовано під механізм попереднього перегляду Twitter. Забезпечує зшивання кількох частин в одне «безшовне зображення» у стрічці завдяки точній відповідності пропорціям перегляду X.\n- Розділення правою кнопкою: миттєво надсилайте будь-яке зображення з інтернету до розділювача прямо з контекстного меню браузера.\n- Єдине оповідання: створюйте послідовні ефекти «розкриття» для своєї стрічки.\n\n🚀 ПОТУЖНІ ФУНКЦІЇ:\n- Плавний робочий процес: від стрічки до полотна за секунди завдяки глибокій інтеграції з браузером.\n- Професійне налаштування: точне регулювання глобальних і локальних відступів, темна тема та власні кольори фону (включно з прозорістю).\n- Простий імпорт: підтримка завантаження файлів і вставки з буфера обміну разом із нативною інтеграцією з X.\n- Пакетний експорт: зберігайте роботи як високоякісні PNG, JPG або WebP, чи одним ZIP-архівом.\n\n🔒 ПРИВАТНІСТЬ ПОНАД УСЕ\nВаші зображення ніколи не залишають браузер. Уся обробка виконується локально на вашому пристрої — без віддалених завантажень, без відстеження, повна безпека.\n\nПокращте свою розповідь у X разом із X-Puzzle-Kit вже сьогодні.",
+    "message": "X-Puzzle-Kit — професійний інструмент для зшивання зображень і розділення сіток, створений спеціально для користувачів X (Twitter), цифрових художників і колекціонерів. Відновлюєте багаточастинну панораму чи готуєте ефектну сітку-мозаїку — X-Puzzle-Kit подбає, щоб ваш контент виглядав у стрічці X саме так, як задумано.\n\n🌐 КРОСПЛАТФОРМНА ПІДТРИМКА:\nОкрім цього розширення для Chrome, ми пропонуємо повнофункціональну вебверсію (https://x-puzzle-kit.pages.dev/) для зручної роботи на смартфонах, планшетах та в інших браузерах.\n\n✨ ОСНОВНІ МОЖЛИВОСТІ:\n\n🧵 Розумне зшивання зображень\nБезшовно об'єднуйте окремі зображення з дописів назад у початкову панораму чи довгий формат.\n- Розумні макети: повна підтримка вертикального та горизонтального макетів, сітки 2x2 й фірмового T-подібного макета.\n- Піксельна точність: точний розрахунок координат усуває шви в 1 піксель і розмитість.\n- Нативна інтеграція: зшивайте зображення просто зі стрічки X одним кліком — без ручного збереження.\n- Експорт без втрат: зберігає кожен піксель у початковій роздільній здатності. Без стиснення та втрати якості.\n\n✂️ Креативне розділення сітки (конструктор мозаїки)\nРозбивайте будь-яке велике зображення на стандартні сітки (2x2 чи власні), оптимізовані для галерей у X.\n- Оптимізація «безшовного потоку» для X: налаштовано під алгоритм попереднього перегляду X (Twitter). Забезпечує поєднання фрагментів у єдине «безшовне зображення» у стрічці завдяки точним пропорціям.\n- Розділення правою кнопкою: миттєво надсилайте будь-яке зображення з мережі до розділювача прямо з контекстного меню браузера.\n- Цілісна подача: створюйте ефектні прев'ю-колажі для своєї стрічки.\n\n🚀 ПОТУЖНІ ФУНКЦІЇ:\n- Швидкий робочий процес: від стрічки до полотна за секунди завдяки глибокій інтеграції з браузером.\n- Гнучке налаштування: точне регулювання спільного й локальних відступів, темна тема та власні кольори фону (включно з прозорістю).\n- Зручний імпорт: завантаження файлів і вставлення з буфера обміну разом із нативною інтеграцією в X.\n- Пакетний експорт: зберігайте роботи у форматах PNG, JPG і WebP або єдиним ZIP-архівом.\n\n🔒 ПРИВАТНІСТЬ ПОНАД УСЕ\nВаші зображення ніколи не залишають браузер. Уся обробка виконується локально на вашому пристрої — без завантаження на сервери, без відстеження, повна безпека.\n\nВиведіть візуальні історії в X на новий рівень із X-Puzzle-Kit.",
     "description": "Long description of the extension for store listing"
   },
   "stitching": {
@@ -36,7 +36,7 @@
     "description": "Reset button text"
   },
   "layoutScheme": {
-    "message": "Схема макета",
+    "message": "Макет",
     "description": "Section header for layout"
   },
   "layoutGrid": {
@@ -44,7 +44,7 @@
     "description": "2x2 layout label"
   },
   "layoutTShape": {
-    "message": "T-подібна",
+    "message": "T-форма",
     "description": "T-Shape layout label"
   },
   "layoutHorizontal": {
@@ -64,7 +64,7 @@
     "description": "Label for background color"
   },
   "transparent": {
-    "message": "Прозор.",
+    "message": "Прозорий",
     "description": "Transparent background option"
   },
   "white": {
@@ -76,7 +76,7 @@
     "description": "Black background option"
   },
   "globalGap": {
-    "message": "Глобальний відступ",
+    "message": "Спільний відступ",
     "description": "Label for global gap"
   },
   "imageSorting": {
@@ -100,11 +100,11 @@
     "description": "Tooltip for move down"
   },
   "hideImage": {
-    "message": "Приховати",
+    "message": "Приховати зображення",
     "description": "Tooltip for hide image"
   },
   "showImage": {
-    "message": "Показати",
+    "message": "Показати зображення",
     "description": "Tooltip for show image"
   },
   "processing": {
@@ -144,7 +144,7 @@
     "description": "Tip for selecting multiple images"
   },
   "addMoreImages": {
-    "message": "Додати зображення",
+    "message": "Додати ще зображення",
     "description": "Button text to add more images when preview is empty"
   },
   "dragAndDropTip": {
@@ -152,19 +152,19 @@
     "description": "Drag and drop instruction"
   },
   "gapRemoval": {
-    "message": "Обрізати вихідні відступи",
+    "message": "Обрізати поля",
     "description": "Gap removal label"
   },
   "gapRemovalTip": {
-    "message": "Якщо ваше вихідне зображення має вбудовані рамки або відступи (як у манзі чи коміксах), увімкніть це, щоб автоматично обрізати зайві пікселі під час розділення.",
+    "message": "Якщо початкове зображення має вбудовані рамки або поля (як у манзі чи коміксах), увімкніть цю опцію, щоб автоматично обрізати зайві пікселі під час розділення.",
     "description": "Gap removal description"
   },
   "rowCount": {
-    "message": "Кількість рядків (N)",
+    "message": "Рядки (N)",
     "description": "Row count label"
   },
   "colCount": {
-    "message": "Кількість стовпців (N)",
+    "message": "Стовпці (N)",
     "description": "Column count label"
   },
   "invalidSplitDimensions": {
@@ -172,11 +172,11 @@
     "description": "Shown when the slice count and gap leave no space for valid image slices"
   },
   "splitResult": {
-    "message": "Результат розділення",
+    "message": "Результат",
     "description": "Split result label"
   },
   "formatLabel": {
-    "message": "Формат експорту",
+    "message": "Формат",
     "description": "Export format label"
   },
   "iosWebpWarningTitle": {
@@ -184,7 +184,7 @@
     "description": "Title for iOS WebP warning"
   },
   "iosWebpWarning": {
-    "message": "Збереження зображень WebP у застосунок «Фото» на iOS може мати проблеми із сумісністю (деякі застосунки можуть відображати їх неправильно). Рекомендується PNG. Ви все одно хочете перейти на WebP?",
+    "message": "Збереження зображень WebP у застосунок «Фото» на iOS може спричинити проблеми із сумісністю (деякі застосунки можуть відображати їх некоректно). Рекомендуємо PNG. Усе одно перейти на WebP?",
     "description": "Warning for iOS WebP compatibility"
   },
   "zipLabel": {
@@ -192,19 +192,19 @@
     "description": "Zip download toggle label"
   },
   "zipTip": {
-    "message": "Упакувати всі зображення в один ZIP-файл",
+    "message": "Упакувати всі зображення в один ZIP-архів",
     "description": "Zip feature description"
   },
   "restore": {
-    "message": "Відновити",
+    "message": "Скинути",
     "description": "Restore button text"
   },
   "twitterOptimize": {
-    "message": "Макет «безшовний потік» Twitter",
+    "message": "Безшовно для X",
     "description": "Twitter optimization toggle label"
   },
   "twitterOptimizeTip": {
-    "message": "Оптимізовано для механізму попереднього перегляду Twitter. Забезпечує зшивання кількох частин в одне «безшовне зображення» у стрічці.",
+    "message": "Оптимізовано під попередній перегляд X (Twitter): частини в стрічці виглядають як єдине безшовне зображення.",
     "description": "Twitter optimization tip"
   },
   "settings": {
@@ -232,19 +232,19 @@
     "description": "Context menu item title"
   },
   "extensionUpdatedRefresh": {
-    "message": "Розширення оновлено. Будь ласка, оновіть сторінку.",
+    "message": "Розширення оновлено. Оновіть сторінку.",
     "description": "Message shown when extension context is invalidated"
   },
   "slideRefine": {
-    "message": "Проведіть для точного налаштування",
+    "message": "Проведіть для налаштування",
     "description": "Hint for the jog dial controller"
   },
   "confirmRemoveImage": {
-    "message": "Ви впевнені, що хочете видалити це зображення?",
+    "message": "Видалити це зображення?",
     "description": "Confirmation message when removing a single image"
   },
   "confirmClearAll": {
-    "message": "Ви впевнені, що хочете очистити всі зображення? Цю дію не можна скасувати.",
+    "message": "Очистити всі зображення? Цю дію не можна скасувати.",
     "description": "Confirmation message when clearing all images"
   },
   "clearAll": {
@@ -252,31 +252,31 @@
     "description": "Clear all images button text"
   },
   "emptyImageText": {
-    "message": "Немає зображень, натисніть для завантаження",
+    "message": "Немає зображень — натисніть для завантаження",
     "description": "Message shown when image list is empty"
   },
   "installTitle": {
-    "message": "Додати на головний екран",
+    "message": "На головний екран",
     "description": "iOS install prompt title"
   },
   "installDesc": {
-    "message": "Натисніть кнопку «Поділитися» нижче, потім виберіть «На головний екран».",
+    "message": "Натисніть «Поділитися» внизу й виберіть «На початковий екран».",
     "description": "iOS install prompt description"
   },
   "installDescChrome": {
-    "message": "Натисніть кнопку «Поділитися» у правому верхньому куті, потім виберіть «На головний екран».",
+    "message": "Натисніть «Поділитися» у правому верхньому куті й виберіть «На початковий екран».",
     "description": "iOS Chrome install prompt description"
   },
   "installDescAndroid": {
-    "message": "Натисніть меню браузера (праворуч угорі або внизу), потім виберіть «Встановити застосунок» або «На головний екран».",
+    "message": "Відкрийте меню браузера (праворуч угорі або внизу) та виберіть «Установити застосунок» або «На головний екран».",
     "description": "Android install prompt description"
   },
   "pwaInstallBtn": {
-    "message": "Встановити",
+    "message": "Установити",
     "description": "Native PWA install button text"
   },
   "pwaInstallDescNative": {
-    "message": "Встановіть застосунок на головний екран для кращого досвіду.",
+    "message": "Установіть застосунок на головний екран для зручнішої роботи.",
     "description": "Native PWA install description"
   },
   "importFromUrl": {
@@ -284,7 +284,7 @@
     "description": "Import button title"
   },
   "invalidUrl": {
-    "message": "Невірний URL. Будь ласка, надайте дійсне посилання на твіт (X)",
+    "message": "Некоректний URL. Укажіть дійсне посилання на допис у X (Twitter).",
     "description": "Invalid URL tip"
   },
   "analyzingLink": {
@@ -292,7 +292,7 @@
     "description": "Analyzing link state"
   },
   "noImagesFound": {
-    "message": "У цьому твіті не знайдено зображень для імпорту",
+    "message": "У цьому дописі не знайдено зображень для імпорту",
     "description": "No images found tip"
   },
   "downloadingImages": {
@@ -304,15 +304,15 @@
     "description": "Processing images state"
   },
   "parseFailed": {
-    "message": "Не вдалося розібрати твіт",
+    "message": "Не вдалося обробити допис",
     "description": "Parse failed tip"
   },
   "workerInvalidResponse": {
-    "message": "Служба розбору повернула неочікуваний формат. Можливо, твіт обмежено, або служба тимчасово недоступна.",
+    "message": "Сервіс обробки повернув неочікуваний формат. Можливо, допис обмежено або сервіс тимчасово недоступний.",
     "description": "Tooltip for when JSON parsing fails or unexpected content is returned"
   },
   "workerStatusError": {
-    "message": "Служба розбору тимчасово не може обробити цей твіт (Помилка: $status$).",
+    "message": "Сервіс обробки тимчасово не може завантажити цей допис (Помилка: $status$).",
     "description": "Tooltip for when worker returns non-200 status code",
     "placeholders": {
       "status": {
@@ -322,11 +322,11 @@
     }
   },
   "networkError": {
-    "message": "Не вдалося підключитися до мережі. Перевірте налаштування інтернету.",
+    "message": "Помилка мережі. Перевірте підключення до інтернету.",
     "description": "Tooltip for network errors during fetch"
   },
   "import": {
-    "message": "Імпорт",
+    "message": "Імпортувати",
     "description": "Import action button"
   },
   "cancel": {
@@ -346,7 +346,7 @@
     "description": "Label for image resolution"
   },
   "clickToShowResolution": {
-    "message": "Натисніть, щоб побачити роздільну здатність",
+    "message": "Натисніть, щоб переглянути роздільну здатність",
     "description": "Tooltip hint for thumbnails"
   },
   "finalGap": {
@@ -354,11 +354,11 @@
     "description": "Calculated total gap including global and local"
   },
   "openSourcePage": {
-    "message": "Відкрити сторінку джерела",
+    "message": "Відкрити джерело",
     "description": "Tooltip for the source tweet link"
   },
   "invalidFormat": {
-    "message": "Невірний формат",
+    "message": "Некоректний формат",
     "description": "Error message for invalid input"
   },
   "auto": {
@@ -366,7 +366,7 @@
     "description": "Auto option for language/theme"
   },
   "themeSystem": {
-    "message": "Як у системі",
+    "message": "Системна",
     "description": "System theme option"
   },
   "themeLight": {
@@ -382,15 +382,15 @@
     "description": "Label for theme selector"
   },
   "pwaVersionLabel": {
-    "message": "Веб-версія (мобільні/онлайн)",
+    "message": "Вебверсія (мобільна/онлайн)",
     "description": "PWA version label"
   },
   "pwaVersionTip": {
-    "message": "Користуєтесь на мобільному або в браузері без розширення? Спробуйте повнофункціональну веб-версію.",
+    "message": "Користуєтесь на телефоні чи в браузері без розширення? Спробуйте повнофункціональну вебверсію.",
     "description": "PWA version description"
   },
   "openWebVersion": {
-    "message": "Відкрити веб-версію",
+    "message": "Відкрити вебверсію",
     "description": "Open PWA button text"
   },
   "extensionVersionLabel": {
@@ -398,7 +398,7 @@
     "description": "Extension version label"
   },
   "extensionVersionTip": {
-    "message": "Користуєтесь у браузері на комп'ютері? Спробуйте наше розширення для зшивання одним кліком прямо в X (Twitter).",
+    "message": "Користуєтесь браузером на комп'ютері? Спробуйте наше розширення для зшивання одним кліком просто в X (Twitter).",
     "description": "Extension version description"
   },
   "openExtensionStore": {
@@ -418,31 +418,31 @@
     "description": "PWA refresh button"
   },
   "pwaIgnore": {
-    "message": "Ігнорувати",
+    "message": "Пропустити",
     "description": "PWA ignore button"
   },
   "pwaOfflineReady": {
-    "message": "Застосунок готовий працювати офлайн",
+    "message": "Застосунок готовий до роботи офлайн",
     "description": "PWA offline ready tip"
   },
   "layoutSchemeHelp": {
-    "message": "[icon:LayoutGrid] Сітка: для соцмереж\n[icon:Layout] T-подібна: для художньої фотографії\n[icon:Rows] Вертикально/Горизонтально: для довгих панорам",
+    "message": "[icon:LayoutGrid] Сітка: для соцмереж\n[icon:Layout] T-форма: для художніх фото\n[icon:Rows] Вертикально/Горизонтально: для довгих панорам",
     "description": "Layout help text"
   },
   "globalGapHelp": {
-    "message": "Задайте ширину відступу між усіма зображеннями. Від'ємні значення дозволяють перекриття.",
+    "message": "Задайте ширину відступу між усіма зображеннями. Від'ємні значення створюють накладання.",
     "description": "Global gap help"
   },
   "formatHelp": {
-    "message": "「PNG」Оригінальна якість, прозорість, більший розмір\n「JPG」Високе стиснення, без прозорості, менший розмір\n「WEBP」Висока якість, прозорість, погана сумісність з iOS",
+    "message": "«PNG» Початкова якість, прозорість, більший розмір\n«JPG» Сильне стиснення, без прозорості, менший розмір\n«WEBP» Висока якість, прозорість, слабка сумісність з iOS",
     "description": "Help explanation for format selection"
   },
   "exportSettingsHelp": {
-    "message": "Персоналізований експорт:\n「PNG」Оригінальна якість, прозорість, більший розмір\n「JPG」Високе стиснення, без прозорості, менший розмір\n「WEBP」Висока якість, прозорість, погана сумісність з iOS",
+    "message": "Налаштування експорту:\n«PNG» Початкова якість, прозорість, більший розмір\n«JPG» Сильне стиснення, без прозорості, менший розмір\n«WEBP» Висока якість, прозорість, слабка сумісність з iOS",
     "description": "Comprehensive help for export settings section"
   },
   "twitterOptimizeHelp": {
-    "message": "Коли ви публікуєте кілька частин у X (Twitter), це коригує межі для безшовного вигляду «одного зображення» у стрічці користувачів.",
+    "message": "Під час публікації кількох фрагментів у X (Twitter) коригує межі, щоб у стрічці вони виглядали як єдине зображення.",
     "description": "Twitter optimization help"
   },
   "tutorialImportTitle": {
@@ -450,7 +450,7 @@
     "description": "Tutorial step 1 title"
   },
   "tutorialImportDesc": {
-    "message": "Натисніть, щоб завантажити локальні файли, або скористайтеся значком посилання для імпорту безпосередньо з URL X (Twitter).",
+    "message": "Натисніть, щоб завантажити локальні файли, або скористайтеся значком посилання для імпорту за URL допису з X (Twitter).",
     "description": "Tutorial step 1 description"
   },
   "tutorialLayoutTitle": {
@@ -458,7 +458,7 @@
     "description": "Tutorial step 2 title"
   },
   "tutorialLayoutDesc": {
-    "message": "Виберіть макет для зображень. «Сітка» рекомендується для публікацій у X (Twitter).",
+    "message": "Виберіть потрібний макет. Для публікацій у X (Twitter) найкраще підходить «Сітка».",
     "description": "Tutorial step 2 description"
   },
   "tutorialControlTitle": {
@@ -466,7 +466,7 @@
     "description": "Tutorial step 3 title"
   },
   "tutorialControlDesc": {
-    "message": "Налаштуйте глобальні/локальні відступи або перетягніть список, щоб змінити порядок зображень.",
+    "message": "Налаштуйте спільний і локальні відступи або перетягніть елементи списку, щоб змінити порядок.",
     "description": "Tutorial step 3 description"
   },
   "tutorialExportTitle": {
@@ -474,7 +474,7 @@
     "description": "Tutorial step 4 title"
   },
   "tutorialExportDesc": {
-    "message": "Нарешті, натисніть кнопку, щоб створити та зберегти свою роботу!",
+    "message": "Наприкінці натисніть кнопку, щоб зібрати та зберегти готову роботу!",
     "description": "Tutorial step 4 description"
   },
   "skipTutorial": {
@@ -486,23 +486,23 @@
     "description": "Next button"
   },
   "localGapHelp": {
-    "message": "Налаштуйте відступ між окремими зображеннями. Ідеально для розділення розділів або приховування «пасхалок».",
+    "message": "Налаштуйте відступ між окремими зображеннями. Зручно для розділення глав або приховування «пасхалок».",
     "description": "Help explanation for local gap"
   },
   "imageSortingHelp": {
-    "message": "Перетягніть [icon:GripVertical] або натисніть [icon:ChevronUp][icon:ChevronDown], щоб змінити порядок\nНатисніть [icon:Eye], щоб перемкнути видимість\nНатисніть на числа для точного налаштування відступів",
+    "message": "Перетягніть [icon:GripVertical] або натисніть [icon:ChevronUp][icon:ChevronDown], щоб змінити порядок\nНатисніть [icon:Eye], щоб приховати чи показати\nНатисніть на число для точного налаштування відступу",
     "description": "Comprehensive help for image sorting section"
   },
   "userGuideTitle": {
-    "message": "Посібник користувача",
+    "message": "Довідка та посібник",
     "description": "Guide dialog title"
   },
   "finishTutorial": {
-    "message": "Завершити",
+    "message": "Готово",
     "description": "Finish button"
   },
   "tabPWA": {
-    "message": "Веб / мобільні",
+    "message": "Веб / смартфон",
     "description": "Manual tab 1"
   },
   "tabExtension": {
@@ -514,43 +514,43 @@
     "description": "Manual tab 3"
   },
   "guideiOSInstall": {
-    "message": "1. Покращена інтеграція\nЗабудьте про ручне копіювання. Натисніть кнопку нижче, щоб додати «X-Puzzle-Kit» до своєї бібліотеки Команд.\n2. Швидкий імпорт\nНатисніть цю команду в меню «Поділитися» X (Twitter), щоб автоматично витягти посилання та перейти без зайвих кроків.",
+    "message": "1. Зручна інтеграція\nЗабудьте про ручне копіювання. Натисніть кнопку нижче, щоб додати «X-Puzzle-Kit» до бібліотеки «Швидких команд».\n2. Швидкий імпорт\nВиберіть цю команду в меню «Поділитися» в X (Twitter), щоб автоматично витягти посилання й одразу відкрити редактор.",
     "description": "iOS Install Guide"
   },
   "installShortcutBtn": {
-    "message": "Встановити команду iOS",
+    "message": "Установити команду iOS",
     "description": "iOS Shortcut installation button"
   },
   "installShortcutTip": {
-    "message": "Натисніть, щоб отримати офіційну команду iOS для імпорту одним дотиком.",
+    "message": "Натисніть, щоб додати офіційну команду iOS для імпорту одним дотиком.",
     "description": "iOS Shortcut installation tip"
   },
   "guideAndroidInstall": {
-    "message": "1. Встановіть PWA (прогресивний веб-застосунок)\nНатисніть «Встановити застосунок» у меню браузера. Не потрібно завантажувати з магазину.\n2. Нативний обмін\nПісля встановлення діліться прямо з X (Twitter) і виберіть «X-Puzzle-Kit» для імпорту.",
+    "message": "1. Установіть PWA (вебзастосунок)\nНатисніть «Установити застосунок» у меню браузера — завантаження з крамниці не потрібне.\n2. Системний обмін\nПісля встановлення натискайте «Поділитися» в X (Twitter) і вибирайте «X-Puzzle-Kit» для імпорту.",
     "description": "Android installation guide"
   },
   "viewAndroidTutorial": {
-    "message": "Посібник зі встановлення",
+    "message": "Інструкція зі встановлення",
     "description": "Android tutorial button text"
   },
   "guideExtensionStitch": {
-    "message": "Прямо під будь-якою публікацією в X (Twitter) ви знайдете кнопку [icon]. Миттєво зберіть усі зображення та увійдіть у режим пазла одним кліком.",
+    "message": "Просто під будь-яким дописом у X (Twitter) з'явиться кнопка [icon]. Натисніть її, щоб миттєво зібрати всі зображення в редактор.",
     "description": "Extension stitch feature guide"
   },
   "guideExtensionSplit": {
-    "message": "Клацніть правою кнопкою на будь-якому зображенні в інтернеті та виберіть «X-Puzzle-Kit: Розділити зображення», щоб одразу почати обробку без завантаження.",
+    "message": "Натисніть правою кнопкою миші на будь-яке зображення в мережі й виберіть «X-Puzzle-Kit: Розділити зображення», щоб одразу почати обробку без завантаження.",
     "description": "Extension split feature guide"
   },
   "guideFlowOptimization": {
-    "message": "Коли ввімкнено, інструмент точно налаштовує пропорції частин для алгоритму X (Twitter), забезпечуючи безшовне зшивання у стрічці.",
+    "message": "Коли опція ввімкнена, інструмент підганяє пропорції фрагментів під алгоритм X (Twitter) для безшовного відображення у стрічці.",
     "description": "Optimization feature guide"
   },
   "guideExtensionTitle": {
-    "message": "Безшовне зшивання зображень у публікаціях",
+    "message": "Безшовне зшивання з дописів",
     "description": "Manual card title 1"
   },
   "guideSplitTitle": {
-    "message": "Миттєве розділення правою кнопкою",
+    "message": "Швидке розділення правим кліком",
     "description": "Manual card title 2"
   },
   "guideLocalGapTitle": {
@@ -562,31 +562,31 @@
     "description": "PWA benefit section title"
   },
   "pwaBenefitIntegrated": {
-    "message": "• Безшовна інтеграція: підтримує системне меню «Поділитися» Android для швидшого імпорту з X.",
+    "message": "• Безшовна інтеграція: підтримує системне меню «Поділитися» в Android для швидкого імпорту з X.",
     "description": "PWA benefit: Android integration"
   },
   "pwaBenefitFullscreen": {
-    "message": "• Повноекранний режим: приховує адресний рядок браузера для точного налаштування відступів на великих екранах.",
+    "message": "• Повноекранний режим: приховує адресний рядок браузера для зручного налаштування відступів.",
     "description": "PWA benefit: Full-screen focus"
   },
   "pwaBenefitIOSFix": {
-    "message": "• Інтеграція з платформою: глибока оптимізація для iOS PWA, щоб усунути білі смуги та проблеми зі співвідношенням сторін.",
+    "message": "• Оптимізація під платформу: спеціальна адаптація для iOS PWA без білих смуг і спотворення пропорцій.",
     "description": "PWA benefit: iOS PWA optimization"
   },
   "guideNativeInstall": {
-    "message": "Встановіть PWA, щоб побачити «X-Puzzle-Kit» у меню «Поділитися» X (Twitter) для імпорту одним кліком.",
+    "message": "Установіть PWA, щоб «X-Puzzle-Kit» з'явився в меню «Поділитися» в X (Twitter) для імпорту одним кліком.",
     "description": "Native install recommendation"
   },
   "pwaWhatIs": {
-    "message": "PWA — це сучасний формат застосунків, який не потребує завантаження з магазину. По суті, це «веб із можливостями застосунку», що майже не займає пам'яті — ідеальний легкий вибір для вашого пристрою.",
+    "message": "PWA — сучасний формат вебзастосунків, що не потребує встановлення з крамниці. Це сайт із можливостями застосунку, який майже не займає пам'яті.",
     "description": "PWA explanation"
   },
   "guideTechnicalTitle": {
-    "message": "Обрізати вихідні відступи",
+    "message": "Обрізати початкові поля",
     "description": "Technical improvement title"
   },
   "guideTechnicalDesc": {
-    "message": "Якщо ваше вихідне зображення має вбудовані рамки або відступи (як у манзі), увімкніть це, щоб обрізати ці пікселі для чистішого результату.",
+    "message": "Якщо початкове зображення має вбудовані рамки чи поля (як у манзі), увімкніть цю опцію, щоб прибрати зайві пікселі.",
     "description": "Technical improvement description"
   },
   "statusOfflineAvailable": {
@@ -598,7 +598,7 @@
     "description": "Troubleshooting section title"
   },
   "troubleshootingIncognito": {
-    "message": "Режим приватного перегляду перешкоджає встановленню PWA. Будь ласка, використайте звичайний режим і спробуйте знову.",
+    "message": "У режимі приватного перегляду встановлення PWA недоступне. Перейдіть у звичайний режим і спробуйте знову.",
     "description": "Warning about incognito mode"
   },
   "langZhCN": {
@@ -662,7 +662,7 @@
     "description": "Text for the simulator feature"
   },
   "viewDemoVideo": {
-    "message": "Дивитися безшовний обмін",
+    "message": "Переглянути демо",
     "description": "Button to see the smooth sharing experience demo"
   },
   "postToX": {
@@ -672,7 +672,7 @@
     "message": "Відкрити меню «Поділитися»"
   },
   "postShareHint": {
-    "message": "Якщо в меню «Поділитися» на вашому пристрої є X, виберіть його, щоб надіслати зображення."
+    "message": "Якщо X є в меню «Поділитися» на вашому пристрої, виберіть його для прямого надсилання."
   },
   "postCopyImage": {
     "message": "Копіювати зображення"
@@ -687,40 +687,40 @@
     "message": "Завантажити зображення"
   },
   "postDownloadHint": {
-    "message": "Завантажте зображення, відкрийте X і додайте його до публікації."
+    "message": "Завантажте зображення, відкрийте X і додайте його до допису."
   },
   "postOpenX": {
     "message": "Відкрити X"
   },
   "postComposerUnavailable": {
-    "message": "Не вдалося відкрити редактор публікацій X. Спробуйте ще раз або завантажте частини."
+    "message": "Не вдалося відкрити редактор дописів X. Спробуйте ще раз або завантажте файли нижче."
   },
   "postComposerDraft": {
-    "message": "У X уже відкрито чернетку. Закрийте або завершіть її та спробуйте ще раз."
+    "message": "У X уже є незавершена чернетка. Завершіть або очистьте її та спробуйте ще раз."
   },
   "postComposerAttachments": {
-    "message": "X не додав усі частини. Перевірте вкладення в X або завантажте їх."
+    "message": "X прикріпив не всі фрагменти. Перевірте вкладення в X або завантажте файли нижче."
   },
   "postShareFailed": {
-    "message": "Не вдалося поділитися зображеннями через системне меню."
+    "message": "Не вдалося поділитися напряму."
   },
   "postShareCountLimit": {
-    "message": "Кількість зображень у наборі — $1. Браузер дозволяє поділитися не більш ніж $2 за раз."
+    "message": "Вибрано зображень: $1. Цей браузер дозволяє надіслати щонайбільше $2 за раз."
   },
   "postShareSizeLimit": {
-    "message": "Загальний розмір зображень перевищує ліміт браузера на одне надсилання."
+    "message": "Завеликий розмір для прямого надсилання в цьому браузері."
   },
   "postShareUnavailable": {
-    "message": "Цей браузер не може напряму поділитися зображеннями."
+    "message": "Пряме надсилання не підтримується в цьому браузері."
   },
   "postDownloadZipHint": {
-    "message": "ZIP-архів містить усі зображення. Розпакуйте його, відкрийте X і додайте зображення до однієї публікації в порядку назв файлів."
+    "message": "Завантажте ZIP-архів, розпакуйте його, відкрийте X і додайте зображення до одного допису в порядку назв файлів."
   },
   "postDownloadFailed": {
     "message": "Не вдалося підготувати завантаження. Спробуйте ще раз."
   },
   "privacyNotice": {
-    "message": "Приватність: веб-версія використовує безпечний проксі для розбору (без логів). Обробка залишається локальною.",
+    "message": "Приватність: вебверсія використовує захищений проксі без логів для обробки посилань. Уся обробка зображень локальна.",
     "description": "Privacy notice at the bottom of web version sidebar"
   },
   "privacyPolicy": {
@@ -728,11 +728,11 @@
     "description": "Privacy policy link text"
   },
   "shortcutUpdateNote": {
-    "message": "Доступна нова версія! Не забудьте оновити свою команду.",
+    "message": "Доступна нова версія! Не забудьте оновити команду.",
     "description": "Note shown in iOS Shortcuts when an update is available"
   },
   "dragMode": {
-    "message": "Режим перетягування",
+    "message": "Перетягування",
     "description": "Label for drag mode control"
   },
   "dragModeUnified": {
@@ -744,7 +744,7 @@
     "description": "Individual drag mode option"
   },
   "contentScale": {
-    "message": "Масштаб вмісту",
+    "message": "Масштаб",
     "description": "Label for content scale slider"
   },
   "resetPosition": {
@@ -760,7 +760,7 @@
     "description": "Tooltip for restore original image button"
   },
   "splitBackgroundTip": {
-    "message": "Коли ввімкнено, заповнює відкриті краї, що виникають від переміщення зображень, кольором фону.",
+    "message": "Заповнює кольором фону порожні краї, що виникають під час зміщення зображень.",
     "description": "Tooltip for split background fill option"
   }
 }

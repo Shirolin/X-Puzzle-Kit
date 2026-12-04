@@ -4,7 +4,7 @@
     "description": "The name of the extension"
   },
   "appDesc": {
-    "message": "专为推特 (X) 打造的拼图与切图工具。无缝拼接全景长图，或将图片拆分为像素级完美的网格——支持推特布局优化，确保原画质无损导出。",
+    "message": "专为 X (Twitter) 打造的拼图与切图工具。无缝拼接全景长图，或精准拆分为网格——支持信息流无缝布局优化，原画质无损导出。",
     "description": "The description of the extension"
   },
   "altLogo": {
@@ -20,7 +20,7 @@
     "description": "Alt text for the screenshot preview image in the user guide"
   },
   "longDescription": {
-    "message": "X-Puzzle-Kit 是一款专为推特 (X) 用户、数字艺术家及收藏家打造的专业拼图与切图工具箱。无论您是想还原多图推文中的全景长图，还是准备制作高效的网格展示，X-Puzzle-Kit 都能确保您的内容在推特动态（Timeline）得到理想呈现。\n\n🌐 全平台支持：\n除了此 Chrome 扩展程序，我们还提供功能完整的 Web 在线版（https://x-puzzle-kit.pages.dev/），方便您在手机、平板或其他浏览器中随时使用。\n\n✨ 核心功能：\n\n🧵 智能无缝拼图\n将推文中分散的图片重新拼接回其原始的全景或长图格式。\n- 布局方案：全面支持纵向、横向、田字格（2x2）以及独特的 T 型布局。\n- 像素级对齐：精准的坐标计算逻辑，有效消除接缝与模糊伪影，呈现清晰画质。\n- 原生集成：直接在推特页面上点击按钮发起拼接，省略手动下载步骤。\n- 无损导出：不进行二次压缩，保留每一颗像素的原始分辨率，细节分毫毕现。\n\n✂️ 创意切图助手\n将任何图片拆分为标准网格（2x2 或自定义），完美适配推特的多图展示机制。\n- 推特「一图流」布局优化：自动适配推特预览机制，让多张切图在信息流中完美严丝合缝，拼出一张完整大图。\n- 右键即刻拆分：在网页中右键点击图片，即可直接发送至拆分工具进行处理。\n- 统一视觉效果：为您的网格推文创造一致的展示效果，提升推文吸引力。\n\n🚀 实用特性：\n- 高效操作流：深度集成于浏览器，从发现推文到生成图片仅需数秒。\n- 灵活选项：微调全局或局部间距，支持深色模式，可自定义背景颜色（支持透明）。\n- 多样化导入：支持文件上传、剪贴板粘贴以及推特页面直接导入。\n- 批量导出：支持高质量 PNG、JPG、WebP 下载，或一键打包为 ZIP 压缩包。\n\n🔒 隐私保护\n所有图片处理均在您的本地浏览器中完成。图片不会上传到任何远程服务器——无追踪、无记录，保护您的创作隐私。\n\n立即使用 X-Puzzle-Kit 提升您的推特配图效率。",
+    "message": "X-Puzzle-Kit 是一款专为 X (Twitter) 用户、数字插画师与图片收藏者打造的专业拼图与切图工具。无论是还原多图帖子的全景长图，还是制作吸睛的网格拼接展示，X-Puzzle-Kit 都能确保您的作品在时间线中精准呈现。\n\n🌐 全平台支持：\n除了 Chrome 扩展程序，我们还提供功能完整的 Web 在线版（https://x-puzzle-kit.pages.dev/），方便您在手机、平板或其他浏览器中随时使用。\n\n✨ 核心功能：\n\n🧵 智能无缝拼图\n将帖子中分散的图片重新拼接为完整的全景图或长图。\n- 布局方案：全面支持纵向、横向、田字格（2x2）以及独特的 T 型布局。\n- 像素级对齐：精准的坐标计算逻辑，有效消除接缝与模糊伪影，呈现清晰画质。\n- 原生集成：直接在 X 页面点击按钮即可发起拼图，无需手动下载。\n- 无损导出：不进行二次压缩，保留每一像素的原始分辨率，细节分毫毕现。\n\n✂️ 创意拆图助手\n将任意图片拆分为标准网格（2x2 或自定义），完美适配 X 多图展示规则。\n- 无缝流布局优化：精准匹配 X 预览比例，让多张切图在时间线中严丝合缝，宛如一张完整大图。\n- 右键即刻拆图：在网页中右键点击图片，即可直接发送至拆图工具处理。\n- 连贯视觉表现：为多图帖子打造连贯的「拼图揭晓」效果，更具视觉冲击力。\n\n🚀 更多特性：\n- 高效工作流：深度集成于浏览器，从浏览帖子到导入画布一气呵成。\n- 灵活自定义：微调全局或局部留白，支持深色模式，可自定义背景颜色（支持透明）。\n- 多样化导入：支持文件上传、剪贴板粘贴以及 X 页面直接导入。\n- 批量导出：支持高质量 PNG、JPG、WebP 导出，或一键打包为 ZIP 压缩包。\n\n🔒 隐私保护\n所有图片处理均在您的本地浏览器中完成，绝不上传至任何远程服务器——无追踪、无记录，守护您的创作隐私。\n\n立即使用 X-Puzzle-Kit，让您的 X 多图创作更出彩。",
     "description": "Long description of the extension for store listing"
   },
   "stitching": {
@@ -44,7 +44,7 @@
     "description": "2x2 layout label"
   },
   "layoutTShape": {
-    "message": "T型(左)",
+    "message": "T 型",
     "description": "T-Shape layout label"
   },
   "layoutHorizontal": {
@@ -60,7 +60,7 @@
     "description": "Section header for export settings"
   },
   "backgroundColor": {
-    "message": "底色",
+    "message": "背景色",
     "description": "Label for background color"
   },
   "transparent": {
@@ -76,7 +76,7 @@
     "description": "Black background option"
   },
   "globalGap": {
-    "message": "全局间距",
+    "message": "全局留白",
     "description": "Label for global gap"
   },
   "imageSorting": {
@@ -84,7 +84,7 @@
     "description": "Section header for image sorting"
   },
   "localGap": {
-    "message": "局部间距",
+    "message": "调整局部留白",
     "description": "Subtitle for image sorting"
   },
   "imageLabel": {
@@ -112,7 +112,7 @@
     "description": "Button text while processing"
   },
   "stitchAndDownload": {
-    "message": "立即拼接并下载",
+    "message": "拼接并下载",
     "description": "Final download button text"
   },
   "stitchBtnTitle": {
@@ -132,7 +132,7 @@
     "description": "Download all button text"
   },
   "selectImageTip": {
-    "message": "请选择一张图片进行拆分",
+    "message": "请选择要拆分的图片",
     "description": "Select image tip"
   },
   "uploadImages": {
@@ -140,23 +140,23 @@
     "description": "Button text for uploading multiple images"
   },
   "selectImagesTip": {
-    "message": "请选择要拼接的多张图片",
+    "message": "请选择要拼接的图片",
     "description": "Tip for selecting multiple images"
   },
   "addMoreImages": {
-    "message": "继续添加图片",
+    "message": "添加更多图片",
     "description": "Button text to add more images when preview is empty"
   },
   "dragAndDropTip": {
-    "message": "或直接拖拽图片到此处",
+    "message": "或拖拽图片到此处",
     "description": "Drag and drop instruction"
   },
   "gapRemoval": {
-    "message": "消除原图间隙",
+    "message": "去除原图间隙",
     "description": "Gap removal label"
   },
   "gapRemovalTip": {
-    "message": "当您的图片自带边框或间距（如漫画、拼接图）时，开启此功能可以自动裁掉指定像素的“废像素”，使生成的切片更纯净。",
+    "message": "若原图自带边框或留白（如漫画分格），开启后将在拆图时自动裁除多余像素。",
     "description": "Gap removal description"
   },
   "rowCount": {
@@ -168,7 +168,7 @@
     "description": "Column count label"
   },
   "invalidSplitDimensions": {
-    "message": "图片尺寸过小，无法按所选间距切出这么多张。请减小间距或减少切图数量。",
+    "message": "图片尺寸过小，无法按当前间隙与份数拆分。请减小间隙或减少拆分数量。",
     "description": "Shown when the slice count and gap leave no space for valid image slices"
   },
   "splitResult": {
@@ -184,15 +184,15 @@
     "description": "Title for iOS WebP warning"
   },
   "iosWebpWarning": {
-    "message": "iOS 系统保存 WebP 图片到相册可能存在兼容性问题（部分 App 无法正常显示或保存），建议优先使用 PNG。是否仍要切换为 WebP？",
+    "message": "在 iOS 上将 WebP 图片保存至相册可能存在兼容性问题（部分应用无法正常显示）。建议使用 PNG。仍要切换为 WebP 吗？",
     "description": "Warning for iOS WebP compatibility"
   },
   "zipLabel": {
-    "message": "打包下载 (Zip)",
+    "message": "打包为 ZIP",
     "description": "Zip download toggle label"
   },
   "zipTip": {
-    "message": "将所有图片打包为一个压缩文件下载",
+    "message": "将所有图片打包为单个 ZIP 文件",
     "description": "Zip feature description"
   },
   "restore": {
@@ -200,11 +200,11 @@
     "description": "Restore button text"
   },
   "twitterOptimize": {
-    "message": "推特「一图流」布局优化",
+    "message": "无缝流布局",
     "description": "Twitter optimization toggle label"
   },
   "twitterOptimizeTip": {
-    "message": "针对推特预览机制特殊适配，让多张切图在信息流中拼成一张完整的「大图」。",
+    "message": "针对 X 预览机制优化，让多张切图在时间线中无缝拼成一张大图。",
     "description": "Twitter optimization tip"
   },
   "settings": {
@@ -212,15 +212,15 @@
     "description": "General settings section title"
   },
   "modeStitch": {
-    "message": "拼接",
+    "message": "拼图",
     "description": "Stitch mode button"
   },
   "modeSplit": {
-    "message": "拆分",
+    "message": "拆图",
     "description": "Split mode button"
   },
   "support": {
-    "message": "支持项目",
+    "message": "支持",
     "description": "Support section title"
   },
   "supportAfdian": {
@@ -232,11 +232,11 @@
     "description": "Context menu item title"
   },
   "extensionUpdatedRefresh": {
-    "message": "扩展已更新，请刷新页面",
+    "message": "扩展已更新，请刷新页面。",
     "description": "Message shown when extension context is invalidated"
   },
   "slideRefine": {
-    "message": "滑动以微调",
+    "message": "滑动微调",
     "description": "Hint for the jog dial controller"
   },
   "confirmRemoveImage": {
@@ -244,7 +244,7 @@
     "description": "Confirmation message when removing a single image"
   },
   "confirmClearAll": {
-    "message": "确定要清空所有图片吗？此操作不可撤销。",
+    "message": "确定要清空所有图片吗？此操作无法撤销。",
     "description": "Confirmation message when clearing all images"
   },
   "clearAll": {
@@ -252,7 +252,7 @@
     "description": "Clear all images button text"
   },
   "emptyImageText": {
-    "message": "暂无图片，请点击上传",
+    "message": "暂无图片，点击上传",
     "description": "Message shown when image list is empty"
   },
   "installTitle": {
@@ -260,23 +260,23 @@
     "description": "iOS install prompt title"
   },
   "installDesc": {
-    "message": "轻点下方分享按钮，然后选择「添加到主屏幕」。",
+    "message": "轻点下方分享按钮，再选择「添加到主屏幕」。",
     "description": "iOS install prompt description"
   },
   "installDescChrome": {
-    "message": "轻点右上角分享按钮，然后选择「添加到主屏幕」。",
+    "message": "轻点右上角分享按钮，再选择「添加到主屏幕」。",
     "description": "iOS Chrome install prompt description"
   },
   "installDescAndroid": {
-    "message": "轻点浏览器菜单（右上角 or 右下角），然后选择「安装应用」或「添加到主屏幕」。",
+    "message": "轻点浏览器菜单（右上角或右下角），再选择「安装应用」或「添加到主屏幕」。",
     "description": "Android install prompt description"
   },
   "pwaInstallBtn": {
-    "message": "立即安装",
+    "message": "安装",
     "description": "Native PWA install button text"
   },
   "pwaInstallDescNative": {
-    "message": "安装应用到主屏幕，享受更完整的体验。",
+    "message": "将应用安装到主屏幕，获得更佳体验。",
     "description": "Native PWA install description"
   },
   "importFromUrl": {
@@ -284,7 +284,7 @@
     "description": "Import button title"
   },
   "invalidUrl": {
-    "message": "链接无效，请提供正确的推文 (X) 链接",
+    "message": "链接无效，请输入有效的 X (Twitter) 帖子链接",
     "description": "Invalid URL tip"
   },
   "analyzingLink": {
@@ -292,7 +292,7 @@
     "description": "Analyzing link state"
   },
   "noImagesFound": {
-    "message": "推文中未发现可导入的图片",
+    "message": "该帖子中未找到可导入的图片",
     "description": "No images found tip"
   },
   "downloadingImages": {
@@ -304,15 +304,15 @@
     "description": "Processing images state"
   },
   "parseFailed": {
-    "message": "解析推文失败",
+    "message": "帖子解析失败",
     "description": "Parse failed tip"
   },
   "workerInvalidResponse": {
-    "message": "解析服务返回了非预期格式的内容。推文可能受限或服务暂时不可用。",
+    "message": "解析服务返回了异常格式。该帖子可能受限，或服务暂时不可用。",
     "description": "Tooltip for when JSON parsing fails or unexpected content is returned"
   },
   "workerStatusError": {
-    "message": "解析服务暂时无法处理此推文 (错误代码: $status$)。",
+    "message": "解析服务暂时无法处理此帖子（错误代码：$status$）。",
     "description": "Tooltip for when worker returns non-200 status code",
     "placeholders": {
       "status": {
@@ -322,7 +322,7 @@
     }
   },
   "networkError": {
-    "message": "网络连接失败，请检查您的网络设置。",
+    "message": "网络连接失败，请检查网络设置。",
     "description": "Tooltip for network errors during fetch"
   },
   "import": {
@@ -350,15 +350,15 @@
     "description": "Tooltip hint for thumbnails"
   },
   "finalGap": {
-    "message": "最终间距",
+    "message": "最终留白",
     "description": "Calculated total gap including global and local"
   },
   "openSourcePage": {
-    "message": "打开原推文页面",
+    "message": "打开原帖页面",
     "description": "Tooltip for the source tweet link"
   },
   "invalidFormat": {
-    "message": "格式错误",
+    "message": "格式无效",
     "description": "Error message for invalid input"
   },
   "auto": {
@@ -370,11 +370,11 @@
     "description": "System theme option"
   },
   "themeLight": {
-    "message": "明亮模式",
+    "message": "浅色模式",
     "description": "Light theme option"
   },
   "themeDark": {
-    "message": "黑暗模式",
+    "message": "深色模式",
     "description": "Dark theme option"
   },
   "themeLabel": {
@@ -386,19 +386,19 @@
     "description": "PWA version label"
   },
   "pwaVersionTip": {
-    "message": "在移动端或未安装插件的浏览器中使用？试试我们功能完整的 Web 版本。",
+    "message": "在手机或未安装扩展的浏览器中使用？试试功能完整的 Web 版。",
     "description": "PWA version description"
   },
   "openWebVersion": {
-    "message": "在新窗口打开 Web 版",
+    "message": "打开 Web 版",
     "description": "Open PWA button text"
   },
   "extensionVersionLabel": {
-    "message": "Chrome 浏览器插件",
+    "message": "Chrome 扩展程序",
     "description": "Extension version label"
   },
   "extensionVersionTip": {
-    "message": "在 PC 浏览器中使用？试试我们的浏览器插件，支持在 X (Twitter) 页面直接一键拼图。",
+    "message": "在桌面浏览器中使用？试试 Chrome 扩展程序，直接在 X (Twitter) 页面一键拼图。",
     "description": "Extension version description"
   },
   "openExtensionStore": {
@@ -406,11 +406,11 @@
     "description": "Open extension store button text"
   },
   "pwaUpdateAvailable": {
-    "message": "发现新版本可用",
+    "message": "发现新版本",
     "description": "PWA update available tip"
   },
   "pwaUpdateReady": {
-    "message": "更新以获得最新功能与修复",
+    "message": "更新以获取最新功能与修复",
     "description": "PWA update description"
   },
   "pwaRefresh": {
@@ -422,27 +422,27 @@
     "description": "PWA ignore button"
   },
   "pwaOfflineReady": {
-    "message": "应用已可以离线使用",
+    "message": "应用已可离线使用",
     "description": "PWA offline ready tip"
   },
   "layoutSchemeHelp": {
-    "message": "[icon:LayoutGrid] 田字格：社交展示\n[icon:Layout] T型布局：艺术摄影\n[icon:Rows] 纵/横向：拼接长图",
+    "message": "[icon:LayoutGrid] 田字格：适合社交分享\n[icon:Layout] T 型：适合摄影作品\n[icon:Rows] 纵/横向：适合长图拼接",
     "description": "Layout help text"
   },
   "globalGapHelp": {
-    "message": "统一设置所有图片之间的缝隙宽度。负值可让图片互相重叠。",
+    "message": "统一设置所有图片之间的留白宽度，负值可使图片重叠。",
     "description": "Global gap help"
   },
   "formatHelp": {
-    "message": "「PNG」原画质、支持透明、较大\n「JPG」高压缩、不支持透明、较小\n「WEBP」高质量、支持透明，iOS 兼容性差",
+    "message": "「PNG」原画质、支持透明、体积较大\n「JPG」高压缩、不支持透明、体积较小\n「WEBP」高画质、支持透明，iOS 兼容性较差",
     "description": "Help explanation for format selection"
   },
   "exportSettingsHelp": {
-    "message": "个性化导出：\n「PNG」原画质、支持透明、较大\n「JPG」高压缩、不支持透明、较小\n「WEBP」高质量、支持透明，iOS 兼容性差",
+    "message": "导出选项说明：\n「PNG」原画质、支持透明、体积较大\n「JPG」高压缩、不支持透明、体积较小\n「WEBP」高画质、支持透明，iOS 兼容性较差",
     "description": "Comprehensive help for export settings section"
   },
   "twitterOptimizeHelp": {
-    "message": "当您在推特一次发布多张切图时，此选项会微调边框和间距，使它们在用户的信息流滚动预览中无接缝，视觉效果如同一张大图。",
+    "message": "在 X (Twitter) 一次发布多张切图时，自动微调比例与边框，使它们在时间线中无缝衔接，宛如一张完整大图。",
     "description": "Twitter optimization help"
   },
   "tutorialImportTitle": {
@@ -450,7 +450,7 @@
     "description": "Tutorial step 1 title"
   },
   "tutorialImportDesc": {
-    "message": "点击此处上传本地图片，或者点击链接图标从 Twitter ID 直接导入。",
+    "message": "点击上传本地图片，或点击链接图标从 X (Twitter) 链接直接导入。",
     "description": "Tutorial step 1 description"
   },
   "tutorialLayoutTitle": {
@@ -458,27 +458,27 @@
     "description": "Tutorial step 2 title"
   },
   "tutorialLayoutDesc": {
-    "message": "根据需要选择拼接布局。如果是推特展示，推荐使用「田字格」。",
+    "message": "选择适合的拼接布局。发布到 X (Twitter) 推荐使用「田字格」。",
     "description": "Tutorial step 2 description"
   },
   "tutorialControlTitle": {
-    "message": "微调设置",
+    "message": "微调细节",
     "description": "Tutorial step 3 title"
   },
   "tutorialControlDesc": {
-    "message": "在此处调整全局或局部间距，也可以拖动右侧列表来改变图片顺序。",
+    "message": "可调整全局或局部留白，也可拖拽列表调整图片顺序。",
     "description": "Tutorial step 3 description"
   },
   "tutorialExportTitle": {
-    "message": "导出下载",
+    "message": "导出保存",
     "description": "Tutorial step 4 title"
   },
   "tutorialExportDesc": {
-    "message": "最后点击底部按钮，即可生成并保存您的拼图作品！",
+    "message": "最后点击下方按钮，即可生成并保存你的作品！",
     "description": "Tutorial step 4 description"
   },
   "skipTutorial": {
-    "message": "跳过教程",
+    "message": "跳过",
     "description": "Skip button"
   },
   "nextStep": {
@@ -486,15 +486,15 @@
     "description": "Next button"
   },
   "localGapHelp": {
-    "message": "点击图片下方的数字或操作拨轮，可以单独调整某两张切片之间的间距。适合用于分隔不同剧情或埋藏「彩蛋」。",
+    "message": "单独调整特定图片之间的留白，适合分隔不同章节或隐藏「彩蛋」。",
     "description": "Help explanation for local gap"
   },
   "imageSortingHelp": {
-    "message": "拖拽 [icon:GripVertical] 或点击 [icon:ChevronUp][icon:ChevronDown] 改变排序\n点击 [icon:Eye] 切换显隐\n点击数字微调间距",
+    "message": "拖拽 [icon:GripVertical] 或点击 [icon:ChevronUp][icon:ChevronDown] 调整排序\n点击 [icon:Eye] 切换显隐\n点击数字微调留白",
     "description": "Comprehensive help for image sorting section"
   },
   "userGuideTitle": {
-    "message": "使用手册与引导",
+    "message": "使用指南",
     "description": "Guide dialog title"
   },
   "finishTutorial": {
@@ -510,87 +510,87 @@
     "description": "Manual tab 2"
   },
   "tabFeatures": {
-    "message": "使用技巧",
+    "message": "实用技巧",
     "description": "Manual tab 3"
   },
   "guideiOSInstall": {
-    "message": "1. 体验升级\n告别手动复制。点击下方按钮，将「X-Puzzle-Kit」指令添加到系统库。\n2. 极速启动\n在 X (Twitter) 分享菜单中点击本指令，即可自动提取链接并无缝跳转。",
+    "message": "1. 快捷集成\n告别手动复制。点击下方按钮，将「X-Puzzle-Kit」添加到快捷指令。\n2. 一键导入\n在 X (Twitter) 分享菜单中点击该快捷指令，即可自动提取链接并无缝跳转。",
     "description": "iOS Install Guide"
   },
   "installShortcutBtn": {
-    "message": "安装快捷指令",
+    "message": "安装 iOS 快捷指令",
     "description": "iOS Shortcut installation button"
   },
   "installShortcutTip": {
-    "message": "点击获取官方 iOS 快捷指令，实现一键导入图片。",
+    "message": "点击获取官方 iOS 快捷指令，一键导入图片。",
     "description": "iOS Shortcut installation tip"
   },
   "guideAndroidInstall": {
-    "message": "1. 安装 PWA (渐进式应用)\n在浏览器菜单中点击「安装应用」或「添加到主屏幕」，无需应用商店即可解锁分享集成。\n2. 原生分享\n安装后，直接在 X (Twitter) 点击分享，在应用列表中选择「X-Puzzle-Kit」一键导入。",
+    "message": "1. 安装 PWA（渐进式网页应用）\n在浏览器菜单中点击「安装应用」或「添加到主屏幕」，无需应用商店。\n2. 系统分享\n安装后直接在 X (Twitter) 点击分享，选择「X-Puzzle-Kit」即可导入。",
     "description": "Android installation guide"
   },
   "viewAndroidTutorial": {
-    "message": "查看安装示意图",
+    "message": "安装指南",
     "description": "Android tutorial button text"
   },
   "guideExtensionStitch": {
-    "message": "在 X (Twitter) 推文下方，您可以直接看到 [icon] 按钮。一键抓取推文所有图片，直接进入拼图模式。",
+    "message": "在 X (Twitter) 帖子下方可直接看到 [icon] 按钮，一键抓取全部图片并进入拼图模式。",
     "description": "Extension stitch feature guide"
   },
   "guideExtensionSplit": {
-    "message": "在网页任意图片上点击右键，选择「X-Puzzle-Kit: 拆分图片」，即可立刻发起切片处理，无需下载。",
+    "message": "在网页任意图片上点击右键，选择「X-Puzzle-Kit: 拆分图片」，无需下载即可立即拆图。",
     "description": "Extension split feature guide"
   },
   "guideFlowOptimization": {
-    "message": "开启后，工具将微调切片比例以适配 X (Twitter) 算法，确保多张图片在动态中无缝衔接，拼出完美长图。",
+    "message": "开启后将按 X (Twitter) 算法微调切片比例，确保多张切图在时间线中无缝衔接。",
     "description": "Optimization feature guide"
   },
   "guideExtensionTitle": {
-    "message": "推文图片无缝拼接",
+    "message": "帖子图片无缝拼接",
     "description": "Manual card title 1"
   },
   "guideSplitTitle": {
-    "message": "右键极速拆图",
+    "message": "右键快速拆图",
     "description": "Manual card title 2"
   },
   "guideLocalGapTitle": {
-    "message": "精准控制切片间距",
+    "message": "精准控制留白",
     "description": "Manual card title 3"
   },
   "pwaBenefitTitle": {
-    "message": "为什么安装 PWA？",
+    "message": "为什么要安装 PWA？",
     "description": "PWA benefit section title"
   },
   "pwaBenefitIntegrated": {
-    "message": "• 无缝集成：Android 端支持被系统分享菜单调用，从 X 导入图片快人一步。",
+    "message": "• 系统级集成：Android 支持通过系统分享菜单直接调用，从 X 导入更快捷。",
     "description": "PWA benefit: Android integration"
   },
   "pwaBenefitFullscreen": {
-    "message": "• 全屏视野：隐藏浏览器搜索栏，在大屏幕上更精准地调整切片间距。",
+    "message": "• 全屏专注：隐藏浏览器地址栏，在更大视野下精细调整留白。",
     "description": "PWA benefit: Full-screen focus"
   },
   "pwaBenefitIOSFix": {
-    "message": "• 视口修复：针对 iOS PWA 环境深度优化，彻底解决底部白边和比例偏移问题。",
+    "message": "• 体验优化：针对 iOS PWA 深度适配，消除白边与比例偏移问题。",
     "description": "PWA benefit: iOS PWA optimization"
   },
   "guideNativeInstall": {
-    "message": "点击下方的「立即安装」按钮完成 PWA 安装，即可在 X (Twitter) 分享菜单中一键导入拼图。",
+    "message": "点击下方的「安装」按钮完成 PWA 安装，即可在 X (Twitter) 分享菜单中一键导入。",
     "description": "Native install recommendation"
   },
   "pwaWhatIs": {
-    "message": "PWA 是一种无需通过商店下载的现代应用形式。它本质上是「具备应用能力的网页」，几乎不占用存储空间，是追求轻盈体验的最佳选择。",
+    "message": "PWA 是一种无需从应用商店下载的现代应用形态，本质上是「拥有原生应用体验的网页」，几乎不占用存储空间，轻便高效。",
     "description": "PWA explanation"
   },
   "guideTechnicalTitle": {
-    "message": "消除原图自带间隙",
+    "message": "去除原图间隙",
     "description": "Technical improvement title"
   },
   "guideTechnicalDesc": {
-    "message": "当原图自带白边或漫画间距时，开启此功能可精准剔除指定像素，让生成的切片保持纯净。",
+    "message": "当原图自带白边或漫画分格间隙时，开启此功能可自动裁除多余像素，使切片更干净。",
     "description": "Technical improvement description"
   },
   "statusOfflineAvailable": {
-    "message": "离线模式可用",
+    "message": "支持离线使用",
     "description": "Status text shown when offline"
   },
   "troubleshootingTitle": {
@@ -598,7 +598,7 @@
     "description": "Troubleshooting section title"
   },
   "troubleshootingIncognito": {
-    "message": "无痕/隐私浏览模式会阻止 PWA 安装。请切换到正常浏览模式后重试。",
+    "message": "无痕/隐私浏览模式下无法安装 PWA，请切换至正常浏览模式后重试。",
     "description": "Warning about incognito mode"
   },
   "langZhCN": {
@@ -662,65 +662,65 @@
     "description": "Text for the simulator feature"
   },
   "viewDemoVideo": {
-    "message": "感受极致分享体验",
+    "message": "查看无缝分享演示",
     "description": "Button to see the smooth sharing experience demo"
   },
   "postToX": {
-    "message": "发推"
+    "message": "发布到 X"
   },
   "postShareFiles": {
-    "message": "打开系统分享菜单"
+    "message": "打开分享菜单"
   },
   "postShareHint": {
-    "message": "如果在系统分享菜单中看到 X，选择它即可发送图片。"
+    "message": "如果系统分享菜单中出现 X，选择它即可直接分享。"
   },
   "postCopyImage": {
     "message": "复制图片"
   },
   "postCopied": {
-    "message": "图片已复制，打开 X 后粘贴即可。"
+    "message": "图片已复制，打开 X 粘贴即可。"
   },
   "postCopyFailed": {
-    "message": "无法复制图片，请下载后添加。"
+    "message": "无法复制图片，请改用下载。"
   },
   "postDownloadImage": {
     "message": "下载图片"
   },
   "postDownloadHint": {
-    "message": "下载图片后点击「打开 X」，将图片添加到帖子。"
+    "message": "下载图片后，打开 X 并将其添加到帖子中。"
   },
   "postOpenX": {
     "message": "打开 X"
   },
   "postComposerUnavailable": {
-    "message": "未能打开 X 发帖编辑器。你可以重试，或下载切图后手动添加。"
+    "message": "无法打开 X 发帖编辑器。请重试，或在下方下载后手动添加。"
   },
   "postComposerDraft": {
-    "message": "X 中已有打开的草稿。请先关闭或完成编辑，再重试。"
+    "message": "X 中已有未完成的草稿。请先完成或清空后再试。"
   },
   "postComposerAttachments": {
-    "message": "X 未能添加全部切图。请检查 X 发帖编辑器中的附件，或下载切图后手动添加。"
+    "message": "X 未能添加全部切图。请在 X 中检查附件，或在下方下载后手动添加。"
   },
   "postShareFailed": {
-    "message": "系统未能分享图片。"
+    "message": "无法直接分享。"
   },
   "postShareCountLimit": {
-    "message": "当前共有 $1 张图片，超过了浏览器单次分享的 $2 张上限。"
+    "message": "当前共有 $1 张图片，此浏览器单次最多可分享 $2 张。"
   },
   "postShareSizeLimit": {
-    "message": "图片总大小超过了浏览器的单次分享上限。"
+    "message": "图片总大小超出此浏览器单次分享限制。"
   },
   "postShareUnavailable": {
-    "message": "当前浏览器无法直接分享图片。"
+    "message": "此浏览器不支持直接分享。"
   },
   "postDownloadZipHint": {
-    "message": "ZIP 包含全部切图。解压后点击「打开 X」，按文件名编号将它们添加到同一条帖子。"
+    "message": "下载并解压 ZIP 后，打开 X 按文件名顺序将图片添加到同一条帖子。"
   },
   "postDownloadFailed": {
-    "message": "下载准备失败，请重试。"
+    "message": "无法准备下载，请重试。"
   },
   "privacyNotice": {
-    "message": "隐私提示：Web 版通过安全代理解析推文（无日志），处理过程始终在本地完成。",
+    "message": "隐私说明：Web 版通过安全代理解析链接（无日志），图片处理全程在本地完成。",
     "description": "Privacy notice at the bottom of web version sidebar"
   },
   "privacyPolicy": {
@@ -728,7 +728,7 @@
     "description": "Privacy policy link text"
   },
   "shortcutUpdateNote": {
-    "message": "发现新版本！建议立即更新以获得最佳体验。",
+    "message": "发现新版本！请注意保持快捷指令为最新。",
     "description": "Note shown in iOS Shortcuts when an update is available"
   },
   "dragMode": {
@@ -740,7 +740,7 @@
     "description": "Unified drag mode option"
   },
   "dragModeIndividual": {
-    "message": "分别",
+    "message": "单独",
     "description": "Individual drag mode option"
   },
   "contentScale": {
@@ -760,7 +760,7 @@
     "description": "Tooltip for restore original image button"
   },
   "splitBackgroundTip": {
-    "message": "开启后将为移动露出的边缘填充背景",
+    "message": "开启后，将使用背景色填充移动图片后露出的边缘。",
     "description": "Tooltip for split background fill option"
   }
 }
