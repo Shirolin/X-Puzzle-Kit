@@ -22,13 +22,28 @@ function processTweet(tweet: HTMLElement) {
   // Check if button is already injected
   if (tweet.querySelector(".x-puzzle-kit-btn")) return;
 
-  // Find images in the tweet (X 支持单推文超过 4 张图，不设上限)
-  const photoContainers = tweet.querySelectorAll(
-    'div[data-testid="tweetPhoto"]',
-  );
-  if (photoContainers.length >= 2) {
+  // 单图也出按钮：点开就是「看大图 / 转格式 / 下载」，切图在组件里自己切。
+  if (getOwnPhotos(tweet).length >= 1) {
     injectStitchButton(tweet);
   }
+}
+
+/**
+ * 取推文自己的图片节点（X 支持单推文超过 4 张图，不设上限）。
+ *
+ * 被引用推文（引用/转评）渲染在 `div[role="link"]` 里，它的图片同样是
+ * `div[data-testid="tweetPhoto"]`，不排除的话按钮会把两条推文的图混在一起拼。
+ * 多层引用里更内层的媒体是 `a[data-testid="nestedQuotePreviewMedia"] > img`，
+ * 本来就不匹配这个选择器。
+ *
+ * 只用 role="link" 区分即可：实测推文自己的图从不在 `div[role="link"]` 内，
+ * 而引用推文的图所在的 `div[role="link"]` 一定带 User-Name / tweetText。
+ * 不能用 `<a>` 区分——自己的图同样包在 `<a>` 里。
+ */
+function getOwnPhotos(tweet: HTMLElement): Element[] {
+  return Array.from(tweet.querySelectorAll('div[data-testid="tweetPhoto"]')).filter(
+    (photo) => !photo.closest('div[role="link"]'),
+  );
 }
 
 /**
@@ -201,7 +216,7 @@ function createStitchIcon() {
  */
 async function handleStitchClick(tweet: HTMLElement) {
   // 点击时再实时收集图片节点，避免轮播/延迟渲染导致早期注入时抓不全
-  const photos = tweet.querySelectorAll('div[data-testid="tweetPhoto"]');
+  const photos = getOwnPhotos(tweet);
 
   // Extract artist handle and tweet ID
   let artistHandle = "unknown";

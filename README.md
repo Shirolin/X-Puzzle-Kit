@@ -65,7 +65,7 @@
 
 - **Creative Assembly**: Love multi-panel illustrations or comic spreads on X? Grab all images from a post in one click and **stitch them into a full-resolution image** for your collection.
 - **Smart Layout Prediction**: Automatically chooses the best layout (2x2 Grid, adaptive multi-row grid for 5+ images, T-Shape, Horizontal, or Vertical) based on image count and aspect ratios.
-- **Native Integration (Extension only)**: Adds a Stitch button directly to multi-image posts on X so you can combine images without saving them first.
+- **Native Integration (Extension only)**: Adds a button directly to the action bar of any post with images on X, so you can open them in the editor without saving them first.
 
 ### ✂️ Smart Splitter
 
