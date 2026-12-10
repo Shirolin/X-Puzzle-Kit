@@ -4,57 +4,105 @@ import { ImageNode, StitchTask } from "../core/types";
 import { t } from "../core/i18n";
 import { toast } from "sonner";
 
-/**
- * Parse tweets on the page and inject stitch buttons
- */
+const LEGACY_TWEET = 'article[data-testid="tweet"]';
+const FOREIGN_CONTENT =
+  'div[role="link"], div[data-testid="quoteTweet"], [data-slot="embedded-tweet-frame"], form';
+const ACTION_GROUP = 'div[role="group"]';
+const LEGACY_REPLY = '[data-testid="reply"]';
+const X_WEB_REPLY = '[data-engagement-action="reply"]';
+const STATUS_PATH = /^\/([A-Za-z0-9_]+)\/status\/(\d+)\/?$/;
+
 export function parseTweets(root: ParentNode = document) {
-  // 1. Check if the root element itself is a tweet
-  if (root instanceof Element && root.matches('article[data-testid="tweet"]')) {
-    processTweet(root as HTMLElement);
+  const articles = Array.from(root.querySelectorAll<HTMLElement>("article"));
+  const containingArticle =
+    root instanceof Element ? root.closest("article") : null;
+  if (containingArticle) articles.unshift(containingArticle);
+
+  const tweets = new Set<HTMLElement>();
+  for (const article of articles) {
+    const tweet = resolveTweet(article);
+    if (tweet) tweets.add(tweet);
   }
-
-  // 2. Find descendant tweets
-  const tweets = root.querySelectorAll('article[data-testid="tweet"]');
-  tweets.forEach((tweet) => processTweet(tweet as HTMLElement));
-}
-
-function processTweet(tweet: HTMLElement) {
-  // Check if button is already injected
-  if (tweet.querySelector(".x-puzzle-kit-btn")) return;
-
-  // 单图也出按钮：点开就是「看大图 / 转格式 / 下载」，切图在组件里自己切。
-  if (getOwnPhotos(tweet).length >= 1) {
-    injectStitchButton(tweet);
+  for (const tweet of tweets) {
+    if (getOwnPhotos(tweet).length) injectStitchButton(tweet);
   }
 }
 
-/**
- * 取推文自己的图片节点（X 支持单推文超过 4 张图，不设上限）。
- *
- * 被引用推文（引用/转评）渲染在 `div[role="link"]` 里，它的图片同样是
- * `div[data-testid="tweetPhoto"]`，不排除的话按钮会把两条推文的图混在一起拼。
- * 多层引用里更内层的媒体是 `a[data-testid="nestedQuotePreviewMedia"] > img`，
- * 本来就不匹配这个选择器。
- *
- * 只用 role="link" 区分即可：实测推文自己的图从不在 `div[role="link"]` 内，
- * 而引用推文的图所在的 `div[role="link"]` 一定带 User-Name / tweetText。
- * 不能用 `<a>` 区分——自己的图同样包在 `<a>` 里。
- */
-function getOwnPhotos(tweet: HTMLElement): Element[] {
-  return Array.from(tweet.querySelectorAll('div[data-testid="tweetPhoto"]')).filter(
-    (photo) => !photo.closest('div[role="link"]'),
+function resolveTweet(article: HTMLElement) {
+  if (article.closest(FOREIGN_CONTENT)) return;
+
+  const parentArticle = article.parentElement?.closest("article");
+  if (!parentArticle) return getRepostedTweet(article) ?? article;
+
+  // x-web 转发的直接子 article 是唯一可作为独立推文处理的嵌套 article。
+  if (
+    !parentArticle.parentElement?.closest("article") &&
+    getRepostedTweet(parentArticle) === article
+  )
+    return article;
+}
+
+function getRepostedTweet(article: HTMLElement) {
+  if (article.matches(LEGACY_TWEET)) return;
+
+  const inner = article.querySelector<HTMLElement>(":scope > article");
+  if (
+    inner &&
+    getOwnElements(article, 'svg[data-icon="icon-repost-fill"]').some(
+      (icon) => !icon.closest(ACTION_GROUP),
+    )
+  ) {
+    return inner;
+  }
+}
+
+function isOwnElement(tweet: HTMLElement, element: Element) {
+  return (
+    element.closest("article") === tweet && !element.closest(FOREIGN_CONTENT)
   );
+}
+
+function getOwnElements<T extends Element = Element>(
+  tweet: HTMLElement,
+  selector: string,
+) {
+  return Array.from(tweet.querySelectorAll<T>(selector)).filter((element) =>
+    isOwnElement(tweet, element),
+  );
+}
+
+function getOwnPhotos(tweet: HTMLElement): Element[] {
+  const photos = getOwnElements(tweet, 'div[data-testid="tweetPhoto"]');
+  if (photos.length) return photos;
+
+  return getOwnElements(tweet, 'a[data-engagement-action="media"]').filter(
+    (photo) => photo.querySelector("img"),
+  );
+}
+
+function getActionBar(tweet: HTMLElement) {
+  if (tweet.matches(LEGACY_TWEET)) {
+    const [labeledGroup] = getOwnElements(tweet, `${ACTION_GROUP}[aria-label]`);
+    if (labeledGroup) return labeledGroup;
+  }
+
+  for (const selector of [
+    LEGACY_REPLY,
+    `${X_WEB_REPLY}, [data-engagement-action="retweet"], [data-engagement-action="like"]`,
+  ]) {
+    for (const action of getOwnElements(tweet, selector)) {
+      const group = action.closest(ACTION_GROUP);
+      if (group && isOwnElement(tweet, group)) return group;
+    }
+  }
 }
 
 /**
  * Inject "Stitch" button (SVG Icon version) into the tweet
  */
 function injectStitchButton(tweet: HTMLElement) {
-  // Find tweet action bar (where Retweet/Like buttons are)
-  const actionBar =
-    tweet.querySelector('div[role="group"][aria-label]') ??
-    tweet.querySelector('[data-testid="reply"]')?.closest('div[role="group"]');
-  if (!actionBar) return;
+  const actionBar = getActionBar(tweet);
+  if (!actionBar || actionBar.querySelector(".x-puzzle-kit-btn")) return;
 
   const container = createButtonContainer();
   const innerBtn = createInnerButton();
@@ -64,7 +112,8 @@ function injectStitchButton(tweet: HTMLElement) {
   // 图标尺寸跟随 X 的原生操作图标：时间线 18.75px，推文详情 22.5px。
   // 写进变量后，盒子宽度和悬停圆圈（图标 + 16px）都按同一个尺寸算。
   const referenceIcon =
-    actionBar.querySelector('[data-testid="reply"] svg') ??
+    actionBar.querySelector(`${LEGACY_REPLY} svg`) ??
+    actionBar.querySelector(`${X_WEB_REPLY} svg`) ??
     actionBar.querySelector("svg");
   // 用计算宽度而不是 getBoundingClientRect：操作栏尚未布局时（离屏、隐藏）
   // 也能拿到 18.75 / 22.5，不会退回默认值。
@@ -211,32 +260,46 @@ function createStitchIcon() {
   return svg;
 }
 
-/**
- * Logic handling stitch button click
- */
-async function handleStitchClick(tweet: HTMLElement) {
-  // 点击时再实时收集图片节点，避免轮播/延迟渲染导致早期注入时抓不全
-  const photos = getOwnPhotos(tweet);
-
-  // Extract artist handle and tweet ID
-  let artistHandle = "unknown";
-  let tweetId = "unknown";
-
-  const timeElement = tweet.querySelector("time");
-  const tweetLink = timeElement?.closest("a") as HTMLAnchorElement | null;
+function getTweetSource(tweet: HTMLElement) {
+  const tweetLink = getOwnElements(tweet, "time")
+    .map((time) => time.closest("a"))
+    .find((link) => link && isOwnElement(tweet, link));
   if (tweetLink?.href) {
     try {
-      const url = new URL(tweetLink.href);
+      const url = new URL(tweetLink.href, window.location.href);
       const parts = url.pathname.split("/").filter(Boolean);
-      // Expected: ["username", "status", "id"]
       if (parts.length >= 3 && parts[1] === "status") {
-        artistHandle = parts[0];
-        tweetId = parts[2];
+        return { artistHandle: parts[0], tweetId: parts[2] };
       }
     } catch (e) {
       console.warn("Failed to parse tweet link:", e);
     }
   }
+
+  for (const link of getOwnElements<HTMLAnchorElement>(
+    tweet,
+    'a[href*="/status/"]',
+  )) {
+    if (link.closest(ACTION_GROUP) || link.querySelector("img")) continue;
+
+    const path = link
+      .getAttribute("href")
+      ?.replace(/^https?:\/\/x\.com(?=\/)/i, "");
+    const match = path?.match(STATUS_PATH);
+    if (match) return { artistHandle: match[1], tweetId: match[2] };
+  }
+
+  const match = window.location.pathname.match(STATUS_PATH);
+  return {
+    artistHandle: match?.[1] ?? "unknown",
+    tweetId: match?.[2] ?? "unknown",
+  };
+}
+
+async function handleStitchClick(tweet: HTMLElement) {
+  // 点击时重新收集延迟渲染的轮播图片。
+  const photos = getOwnPhotos(tweet);
+  const { artistHandle, tweetId } = getTweetSource(tweet);
 
   const imageNodes: ImageNode[] = Array.from(photos)
     .map((photo, index) => {
